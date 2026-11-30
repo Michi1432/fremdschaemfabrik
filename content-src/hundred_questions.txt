@@ -1,0 +1,405 @@
+# 100 Fragen – Kategorie | Frage
+
+# --- Bestand ---
+Kennenlernen | Was war dein erster Berufswunsch?
+Kennenlernen | Welches Essen erinnert dich an deine Kindheit?
+Kennenlernen | Welche drei Dinge würdest du auf eine einsame Insel mitnehmen?
+Kennenlernen | Was ist dein liebstes Reiseziel bisher?
+Kennenlernen | Welches Hobby würdest du gern anfangen?
+Kennenlernen | Was machst du an einem perfekten Sonntag?
+Kennenlernen | Welches Buch oder welchen Film würdest du allen empfehlen?
+Kennenlernen | Was ist dein Lieblingsgeräusch?
+Kennenlernen | Bist du eher Frühaufsteher oder Nachteule?
+Kennenlernen | Welches Talent hättest du gern?
+Kennenlernen | Was war das beste Geschenk, das du je bekommen hast?
+Kennenlernen | Welche Jahreszeit passt am besten zu dir?
+Kennenlernen | Was ist deine liebste Kindheitserinnerung?
+Kennenlernen | Welche Sprache würdest du gern sprechen?
+Kennenlernen | Was war dein Lieblingsfach in der Schule?
+Kennenlernen | Welches Tier passt am besten zu dir?
+Kennenlernen | Was ist dein Lieblingsessen zum Selbermachen?
+Kennenlernen | Welchen Ort möchtest du unbedingt noch sehen?
+Kennenlernen | Welche App benutzt du am meisten?
+Kennenlernen | Wofür gibst du gern Geld aus?
+Kennenlernen | Was bringt dich zuverlässig zum Lachen?
+Kennenlernen | Welches Lied läuft bei dir gerade rauf und runter?
+Kennenlernen | Was ist deine liebste Tradition?
+Kennenlernen | Welche Serie hast du zuletzt durchgeschaut?
+Kennenlernen | Was würdest du mit einem freien Tag pro Woche mehr anfangen?
+Kennenlernen | Kaffee, Tee oder keins von beidem?
+Kennenlernen | Was ist dein Lieblingsspiel?
+Kennenlernen | Welche berühmte Person würdest du gern treffen?
+Kennenlernen | Was kannst du richtig gut kochen?
+Kennenlernen | Stadt oder Land – wo würdest du lieber leben?
+Kennenlernen | Was war dein erstes Haustier oder Wunsch-Haustier?
+Kennenlernen | Welches Wort benutzt du viel zu oft?
+Kennenlernen | Was sammelst du oder hast du mal gesammelt?
+Kennenlernen | Wie sieht dein Traumhaus aus?
+Lustig | Was ist das Seltsamste, das du je gegessen hast?
+Lustig | Welche peinliche Angewohnheit hast du?
+Lustig | Was war dein schlimmster Modefehler?
+Lustig | Welche Ausrede hast du zuletzt benutzt?
+Lustig | Was würdest du tun, wenn du einen Tag unsichtbar wärst?
+Lustig | Welches Tier wäre der schlimmste Mitbewohner?
+Lustig | Was ist dein absurdester Lieblingssnack?
+Lustig | Welchen Film kannst du mitsprechen?
+Lustig | Was war das Lustigste, das dir im Urlaub passiert ist?
+Lustig | Welche Superkraft wäre völlig nutzlos?
+Lustig | Mit welchem Gegenstand würdest du dich vergleichen?
+Lustig | Was würde in deinem Leben-als-Film der Titel sein?
+Lustig | Welchen Song würdest du beim Karaoke nie singen?
+Lustig | Was ist dein bester schlechter Witz?
+Lustig | Welche Regel würdest du als Bürgermeister sofort einführen?
+Lustig | Was ist die verrückteste Sache auf deiner To-do-Liste?
+Lustig | Wie würde deine Familie dich in drei Worten beschreiben?
+Lustig | Was hast du als Kind Seltsames gesammelt?
+Lustig | Welches Geräusch kannst du am besten nachmachen?
+Lustig | Welcher Gegenstand bei dir zu Hause hat einen Namen?
+Lustig | Was war dein peinlichster Versprecher?
+Lustig | Was würdest du in einem Kostümladen zuerst anprobieren?
+Lustig | Welche Zeichentrickfigur wärst du?
+Lustig | Welches Gericht kannst du überhaupt nicht kochen?
+Lustig | Was ist die seltsamste Frage, die dir je gestellt wurde?
+Lustig | Welches Tier würdest du gern für einen Tag sein?
+Lustig | Was ist dein Partytrick?
+Lustig | Welche Sportart wäre lustiger mit Tieren?
+Lustig | Was ist das Dümmste, worüber du dich je gestritten hast?
+Lustig | Welchen Spitznamen hattest du mal?
+Lustig | Was würdest du auf ein T-Shirt drucken lassen?
+Lustig | Welche Erfindung fehlt der Welt noch?
+Lustig | Was ist das Erste, was du mit einem Lottogewinn kaufen würdest?
+Tiefgang | Worauf bist du in deinem Leben besonders stolz?
+Tiefgang | Was hast du in letzter Zeit über dich gelernt?
+Tiefgang | Welcher Rat hat dir am meisten geholfen?
+Tiefgang | Wofür bist du heute dankbar?
+Tiefgang | Was würdest du deinem jüngeren Ich sagen?
+Tiefgang | Was bedeutet für dich ein guter Freund?
+Tiefgang | Wann hast du dich zuletzt richtig mutig gefühlt?
+Tiefgang | Was möchtest du in fünf Jahren erreicht haben?
+Tiefgang | Welche Eigenschaft schätzt du an anderen am meisten?
+Tiefgang | Was hat dich in letzter Zeit überrascht?
+Tiefgang | Welcher Moment hat dein Leben verändert?
+Tiefgang | Wobei vergisst du die Zeit?
+Tiefgang | Was möchtest du unbedingt noch lernen?
+Tiefgang | Welche Entscheidung würdest du heute anders treffen?
+Tiefgang | Was macht für dich ein Zuhause aus?
+Tiefgang | Wer hat dich am meisten geprägt?
+Tiefgang | Was gibt dir an schlechten Tagen Kraft?
+Tiefgang | Welche Gewohnheit hat dein Leben verbessert?
+Tiefgang | Worüber könntest du stundenlang reden?
+Tiefgang | Was würdest du tun, wenn Geld keine Rolle spielte?
+Tiefgang | Welche Erinnerung möchtest du nie vergessen?
+Tiefgang | Was bedeutet Erfolg für dich?
+Tiefgang | Wann warst du zuletzt richtig stolz auf jemand anderen?
+Tiefgang | Was möchtest du der Welt hinterlassen?
+Tiefgang | Welches Kompliment hat dich besonders gefreut?
+Tiefgang | Was hat dich zuletzt zum Nachdenken gebracht?
+Tiefgang | Wovon träumst du heimlich?
+Tiefgang | Was ist dir in einer Freundschaft am wichtigsten?
+Tiefgang | Wie sieht für dich ein perfekter Tag aus?
+Tiefgang | Welche Frage würdest du dir selbst gern stellen?
+Tiefgang | Was möchtest du öfter tun?
+Tiefgang | Was war der schönste Moment dieses Jahres?
+Tiefgang | Wem möchtest du schon lange Danke sagen?
+
+# --- Erweiterung ---
+Kennenlernen | Welche drei Wörter beschreiben dich am besten?
+Kennenlernen | Was machst du, um abzuschalten?
+Kennenlernen | Welches Essen könntest du jeden Tag essen?
+Kennenlernen | Hast du ein Lieblingsritual am Morgen?
+Kennenlernen | Welcher Ort fühlt sich für dich wie Zuhause an?
+Kennenlernen | Welche Musik hörst du beim Autofahren?
+Kennenlernen | Was war dein letzter Spontankauf?
+Kennenlernen | Welche Fähigkeit würdest du gern sofort beherrschen?
+Kennenlernen | Welches Buch hat dich zuletzt begeistert?
+Kennenlernen | Bist du eher Planer oder spontan?
+Kennenlernen | Welche Jahreszeit beschreibt deine Persönlichkeit?
+Kennenlernen | Welches Fach in der Schule mochtest du gar nicht?
+Kennenlernen | Was ist dein liebstes Brettspiel oder Kartenspiel?
+Kennenlernen | Hast du ein verstecktes Talent?
+Kennenlernen | Welche Sportart würdest du gern ausprobieren?
+Kennenlernen | Was ist dein liebster Feiertag und warum?
+Kennenlernen | Was ist dein Lieblingsfilm aus der Kindheit?
+Kennenlernen | Welche App könntest du nicht löschen?
+Kennenlernen | Wie sieht dein perfekter Samstag aus?
+Kennenlernen | Welches Gericht bringt dich in die Kindheit zurück?
+Kennenlernen | Welche Stadt würdest du gern einmal besuchen?
+Kennenlernen | Was war dein erster Berufswunsch und was ist daraus geworden?
+Kennenlernen | Welches Hobby hast du aufgegeben und vermisst du es?
+Kennenlernen | Mit welchem Tier fühlst du dich verbunden?
+Kennenlernen | Welche Serie hast du mehrfach geschaut?
+Kennenlernen | Hast du eine Lieblingsschrift oder einen Lieblingsfont?
+Kennenlernen | Welche drei Gegenstände nimmst du in jeden Urlaub mit?
+Kennenlernen | Welche Musikrichtung hörst du nie?
+Kennenlernen | Was ist dein liebster Ort in deiner Stadt?
+Kennenlernen | Welcher Duft erinnert dich an etwas Schönes?
+Kennenlernen | Wärst du lieber in der Zukunft oder in der Vergangenheit geboren?
+Kennenlernen | Was ist dein Lieblingsgetränk im Winter?
+Kennenlernen | Welches Wort sagst du ständig?
+Kennenlernen | Welche Sprache klingt für dich am schönsten?
+Kennenlernen | Wie heißt dein liebstes Emoji?
+Kennenlernen | Welche Tradition aus deiner Familie magst du?
+Kennenlernen | Was ist dein Lieblingskleidungsstück?
+Kennenlernen | Was kochst du, wenn Gäste kommen?
+Kennenlernen | Hast du schon mal etwas gewonnen?
+Kennenlernen | Welche Pflanze würdest du sein?
+Lustig | Welches Tier würde am besten zu deinem Chef oder Lehrer passen?
+Lustig | Was ist das Seltsamste, was du je gekauft hast?
+Lustig | Welche drei Promis würdest du zum Abendessen einladen?
+Lustig | Welches Gericht kannst du überhaupt nicht ausstehen?
+Lustig | Wenn du ein Gemüse wärst, welches wärst du?
+Lustig | Welche Regel würdest du in der Schule einführen?
+Lustig | Welchen Gegenstand würdest du gern sprechen hören?
+Lustig | Wie würde dein Wrestlername lauten?
+Lustig | Welches Lied würde laufen, wenn du einen Raum betrittst?
+Lustig | Welches Haushaltsgerät wärst du?
+Lustig | Was würdest du tun, wenn du eine Stunde lang eine Katze wärst?
+Lustig | Welche Pizza-Kombination ist deine heimliche Liebe?
+Lustig | Welcher Promi würde dich in einem Film spielen?
+Lustig | Was würdest du einem Alien über die Menschen erklären?
+Lustig | Welchen Gegenstand würdest du als Waffe in einer Zombie-Apokalypse nehmen?
+Lustig | Welches Fabelwesen wärst du gern?
+Lustig | Welche Superkraft hätte dein Haustier?
+Lustig | Was ist das Absurdeste, das dir in der Bahn passiert ist?
+Lustig | Welchen Gegenstand würdest du heiraten, wenn du müsstest?
+Lustig | Welches Lebensmittel wärst du und warum?
+Lustig | Wie würde dein Leben als Reality-Show heißen?
+Lustig | Was würdest du tun, wenn du einen Tag lang unsichtbar wärst?
+Lustig | Welches Geräusch macht dich wahnsinnig?
+Lustig | Welches Emoji fehlt noch?
+Lustig | Welchen Beruf würdest du für einen Tag gegen deinen tauschen?
+Lustig | Was ist dein größtes Essen-Geheimnis?
+Lustig | Welche Fernsehshow würdest du gewinnen?
+Lustig | Welches Kostüm würdest du für Karneval wählen?
+Lustig | Welchen Namen hätte deine Band?
+Lustig | Was war dein dümmster Kaufgrund?
+Lustig | Welche Sportart würdest du erfinden?
+Lustig | Welchen Gegenstand aus deiner Kindheit vermisst du?
+Lustig | Was würdest du einem Kühlschrank sagen, wenn er reden könnte?
+Lustig | Welche Wette hast du zuletzt verloren?
+Lustig | Welcher Werbespruch geht dir nicht aus dem Kopf?
+Lustig | Was ist der schlechteste Rat, den du je bekommen hast?
+Lustig | Welches Tier würdest du als Bodyguard wählen?
+Lustig | Was wäre dein Motto auf einem T-Shirt?
+Lustig | Welche Erfindung findest du völlig überbewertet?
+Lustig | Welches Wort findest du einfach lustig?
+Tiefgang | Wofür möchtest du in Erinnerung bleiben?
+Tiefgang | Was hat dich zuletzt richtig berührt?
+Tiefgang | Welche Erfahrung hat dich am meisten verändert?
+Tiefgang | Was bedeutet für dich Glück?
+Tiefgang | Wann hast du dich zuletzt frei gefühlt?
+Tiefgang | Was würdest du tun, wenn du keine Angst hättest?
+Tiefgang | Welche Entscheidung bereust du nicht, obwohl sie schwer war?
+Tiefgang | Wer hat dir zuletzt geholfen, ohne dass du fragen musstest?
+Tiefgang | Was ist dein größter Wunsch für die nächsten zehn Jahre?
+Tiefgang | Woran glaubst du, auch wenn es niemand sieht?
+Tiefgang | Was möchtest du deinem zukünftigen Ich sagen?
+Tiefgang | Welche Eigenschaft hast du von deinen Eltern geerbt?
+Tiefgang | Was hast du durch einen Fehler gelernt?
+Tiefgang | Wann warst du zuletzt richtig stolz auf dich?
+Tiefgang | Welche Frage würdest du einem weisen Menschen stellen?
+Tiefgang | Was gibt deinem Leben Sinn?
+Tiefgang | Worauf freust du dich gerade am meisten?
+Tiefgang | Was fehlt dir manchmal im Alltag?
+Tiefgang | Welche Person hat dich als Kind am meisten geprägt?
+Tiefgang | Was würdest du der Welt gern beibringen?
+Tiefgang | Wann hast du zuletzt um Hilfe gebeten?
+Tiefgang | Was bedeutet Freundschaft für dich?
+Tiefgang | Welche kleine Geste macht dich glücklich?
+Tiefgang | Welches Ziel hast du schon lange?
+Tiefgang | Was würdest du anders machen, wenn du noch einmal 18 wärst?
+Tiefgang | Wovon brauchst du mehr in deinem Leben?
+Tiefgang | Welches Kompliment hörst du am liebsten?
+Tiefgang | Wie gehst du mit Stress um?
+Tiefgang | Was ist das Wertvollste, das du besitzt?
+Tiefgang | Was würdest du an der Welt ändern, wenn du könntest?
+Tiefgang | Wann hast du zuletzt etwas zum ersten Mal gemacht?
+Tiefgang | Welche Angewohnheit möchtest du dir zulegen?
+Tiefgang | Wie sieht für dich ein gutes Leben aus?
+Tiefgang | Was würdest du deinem besten Freund nie verzeihen?
+Tiefgang | Welche Erinnerung bringt dich sofort zum Lächeln?
+Tiefgang | Was hast du in den letzten Jahren loslassen müssen?
+Tiefgang | Was gibt dir Mut?
+Tiefgang | Welche Rolle spielt Familie für dich?
+Tiefgang | Wie möchtest du in zehn Jahren wohnen?
+Tiefgang | Was möchtest du unbedingt noch erleben?
+Was wäre wenn | Was wäre, wenn du morgen in einem anderen Land aufwachst?
+Was wäre wenn | Was wäre, wenn es kein Internet mehr gäbe?
+Was wäre wenn | Was wäre, wenn Tiere sprechen könnten – welches würdest du zuerst fragen?
+Was wäre wenn | Was wäre, wenn du nur noch eine Mahlzeit essen dürftest?
+Was wäre wenn | Was wäre, wenn du für einen Tag Bundeskanzler wärst?
+Was wäre wenn | Was wäre, wenn du in der Zeit reisen könntest – wohin zuerst?
+Was wäre wenn | Was wäre, wenn du ein Jahr lang nicht arbeiten müsstest?
+Was wäre wenn | Was wäre, wenn du jede Sprache sprechen könntest?
+Was wäre wenn | Was wäre, wenn du nie wieder schlafen müsstest?
+Was wäre wenn | Was wäre, wenn du ein berühmter Erfinder wärst – was hättest du erfunden?
+Was wäre wenn | Was wäre, wenn du nur noch fünf Dinge besitzen dürftest?
+Was wäre wenn | Was wäre, wenn du einen Zwilling hättest, von dem du nichts wusstest?
+Was wäre wenn | Was wäre, wenn du dein Leben neu anfangen könntest?
+Was wäre wenn | Was wäre, wenn du auf einer Insel stranden würdest – wen nimmst du mit?
+Was wäre wenn | Was wäre, wenn du im Lotto gewinnst – wem erzählst du es zuerst?
+Was wäre wenn | Was wäre, wenn du einen Monat lang nur flüstern dürftest?
+Was wäre wenn | Was wäre, wenn du dein eigenes Land gründen könntest?
+Was wäre wenn | Was wäre, wenn du deinem zehnjährigen Ich begegnest?
+Was wäre wenn | Was wäre, wenn du einen Roboter-Assistenten hättest?
+Was wäre wenn | Was wäre, wenn es keine Uhren mehr gäbe?
+Was wäre wenn | Was wäre, wenn du jeden Tag eine andere Person sein könntest?
+Was wäre wenn | Was wäre, wenn du nur noch draußen leben könntest?
+Was wäre wenn | Was wäre, wenn du einen Superhelden als Nachbarn hättest?
+Was wäre wenn | Was wäre, wenn du ein Jahr ohne Handy leben müsstest?
+Was wäre wenn | Was wäre, wenn deine Gedanken laut zu hören wären?
+Was wäre wenn | Was wäre, wenn du einen Tag lang ein Tier sein könntest?
+Was wäre wenn | Was wäre, wenn du ein eigenes Restaurant eröffnen würdest?
+Was wäre wenn | Was wäre, wenn du in einem Märchen leben würdest?
+Was wäre wenn | Was wäre, wenn du nie wieder Musik hören könntest?
+Was wäre wenn | Was wäre, wenn du jeden Wunsch erfüllt bekommst – aber nur einmal?
+Was wäre wenn | Was wäre, wenn du in einer anderen Epoche leben würdest?
+Was wäre wenn | Was wäre, wenn du eine Woche Bürgermeister deiner Stadt wärst?
+Was wäre wenn | Was wäre, wenn du deine Lieblingsserie mitspielen dürftest?
+Was wäre wenn | Was wäre, wenn dein Haustier dein Chef wäre?
+Was wäre wenn | Was wäre, wenn du einen Tag ohne Regeln hättest?
+Was wäre wenn | Was wäre, wenn du jeden Morgen eine Überraschung bekommst?
+Was wäre wenn | Was wäre, wenn es jeden Tag Wochenende wäre?
+Was wäre wenn | Was wäre, wenn du deine Stimme gegen eine andere tauschen könntest?
+Was wäre wenn | Was wäre, wenn du einen Kontinent geschenkt bekommst?
+Was wäre wenn | Was wäre, wenn du für einen Tag unsterblich wärst?
+Erinnerungen | Was ist deine früheste Erinnerung?
+Erinnerungen | Welches Spielzeug hast du als Kind geliebt?
+Erinnerungen | Wie hieß dein erster bester Freund?
+Erinnerungen | Was war dein schönster Geburtstag?
+Erinnerungen | Welche Fernsehsendung hast du als Kind geschaut?
+Erinnerungen | Was war deine erste große Reise?
+Erinnerungen | Welcher Lehrer ist dir besonders in Erinnerung geblieben?
+Erinnerungen | Was war dein erstes eigenes Geld wert – und wofür gab es das?
+Erinnerungen | Welchen Unfug hast du als Kind angestellt?
+Erinnerungen | Was war dein schönstes Weihnachten?
+Erinnerungen | Welches Lied erinnert dich an einen bestimmten Sommer?
+Erinnerungen | Wie war dein erster Tag in der Schule?
+Erinnerungen | Welche Mahlzeit deiner Großeltern vermisst du?
+Erinnerungen | Was war dein liebstes Versteck als Kind?
+Erinnerungen | Welche Mode aus deiner Jugend war peinlich?
+Erinnerungen | Was war deine erste CD oder dein erster Song auf dem Handy?
+Erinnerungen | Welcher Urlaub ging komplett schief?
+Erinnerungen | Was war dein erstes Haustier?
+Erinnerungen | Welcher Moment hat dich als Kind am meisten erschreckt?
+Erinnerungen | Was war dein Lieblingssnack in der Schulpause?
+Erinnerungen | Welches Kinderbuch hast du immer wieder gelesen?
+Erinnerungen | Wie hast du deinen 18. Geburtstag verbracht?
+Erinnerungen | Was war dein erster Ferienjob?
+Erinnerungen | Welche Erinnerung teilst du mit allen in dieser Runde?
+Erinnerungen | Welches Geschenk hast du selbst gebastelt?
+Erinnerungen | Welcher Streich ist dir in Erinnerung geblieben?
+Erinnerungen | Welcher Geruch erinnert dich an deine Kindheit?
+Erinnerungen | Was war das schönste Kompliment deiner Kindheit?
+Erinnerungen | Welcher Sommer war der beste deines Lebens?
+Erinnerungen | Wie hast du den Führerschein geschafft?
+Erinnerungen | Welche Klassenfahrt bleibt unvergessen?
+Erinnerungen | Was hast du als Kind gesammelt?
+Erinnerungen | Welche Zeichentrickfigur war dein Held?
+Erinnerungen | Was war das mutigste, was du als Kind getan hast?
+Erinnerungen | Wie war dein erster Arbeitstag?
+Erinnerungen | Was war die verrückteste Party, auf der du warst?
+Erinnerungen | Welche Erinnerung möchtest du noch einmal erleben?
+Erinnerungen | Was war der lustigste Moment mit deinen Geschwistern oder Cousins?
+Erinnerungen | Welche Nachricht hat dich zuletzt überrascht?
+Erinnerungen | Welcher Ort aus der Kindheit existiert nicht mehr?
+Freundschaft | Was schätzt du an der Person neben dir?
+Freundschaft | Woran erkennt man einen echten Freund?
+Freundschaft | Was war unser lustigstes gemeinsames Erlebnis?
+Freundschaft | Welche Eigenschaft bewunderst du an jemandem in dieser Runde?
+Freundschaft | Wie hast du deine engsten Freunde kennengelernt?
+Freundschaft | Was ist das Netteste, was ein Freund je für dich getan hat?
+Freundschaft | Wen in dieser Runde würdest du nachts um drei anrufen?
+Freundschaft | Was macht eine gute Party für dich aus?
+Freundschaft | Welche gemeinsame Reise sollten wir machen?
+Freundschaft | Was würdest du in dieser Runde gern öfter machen?
+Freundschaft | Welcher Spitzname aus dem Freundeskreis ist der beste?
+Freundschaft | Wer in dieser Runde bringt dich am meisten zum Lachen?
+Freundschaft | Wer hier hat das beste Gespür für gute Geschenke?
+Freundschaft | Welchen Rat von einem Freund hast du dir gemerkt?
+Freundschaft | Was macht dich zu einem guten Freund?
+Freundschaft | Welche Tradition sollte unsere Gruppe einführen?
+Freundschaft | Wer hier wäre dein Partner in einer Quizshow?
+Freundschaft | Was ist das Peinlichste, das ein Freund über dich weiß?
+Freundschaft | Wer hier hat dich am meisten überrascht?
+Freundschaft | Mit wem hier würdest du ein Unternehmen gründen?
+Freundschaft | Wer hier ist der heimliche Anführer?
+Freundschaft | Welche Freundschaft hat dich am meisten geprägt?
+Freundschaft | Wann hast du einem Freund zuletzt gesagt, dass du ihn magst?
+Freundschaft | Welcher Film beschreibt unsere Freundesgruppe?
+Freundschaft | Was wäre unser Gruppenname bei einer Kneipenquiz-Nacht?
+Freundschaft | Wer hier würde in einer Zombie-Apokalypse am längsten überleben?
+Freundschaft | Welches Lied ist unsere inoffizielle Hymne?
+Freundschaft | Wer hier hat die verrücktesten Ideen?
+Freundschaft | Wen hier würdest du um Rat in Liebesdingen fragen?
+Freundschaft | Welche gemeinsame Erinnerung sollte nie vergessen werden?
+18+ | Was war dein bestes Date?
+18+ | Was findest du beim ersten Treffen sofort attraktiv?
+18+ | Welche romantische Geste wirkt bei dir immer?
+18+ | Was ist dein größtes Date-No-Go?
+18+ | Glaubst du an Liebe auf den ersten Blick?
+18+ | Was war dein peinlichster Flirtversuch?
+18+ | Wie sieht für dich das perfekte Date aus?
+18+ | Was ist dir in einer Beziehung am wichtigsten?
+18+ | Welcher Filmkuss ist der beste?
+18+ | Welcher Promi war dein erster Schwarm?
+18+ | Was war deine verrückteste Party-Nacht?
+18+ | Was macht einen guten Kuss aus?
+18+ | Wie lange dauert es bei dir, bis du verliebt bist?
+18+ | Was ist dein liebster Kosename?
+18+ | Was war die schlimmste Ausrede, die du bei einem Date gehört hast?
+18+ | Welche Eigenschaft findest du unwiderstehlich?
+18+ | Was ist das Romantischste, das du je erlebt hast?
+18+ | Hast du schon mal den ersten Schritt gemacht?
+18+ | Wie flirtest du, wenn du jemanden magst?
+18+ | Was würdest du nie bei einem ersten Date anziehen?
+18+ | Welches Lied verbindest du mit einer Liebe?
+18+ | Wie lange sollte man mit dem ersten Kuss warten?
+18+ | Was ist dein Lieblingsort für ein Date?
+18+ | Wie wichtig ist dir Eifersucht in einer Beziehung?
+18+ | Welche Dating-App-Geschichte ist deine lustigste?
+18+ | Wann hast du dich zuletzt verliebt?
+18+ | Was ist sexy an Humor?
+18+ | Welche Frage sollte man beim ersten Date unbedingt stellen?
+18+ | Was ist dein heimliches Beziehungsziel?
+18+ | Was war dein schlechtester Valentinstag?
+Kennenlernen | Welches Geräusch beruhigt dich?
+Kennenlernen | Was ist deine liebste Art zu reisen?
+Kennenlernen | Welchen Sport hast du als Kind gemacht?
+Kennenlernen | Was trinkst du am liebsten zum Frühstück?
+Kennenlernen | Welche Fernsehsendung würdest du nie anschauen?
+Kennenlernen | Was ist dein Lieblingsplatz zu Hause?
+Kennenlernen | Welches Wetter magst du am liebsten?
+Kennenlernen | Welche Persönlichkeit bewunderst du?
+Kennenlernen | Welche Frage wird dir am häufigsten gestellt?
+Kennenlernen | Was würdest du lernen, wenn du ein halbes Jahr frei hättest?
+Lustig | Welche Pflanze würde in deiner Wohnung am längsten überleben?
+Lustig | Was ist dein schlimmster Ohrwurm?
+Lustig | Welcher Gegenstand bei dir hat schon zu viel erlebt?
+Lustig | Welcher Hunderasse ähnelst du?
+Lustig | Was ist dein seltsamstes Talent?
+Lustig | Welche Socke ist die schlimmste in deiner Schublade?
+Lustig | Welchen Film würdest du nie wieder sehen?
+Lustig | Was ist dein liebster Witz für Kinder?
+Lustig | Welche Grimasse machst du beim Konzentrieren?
+Lustig | Was ist dein schlechtester Kochtipp?
+Was wäre wenn | Was wäre, wenn du einen Tag lang Gedanken lesen könntest?
+Was wäre wenn | Was wäre, wenn du einen Drachen als Haustier hättest?
+Was wäre wenn | Was wäre, wenn du in deinem Lieblingsspiel leben würdest?
+Was wäre wenn | Was wäre, wenn du jede Woche umziehen müsstest?
+Was wäre wenn | Was wäre, wenn es Schokolade nicht mehr gäbe?
+Was wäre wenn | Was wäre, wenn du alles einmal ausprobieren müsstest?
+Was wäre wenn | Was wäre, wenn du ein Musikinstrument perfekt beherrschen würdest?
+Was wäre wenn | Was wäre, wenn du deinen Beruf jedes Jahr wechseln müsstest?
+Was wäre wenn | Was wäre, wenn du ein Haus unter Wasser hättest?
+Was wäre wenn | Was wäre, wenn du deine Lebenszeit kaufen könntest?
+Freundschaft | Wer hier würde dir beim Umzug am meisten helfen?
+Freundschaft | Wer hier kocht am besten?
+Freundschaft | Mit wem hier würdest du in einem Escape Room eingesperrt sein wollen?
+Freundschaft | Welche Eigenschaft hast du dir von einem Freund abgeschaut?
+Freundschaft | Wer hier hat den besten Musikgeschmack?
+Freundschaft | Was war unser bester gemeinsamer Abend?
+Freundschaft | Wer hier ist am zuverlässigsten?
+Freundschaft | Welches Abenteuer sollten wir als Nächstes erleben?
+Freundschaft | Wer hier gibt die besten Ratschläge?
+Freundschaft | Wer hier würde dich am ehesten aus Schwierigkeiten holen?

@@ -1,0 +1,271 @@
+# Würdest du eher – Kategorie | Option A | Option B
+
+# --- Bestand ---
+Klassisch | nie wieder Musik hören | nie wieder Filme schauen
+Klassisch | fliegen können | unsichtbar sein können
+Klassisch | immer zu früh kommen | immer zu spät kommen
+Klassisch | mit Tieren sprechen können | alle Sprachen der Welt sprechen
+Klassisch | nur noch Pizza essen | nie wieder Pizza essen
+Klassisch | am Strand leben | in den Bergen leben
+Klassisch | einen Drachen als Haustier haben | ein Einhorn als Haustier haben
+Klassisch | in die Vergangenheit reisen | in die Zukunft reisen
+Klassisch | immer singen statt sprechen | immer tanzen statt gehen
+Klassisch | ein Jahr ohne Handy | ein Jahr ohne Süßigkeiten
+Klassisch | Gedanken lesen können | die Zukunft sehen können
+Klassisch | ein Riese sein | so klein wie eine Maus sein
+Klassisch | im Sommer Schnee haben | im Winter 30 Grad haben
+Klassisch | einen eigenen Freizeitpark besitzen | eine eigene Insel besitzen
+Klassisch | jeden Tag dasselbe essen | jeden Tag dasselbe anziehen
+Klassisch | Superkraft: Teleportieren | Superkraft: Zeit anhalten
+Klassisch | ein Buch schreiben | einen Film drehen
+Klassisch | in einem Baumhaus wohnen | in einem Hausboot wohnen
+Klassisch | nie wieder frieren | nie wieder schwitzen
+Klassisch | Astronaut sein | Tiefseetaucher sein
+Klassisch | für immer 10 Jahre alt sein | sofort 80 Jahre alt sein
+Klassisch | nur flüstern können | nur schreien können
+Klassisch | Nase wie ein Hund | Augen wie ein Adler
+Klassisch | Hausaufgaben für immer | Zähneputzen für immer vergessen
+Klassisch | ein Konzert geben | ein Fußballspiel entscheiden
+Klassisch | Schokolade ohne Geschmack | Eis, das nie kalt ist
+Klassisch | mit dem Lieblingsstar essen gehen | mit dem Lieblingsstar auf Tour gehen
+Klassisch | ohne Internet in der Stadt | mit Internet im Wald
+Klassisch | jeden Morgen um 5 Uhr aufstehen | jeden Abend um 20 Uhr schlafen
+Klassisch | einen Roboter als Mitbewohner | einen Geist als Mitbewohner
+Peinlich | deinen Browserverlauf vorlesen | deine letzte Sprachnachricht vorspielen
+Peinlich | beim ersten Date stolpern | beim ersten Date den Namen vergessen
+Peinlich | dein Tagebuch veröffentlichen | deinen Fotoordner zeigen
+Peinlich | dein Ex als Nachbar | deine Eltern als Mitbewohner
+Peinlich | im Gruppenchat alles mitlesen lassen | deine Suchanfragen zeigen
+Peinlich | eine peinliche Rede halten | einen peinlichen Tanz aufführen
+Peinlich | ein Jahr lang Single | ein Jahr lang keine Freunde treffen
+Peinlich | beim Chef-Meeting schluckaufen | beim Chef-Meeting einschlafen
+Peinlich | dass alle deine Gedanken hören | dass alle deine Träume sehen
+Peinlich | versehentlich 'Ich liebe dich' sagen | versehentlich 'Mama' zum Lehrer sagen
+
+# --- Erweiterung ---
+Klassisch | nur noch Sommer haben | nur noch Winter haben
+Klassisch | in einer Großstadt leben | auf dem Land leben
+Klassisch | nie wieder Kaffee trinken | nie wieder Schokolade essen
+Klassisch | ein Jahr lang reisen | ein Haus geschenkt bekommen
+Klassisch | Katzenmensch sein | Hundemensch sein
+Klassisch | früh aufstehen und früh schlafen | lange schlafen und lange wach sein
+Klassisch | immer Socken tragen | nie wieder Socken tragen
+Klassisch | eine Woche Camping | eine Woche Luxushotel
+Klassisch | alles salzig essen | alles süß essen
+Klassisch | Bücher lesen | Filme schauen
+Klassisch | am Meer leben | in den Bergen leben
+Klassisch | nur noch Bahn fahren | nur noch Fahrrad fahren
+Klassisch | ein berühmter Sänger sein | ein berühmter Schauspieler sein
+Klassisch | Pizza ohne Käse | Burger ohne Fleisch
+Klassisch | Weihnachten im Sommer | Geburtstag im Dunkeln
+Klassisch | ein Instrument perfekt spielen | perfekt tanzen können
+Klassisch | eine Woche ohne Internet | eine Woche ohne Duschen
+Klassisch | mit 30 in Rente | ein Leben lang Traumjob
+Klassisch | ein Haustier-Pinguin | ein Haustier-Faultier
+Klassisch | nie wieder Musik im Auto | nie wieder Klimaanlage
+Superkräfte | unsichtbar sein | Gedanken lesen
+Superkräfte | unter Wasser atmen | im Dunkeln sehen
+Superkräfte | schneller als ein Auto laufen | so stark wie zehn Menschen sein
+Superkräfte | jede Sprache sprechen | jedes Instrument spielen
+Superkräfte | die Zeit zurückdrehen | in die Zukunft schauen
+Superkräfte | Wetter kontrollieren | Pflanzen wachsen lassen
+Superkräfte | nie wieder schlafen müssen | nie wieder essen müssen
+Superkräfte | sich klonen können | sich verwandeln können
+Superkräfte | Gegenstände schweben lassen | durch Wände gehen
+Superkräfte | mit Tieren reden | mit Maschinen reden
+Superkräfte | jede Krankheit heilen | jedem Unfall entkommen
+Superkräfte | fliegen, aber nur 1 Meter hoch | teleportieren, aber nur 10 Meter weit
+Superkräfte | unsterblich sein | jedes Jahr einen Wunsch frei haben
+Superkräfte | Lügen erkennen | nie lügen müssen
+Superkräfte | immer gewinnen beim Würfeln | immer den perfekten Parkplatz finden
+Eklig | Schnecken essen | Heuschrecken essen
+Eklig | in Spinnweben schlafen | in einem Bett voller Krümel schlafen
+Eklig | eine Woche lang nicht duschen | eine Woche lang dieselbe Unterhose tragen
+Eklig | ein Glas Gurkenwasser trinken | einen Löffel Senf essen
+Eklig | in eine Schüssel Würmer greifen | einen Fisch küssen
+Eklig | Zahnpasta mit Zwiebelgeschmack | Shampoo mit Knoblauchgeruch
+Eklig | Socken als Handschuhe | Handschuhe als Socken
+Eklig | kalte Pizza von gestern | warmen Salat
+Eklig | einen Monat kein Toilettenpapier | einen Monat keine Zahnbürste
+Eklig | im Matsch baden | im Fischteich schwimmen
+Eklig | Spaghetti mit Schokosoße | Eis mit Ketchup
+Eklig | immer leicht nach Zwiebel riechen | immer leicht nach Fisch riechen
+Eklig | einen Kaugummi von unter dem Tisch kauen | Wasser aus einer Pfütze trinken
+Eklig | Nutella mit Senf | Banane mit Mayonnaise
+Eklig | dein Zimmer nie wieder lüften | dein Bett nie wieder beziehen
+Schwierig | die Wahrheit über alles wissen | glücklich unwissend sein
+Schwierig | viele Freunde haben | einen einzigen besten Freund
+Schwierig | berühmt sein | reich sein
+Schwierig | sehr klug sein | sehr glücklich sein
+Schwierig | deine Vergangenheit ändern | deine Zukunft kennen
+Schwierig | 100 Jahre in Gesundheit | 200 Jahre mit Wehwehchen
+Schwierig | allein auf einer Insel | mit Menschen, die du nicht magst, in einer Villa
+Schwierig | immer die Wahrheit sagen müssen | immer lügen müssen
+Schwierig | alles vergessen, was du gelernt hast | nie wieder etwas Neues lernen
+Schwierig | deinen Lieblingsmenschen nie wiedersehen | dein Lieblingsessen nie wieder essen
+Schwierig | in der Vergangenheit leben | in der Zukunft leben
+Schwierig | jeden Tag dasselbe tun | nie wissen, was der Tag bringt
+Schwierig | jeder kennt deine Gedanken | du kennst die Gedanken aller
+Schwierig | Geld für immer | Liebe für immer
+Schwierig | eine perfekte Erinnerung | ein perfektes Gedächtnis für Namen
+Schwierig | nie wieder krank sein | nie wieder müde sein
+Schwierig | ein Jahr Gefängnis für eine Million | arm bleiben und frei sein
+Schwierig | deine Eltern als Mitbewohner | deine Ex-Partner als Nachbarn
+Schwierig | 10 Jahre jünger | 10 Millionen reicher
+Schwierig | dein Leben als Film sehen | dein Leben noch einmal leben
+Peinlich | in der Schule im Pyjama auftauchen | beim Date im Pyjama auftauchen
+Peinlich | laut furzen in der Bibliothek | laut rülpsen beim Vorstellungsgespräch
+Peinlich | dein Tagebuch wird vorgelesen | dein Google-Verlauf wird gezeigt
+Peinlich | beim Tanzen hinfallen | beim Singen die Stimme brechen
+Peinlich | deine Mutter liest deine Chats | dein Chef liest deine Chats
+Peinlich | auf der Hochzeit eine Rede halten, die keiner lustig findet | auf der Hochzeit stolpern
+Peinlich | ein peinliches Video geht viral | ein peinliches Foto wird zum Meme
+Peinlich | in der Bahn einschlafen und sabbern | in der Bahn laut lachen ohne Grund
+Peinlich | ein Lied deiner Wahl, falsch gesungen | ein Tanz deiner Wahl, ohne Musik
+Peinlich | ein Jahr lang deine Fotos von früher als Profilbild | ein Jahr lang Schlager als Klingelton
+Peinlich | beim Elternabend auffallen | beim Firmenausflug auffallen
+Peinlich | ins falsche Klo gehen | an die falsche Haustür klingeln
+Peinlich | zum Bewerbungsgespräch zu spät kommen | zum Date zu früh kommen
+Peinlich | deinen Spitznamen aus der Kindheit tragen | deine Kinderfrisur tragen
+Peinlich | ein Kompliment falsch verstehen | eine Beleidigung als Kompliment verstehen
+18+ | perfekt küssen können | perfekt flirten können
+18+ | ein Date mit deinem Promi-Schwarm | ein Jahr lang perfekte Dates mit Unbekannten
+18+ | eine Fernbeziehung | ein Partner, der immer da ist
+18+ | Liebesbriefe bekommen | Liebeslieder bekommen
+18+ | deinen Ex auf deiner Hochzeit | deinen Ex auf deiner Beerdigung
+18+ | eine Nacht im Luxushotel | eine Nacht unter dem Sternenhimmel
+18+ | Händchen halten in der Öffentlichkeit | nie Händchen halten
+18+ | ein Partner, der kocht | ein Partner, der aufräumt
+18+ | ein erstes Date im Kino | ein erstes Date im Freizeitpark
+18+ | dein Schwarm sieht deinen Browserverlauf | deine Eltern sehen deinen Browserverlauf
+18+ | in jemanden verliebt sein, der dich nicht liebt | geliebt werden von jemandem, den du nicht liebst
+18+ | dein Partner schnarcht | dein Partner klaut die Decke
+18+ | beim Flirten stottern | beim Flirten rot werden
+18+ | einen Heiratsantrag im Stadion | einen Heiratsantrag zu zweit
+18+ | nackt im Schnee | nackt in der Wüste
+18+ | eine Nacht durchtanzen | eine Nacht durchquatschen
+18+ | nie wieder Dates | nie wieder Partys
+18+ | dein Date bringt die Mutter mit | dein Date bringt den Ex mit
+18+ | eine Beziehung mit einem Morgenmuffel | eine Beziehung mit einer Nachteule
+18+ | Knutschen im Regen | Knutschen im Schnee
+18+ | dein Liebesleben wird verfilmt | dein Liebesleben wird ein Buch
+18+ | jeden Tag ein Kompliment | jeden Tag eine Umarmung
+18+ | deinem Schwarm eine Sprachnachricht schicken | deinem Schwarm ein Gedicht schreiben
+18+ | auf einer Party das Licht ausmachen | auf einer Party die Musik ausmachen
+18+ | eine Massage bekommen | eine Massage geben
+Superkräfte | jedes Rätsel sofort lösen | jedes Spiel gewinnen
+Superkräfte | Gedanken von Tieren hören | Gedanken von Babys hören
+Superkräfte | mit einem Fingerschnippen aufräumen | mit einem Fingerschnippen kochen
+Superkräfte | nie wieder frieren | nie wieder Sonnenbrand
+Superkräfte | auf Wolken laufen | auf Wasser laufen
+Eklig | Kakerlaken im Bett | Mäuse in der Küche
+Eklig | eine Socke ablecken | eine Türklinke ablecken
+Eklig | ranzige Butter | saure Milch
+Klassisch | ein Leben ohne Smartphone | ein Leben ohne Auto
+Klassisch | in einem Schloss wohnen | in einem Baumhaus wohnen
+Schwierig | wissen, wann du stirbst | wissen, wie du stirbst
+Schwierig | immer zu früh | immer zu spät
+
+# --- Erweiterung v3 ---
+Peinlich | bei der Präsentation den Text vergessen | bei der Präsentation die falschen Folien zeigen
+Peinlich | im Restaurant über den eigenen Stuhl fallen | im Restaurant den Kellner mit „Mama“ ansprechen
+Peinlich | deine Kinderfotos an der Leinwand | deine Teenagerfotos im Familienchat
+Peinlich | mit Spinat zwischen den Zähnen lächeln | mit offenem Hosenstall präsentieren
+Peinlich | beim Karaoke falsch singen | beim Karaoke den Text komplett vergessen
+Peinlich | dein Schwarm sieht dich beim Popeln | dein Schwarm hört dich schnarchen
+Peinlich | beim Elternabend einschlafen | beim Elternabend laut niesen und alle erschrecken
+Peinlich | deine Playlist wird auf der Party gespielt | dein Suchverlauf wird auf der Party gezeigt
+Peinlich | im Fahrstuhl mit dem Chef pupsen | im Fahrstuhl mit dem Chef singen
+Peinlich | beim Sport die Hose reißen | beim Sport aus Versehen jemanden umrennen
+Peinlich | eine Liebesnachricht an die Familie | eine Beschwerde über den Chef an den Chef
+Peinlich | beim ersten Date Essen auf dem Shirt | beim ersten Date eine Stunde zu spät
+Peinlich | im Kino laut schnarchen | im Kino laut weinen
+Peinlich | dein Spitzname aus der Grundschule kommt raus | dein Lieblingslied der Teenagerzeit kommt raus
+Peinlich | im Schwimmbad die Badehose verlieren | im Schwimmbad vom Sprungbrett bauchklatschen
+Peinlich | vor Publikum stolpern | vor Publikum lachen, wenn niemand lacht
+Peinlich | beim Vorstellen den eigenen Namen verwechseln | beim Vorstellen den Namen des Gegenübers verwechseln
+Superkräfte | Röntgenblick | Supergehör
+Superkräfte | im Dunkeln leuchten können | im Dunkeln sehen wie eine Katze
+Superkräfte | superschnell lesen | superschnell rechnen
+Superkräfte | nie frieren | nie schwitzen
+Superkräfte | jede Tür öffnen können | jedes Passwort kennen
+Superkräfte | sich unsichtbar machen | sich in jedes Tier verwandeln
+Superkräfte | Feuer kontrollieren | Wasser kontrollieren
+Superkräfte | die Zeit für 10 Minuten anhalten | einen Tag lang die Zeit zurückspulen
+Superkräfte | nie wieder Akku laden müssen | nie wieder WLAN suchen müssen
+Superkräfte | perfekt singen können | perfekt tanzen können
+Superkräfte | an zwei Orten gleichzeitig sein | in einer Sekunde überall hinreisen
+Superkräfte | jeden Traum steuern | nie wieder schlecht träumen
+Superkräfte | Pflanzen sprechen hören | Tiere befehlen können
+Superkräfte | jedes Rezept sofort perfekt kochen | jedes Gerät sofort reparieren
+Superkräfte | superstark sein | superschnell sein
+Superkräfte | die Gedanken von Tieren lesen | die Gedanken von Babys lesen
+Superkräfte | nie wieder müde sein | nie wieder Hunger haben
+Superkräfte | Lichtgeschwindigkeit laufen | mit Vögeln fliegen
+Superkräfte | jeden Menschen zum Lachen bringen | jeden Streit sofort schlichten
+Superkräfte | alle Sprachen der Welt verstehen | alle Instrumente der Welt spielen
+Superkräfte | dich beliebig groß machen | dich beliebig klein machen
+Superkräfte | nie wieder im Stau stehen | nie wieder auf einen Zug warten
+Eklig | einen Löffel rohe Leber | einen Löffel Fischöl
+Eklig | in Schweinestall schlafen | in einer Mülltonne schlafen
+Eklig | den Kühlschrank nach dem Urlaub öffnen | die Biotonne im Sommer leeren
+Eklig | mit Schnecken duschen | mit Kakerlaken frühstücken
+Eklig | ein Jahr lang nur Sardinen | ein Jahr lang nur Rosenkohl
+Eklig | die Turnschuhe der Fußballmannschaft riechen | den Rucksack nach der Klassenfahrt auspacken
+Eklig | Haare im Essen | Fingernagel im Essen
+Eklig | nasse Socken für einen Tag | klebrige Hände für einen Tag
+Eklig | Mundwasser mit Fischgeschmack | Kaugummi mit Knoblauchgeschmack
+Eklig | eine Badewanne voller Schleim | eine Badewanne voller Bohnensuppe
+Eklig | nie wieder Zähne putzen | nie wieder Haare waschen
+Eklig | eine Toilette am Festival putzen | eine Zugtoilette nach 10 Stunden putzen
+Eklig | mit Gummihandschuhen Spinnen fangen | ohne Handschuhe Würmer sortieren
+Eklig | saure Milch trinken | schimmeliges Brot essen
+Eklig | ein Ohrläppchen ablecken | einen Fuß massieren
+Eklig | Hundefutter probieren | Katzenfutter probieren
+Eklig | einen Teller mit Tomatensoße ablecken | einen benutzten Teelöffel ablecken
+Eklig | Joghurt mit Stückchen von Zwiebeln | Pudding mit Thunfisch
+Eklig | in eine Tüte voller Maden greifen | Kaulquappen mit dem Mund fangen
+Eklig | das Badezimmer einer WG putzen | den Abfluss der Dusche reinigen
+Eklig | den Atem eines Hundes riechen | den Atem nach einer Knoblauchparty riechen
+Eklig | Bettwäsche nach einem Monat Wüstenurlaub | Turnbeutel nach einem Jahr ohne Waschen
+Schwierig | nie wieder Musik hören | nie wieder Filme sehen
+Schwierig | deine Familie jeden Tag sehen | deine Freunde jeden Tag sehen
+Schwierig | ein Leben ohne Internet | ein Leben ohne Auto
+Schwierig | in deiner Heimat bleiben | ans andere Ende der Welt ziehen
+Schwierig | ehrliches Feedback bekommen | nur gelobt werden
+Schwierig | den Traumjob mit wenig Geld | einen langweiligen Job mit viel Geld
+Schwierig | nur noch im Winter leben | nur noch im Sommer leben
+Schwierig | alles über deinen Tod wissen | nichts über deine Zukunft wissen
+Schwierig | deine Gefühle immer zeigen | nie Gefühle zeigen
+Schwierig | ein Haustier, das spricht | ein Haustier, das ewig lebt
+Schwierig | die Welt bereisen ohne Fotos | zu Hause bleiben mit allen Fotos der Welt
+Schwierig | einen Fehler öffentlich zugeben | einen Fehler heimlich ausbaden
+Schwierig | fünf gute Freunde | hundert flüchtige Bekannte
+Schwierig | dein Lieblingsessen nie wieder | dein Lieblingslied nie wieder
+Schwierig | jeden Tag Sport machen müssen | nie wieder Sport machen dürfen
+Schwierig | alles über das Universum wissen | alles über dich selbst wissen
+Schwierig | eine Woche ohne Handy | eine Woche ohne Kaffee oder Tee
+Schwierig | deine Erinnerungen behalten | neue Erinnerungen schaffen können
+Schwierig | eine wichtige Entscheidung allein treffen | sie würfeln lassen
+Schwierig | mit 30 in Rente | mit 70 in Rente, aber reich
+Schwierig | nie wieder lügen dürfen | nie wieder die Wahrheit hören
+Schwierig | für immer 18 | für immer 50 mit Lebenserfahrung
+18+ | ein Date im Freizeitpark | ein Date im Museum
+18+ | erster Kuss im Regen | erster Kuss im Kino
+18+ | Fernbeziehung mit Traumpartner | Nachbar als Durchschnittspartner
+18+ | Flirt im Supermarkt | Flirt im Fitnessstudio
+18+ | die Ex-Partner aller hier kennenlernen | deine Ex-Partner allen hier vorstellen
+18+ | ein romantisches Wochenende in Paris | ein Wochenende Party in Ibiza
+18+ | beim Date nie wieder Handy | beim Date nie wieder Alkohol
+18+ | deine Dating-App-Chats vorlesen | deine Nachrichten an den Ex vorlesen
+18+ | heiraten in Las Vegas | heiraten auf einer Burg
+18+ | Händchenhalten für immer | Kuscheln für immer
+18+ | eine Beziehung mit jemand Langweiligem | eine Affäre mit jemand Aufregendem
+18+ | nie wieder küssen | nie wieder kuscheln
+18+ | einen Liebesbrief bekommen | ein Liebeslied gewidmet bekommen
+18+ | beim ersten Date bezahlen | beim ersten Date bekocht werden
+18+ | Walk of Shame in High Heels | Walk of Shame im Kostüm
+18+ | deine Eltern finden deine Dessous | deine Eltern finden deine Dating-App
+18+ | einen Kater am Hochzeitsmorgen | einen Kater beim Vorstellungsgespräch
+18+ | deinen Schwarm um 3 Uhr anrufen | deinem Schwarm eine Sprachnachricht singen
+18+ | Candle-Light-Dinner zu Hause | Sternenhimmel auf der Wiese

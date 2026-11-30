@@ -1,0 +1,951 @@
+# Wer bin ich? – Kategorie | Schwierigkeit | Begriff
+
+# --- Bestand ---
+Tiere | 1 | Pinguin
+Tiere | 1 | Känguru
+Tiere | 1 | Affe
+Tiere | 1 | Schlange
+Tiere | 1 | Frosch
+Tiere | 1 | Elefant
+Tiere | 1 | Huhn
+Tiere | 1 | Krabbe
+Tiere | 1 | Katze
+Tiere | 1 | Delfin
+Tiere | 1 | Biene
+Tiere | 1 | Gorilla
+Tiere | 1 | Schmetterling
+Tiere | 1 | Krokodil
+Tiere | 1 | Pferd
+Tiere | 1 | Fledermaus
+Tiere | 1 | Eichhörnchen
+Tiere | 1 | Robbe
+Tiere | 1 | Hahn
+Tiere | 1 | Spinne
+Berufe | 1 | Zahnarzt
+Berufe | 1 | Pilotin
+Berufe | 1 | Feuerwehrmann
+Berufe | 1 | Dirigentin
+Berufe | 1 | Friseur
+Berufe | 1 | Polizistin
+Berufe | 1 | Bauarbeiter
+Berufe | 1 | Koch
+Berufe | 1 | Tänzerin
+Berufe | 1 | Fotograf
+Berufe | 1 | Gärtnerin
+Berufe | 1 | Taucher
+Berufe | 1 | Schiedsrichter
+Berufe | 1 | Kellnerin
+Berufe | 1 | Bademeister
+Berufe | 1 | Zauberer
+Berufe | 1 | Astronautin
+Berufe | 1 | Postbote
+Tätigkeiten | 1 | Zähne putzen
+Tätigkeiten | 1 | Fahrrad fahren
+Tätigkeiten | 1 | Kuchen backen
+Tätigkeiten | 1 | Zelt aufbauen
+Tätigkeiten | 1 | Fenster putzen
+Tätigkeiten | 1 | Schneemann bauen
+Tätigkeiten | 1 | Angeln
+Tätigkeiten | 1 | Staubsaugen
+Tätigkeiten | 1 | Selfie machen
+Tätigkeiten | 1 | Tanzen
+Tätigkeiten | 1 | Gitarre spielen
+Tätigkeiten | 1 | Bügeln
+Tätigkeiten | 1 | Seilspringen
+Tätigkeiten | 1 | Rasen mähen
+Tätigkeiten | 1 | Geschenk einpacken
+Tätigkeiten | 1 | Pizza belegen
+Tätigkeiten | 1 | Haare föhnen
+Tätigkeiten | 1 | Eis essen
+Tätigkeiten | 1 | Klettern
+Tätigkeiten | 1 | Surfen
+Gegenstände | 1 | Regenschirm
+Gegenstände | 1 | Staubsauger
+Gegenstände | 1 | Kühlschrank
+Gegenstände | 1 | Trampolin
+Gegenstände | 1 | Luftballon
+Gegenstände | 1 | Zahnbürste
+Gegenstände | 1 | Fernglas
+Gegenstände | 1 | Hängematte
+Gegenstände | 1 | Rasenmäher
+Gegenstände | 1 | Kaugummi
+Gegenstände | 1 | Waschmaschine
+Gegenstände | 1 | Fahrstuhl
+Gegenstände | 1 | Leiter
+Gegenstände | 1 | Kompass
+Gegenstände | 1 | Schaukel
+Gegenstände | 1 | Bügeleisen
+Gegenstände | 1 | Rollschuhe
+Gegenstände | 1 | Wecker
+Situationen | 2 | Im Stau stehen
+Situationen | 2 | Verschlafen
+Situationen | 2 | Auf Glatteis ausrutschen
+Situationen | 2 | Den Bus verpassen
+Situationen | 2 | Ein Insekt im Zimmer
+Situationen | 2 | Im Fahrstuhl stecken
+Situationen | 2 | Erster Schultag
+Situationen | 2 | Lottogewinn
+Situationen | 2 | Zwiebeln schneiden
+Situationen | 2 | Barfuß auf einen Legostein treten
+Situationen | 2 | Handy fällt ins Wasser
+Situationen | 2 | Schluckauf
+Situationen | 2 | Kalte Dusche
+Situationen | 2 | Achterbahnfahrt
+Situationen | 2 | Beim Zahnarzt
+Situationen | 2 | Zu scharf gegessen
+Fantasie | 1 | Drache
+Fantasie | 1 | Einhorn
+Fantasie | 1 | Vampir
+Fantasie | 1 | Roboter
+Fantasie | 1 | Meerjungfrau
+Fantasie | 1 | Zombie
+Fantasie | 1 | Hexe
+Fantasie | 1 | Riese
+Fantasie | 1 | Gespenst
+Fantasie | 1 | Superheldin
+Fantasie | 1 | Alien
+Fantasie | 1 | Ritter
+Fantasie | 1 | Pirat
+Fantasie | 1 | Zwerg
+Fantasie | 1 | Fee
+Fantasie | 1 | Werwolf
+
+# --- Erweiterung ---
+Berühmte Personen | 1 | Albert Einstein
+Berühmte Personen | 1 | Michael Jackson
+Berühmte Personen | 1 | Elvis Presley
+Berühmte Personen | 1 | Napoleon
+Berühmte Personen | 1 | Kleopatra
+Berühmte Personen | 1 | Mozart
+Berühmte Personen | 1 | Harry Potter
+Berühmte Personen | 1 | Charlie Chaplin
+Berühmte Personen | 1 | Marilyn Monroe
+Berühmte Personen | 1 | Der Papst
+Berühmte Personen | 2 | Leonardo da Vinci
+Berühmte Personen | 2 | Beethoven
+Berühmte Personen | 2 | Christoph Kolumbus
+Berühmte Personen | 2 | Julius Caesar
+Berühmte Personen | 2 | Neil Armstrong
+Berühmte Personen | 2 | Marie Curie
+Berühmte Personen | 2 | Freddie Mercury
+Berühmte Personen | 2 | Elton John
+Berühmte Personen | 2 | Lionel Messi
+Berühmte Personen | 2 | Usain Bolt
+Berühmte Personen | 2 | Taylor Swift
+Berühmte Personen | 2 | Barack Obama
+Berühmte Personen | 2 | Queen Elizabeth II.
+Berühmte Personen | 2 | Martin Luther
+Berühmte Personen | 2 | Goethe
+Berühmte Personen | 2 | Picasso
+Berühmte Personen | 2 | Bud Spencer
+Berühmte Personen | 2 | Arnold Schwarzenegger
+Berühmte Personen | 2 | Helene Fischer
+Berühmte Personen | 2 | Michael Schumacher
+Berühmte Personen | 3 | Sigmund Freud
+Berühmte Personen | 3 | Galileo Galilei
+Berühmte Personen | 3 | Vincent van Gogh
+Berühmte Personen | 3 | Johann Sebastian Bach
+Berühmte Personen | 3 | Mahatma Gandhi
+Berühmte Personen | 3 | Nelson Mandela
+Berühmte Personen | 3 | Frida Kahlo
+Berühmte Personen | 3 | Isaac Newton
+Berühmte Personen | 3 | Charles Darwin
+Berühmte Personen | 3 | Steve Jobs
+Berühmte Personen | 3 | Karl der Große
+Berühmte Personen | 3 | Dschingis Khan
+Berühmte Personen | 3 | Florence Nightingale
+Berühmte Personen | 3 | Amelia Earhart
+Berühmte Personen | 3 | Bob Marley
+Figuren | 1 | Weihnachtsmann
+Figuren | 1 | Osterhase
+Figuren | 1 | Spider-Man
+Figuren | 1 | Batman
+Figuren | 1 | Pippi Langstrumpf
+Figuren | 1 | Biene Maja
+Figuren | 1 | Micky Maus
+Figuren | 1 | Sherlock Holmes
+Figuren | 1 | James Bond
+Figuren | 1 | Rotkäppchen
+Figuren | 2 | Darth Vader
+Figuren | 2 | Shrek
+Figuren | 2 | Pinocchio
+Figuren | 2 | Tarzan
+Figuren | 2 | Robin Hood
+Figuren | 2 | Frankenstein
+Figuren | 2 | Super Mario
+Figuren | 2 | Pumuckl
+Figuren | 2 | Winnetou
+Figuren | 2 | Gollum
+Figuren | 2 | Peter Pan
+Figuren | 2 | Aschenputtel
+Figuren | 2 | Die kleine Raupe Nimmersatt
+Figuren | 3 | Don Quijote
+Figuren | 3 | Dracula
+Figuren | 3 | Der Grinch
+Figuren | 3 | Captain Hook
+Figuren | 3 | Mary Poppins
+Figuren | 3 | Rapunzel
+Figuren | 3 | Hans im Glück
+Figuren | 3 | Der gestiefelte Kater
+Figuren | 3 | Rübezahl
+Figuren | 3 | Baron Münchhausen
+Filme & Serien | 1 | Titanic
+Filme & Serien | 1 | König der Löwen
+Filme & Serien | 1 | Star Wars
+Filme & Serien | 1 | Findet Nemo
+Filme & Serien | 1 | Die Eiskönigin
+Filme & Serien | 2 | Jurassic Park
+Filme & Serien | 2 | Der Herr der Ringe
+Filme & Serien | 2 | Fluch der Karibik
+Filme & Serien | 2 | Ghostbusters
+Filme & Serien | 2 | Kevin – Allein zu Haus
+Filme & Serien | 2 | Der weiße Hai
+Filme & Serien | 2 | Mission: Impossible
+Filme & Serien | 2 | Tatort
+Filme & Serien | 2 | Die Simpsons
+Filme & Serien | 2 | Squid Game
+Filme & Serien | 3 | Zurück in die Zukunft
+Filme & Serien | 3 | Matrix
+Filme & Serien | 3 | E.T.
+Filme & Serien | 3 | Dirty Dancing
+Filme & Serien | 3 | Forrest Gump
+Filme & Serien | 3 | Der Pate
+Filme & Serien | 3 | Stranger Things
+Filme & Serien | 3 | Game of Thrones
+Filme & Serien | 3 | Dinner for One
+Filme & Serien | 3 | Das Boot
+Tiere | 1 | Hund
+Tiere | 1 | Hase
+Tiere | 1 | Löwe
+Tiere | 1 | Kuh
+Tiere | 1 | Ente
+Tiere | 1 | Hai
+Tiere | 2 | Faultier
+Tiere | 2 | Flamingo
+Tiere | 2 | Igel
+Tiere | 2 | Specht
+Tiere | 2 | Tintenfisch
+Tiere | 2 | Schildkröte
+Tiere | 2 | Strauß
+Tiere | 2 | Kamel
+Tiere | 2 | Pfau
+Tiere | 3 | Chamäleon
+Tiere | 3 | Gürteltier
+Tiere | 3 | Seepferdchen
+Tiere | 3 | Erdmännchen
+Tiere | 3 | Glühwürmchen
+Tiere | 3 | Stinktier
+Tiere | 3 | Qualle
+Tiere | 3 | Maulwurf
+Berufe | 1 | Arzt
+Berufe | 1 | Lehrerin
+Berufe | 1 | Bäcker
+Berufe | 2 | Dirigent
+Berufe | 2 | Pantomime
+Berufe | 2 | Hochseilartist
+Berufe | 2 | Schornsteinfeger
+Berufe | 2 | Fluglotse
+Berufe | 2 | Tierpflegerin
+Berufe | 3 | Imker
+Berufe | 3 | Bombenentschärfer
+Berufe | 3 | Archäologin
+Berufe | 3 | Sommelier
+Berufe | 3 | Hypnotiseur
+Berufe | 3 | Bauchredner
+Tätigkeiten | 1 | Schwimmen
+Tätigkeiten | 1 | Kochen
+Tätigkeiten | 1 | Schlafen
+Tätigkeiten | 1 | Telefonieren
+Tätigkeiten | 1 | Fotografieren
+Tätigkeiten | 2 | Zelt im Regen aufbauen
+Tätigkeiten | 2 | Wäsche aufhängen
+Tätigkeiten | 2 | Reifen wechseln
+Tätigkeiten | 2 | Bowling spielen
+Tätigkeiten | 2 | Zaubertrick vorführen
+Tätigkeiten | 2 | Kuh melken
+Tätigkeiten | 2 | Spaghetti essen
+Tätigkeiten | 2 | Baby wickeln
+Tätigkeiten | 2 | Schlittschuh laufen
+Tätigkeiten | 3 | Bombe entschärfen
+Tätigkeiten | 3 | Jonglieren
+Tätigkeiten | 3 | Hochzeitstorte anschneiden
+Tätigkeiten | 3 | Möbel aufbauen ohne Anleitung
+Tätigkeiten | 3 | Kontaktlinsen einsetzen
+Tätigkeiten | 3 | Krawatte binden
+Tätigkeiten | 3 | Synchronschwimmen
+Tätigkeiten | 3 | Fallschirmspringen
+Gegenstände | 1 | Handy
+Gegenstände | 1 | Ball
+Gegenstände | 1 | Schere
+Gegenstände | 1 | Kamera
+Gegenstände | 1 | Bett
+Gegenstände | 2 | Staubwedel
+Gegenstände | 2 | Taschenlampe
+Gegenstände | 2 | Mikrofon
+Gegenstände | 2 | Rollstuhl
+Gegenstände | 2 | Sonnenschirm
+Gegenstände | 2 | Wasserpistole
+Gegenstände | 2 | Laptop
+Gegenstände | 3 | Metronom
+Gegenstände | 3 | Sanduhr
+Gegenstände | 3 | Drehtür
+Gegenstände | 3 | Rolltreppe
+Gegenstände | 3 | Pürierstab
+Gegenstände | 3 | Dosenöffner
+Gegenstände | 3 | Wünschelrute
+Situationen | 1 | Geburtstagsparty
+Situationen | 1 | Gewitter
+Situationen | 2 | Bewerbungsgespräch
+Situationen | 2 | Erster Kuss
+Situationen | 2 | Hochzeitsantrag
+Situationen | 2 | Passkontrolle
+Situationen | 2 | Waldbrand löschen
+Situationen | 2 | Stromausfall
+Situationen | 2 | Zahnarztbesuch
+Situationen | 3 | Hai im Pool
+Situationen | 3 | Lift bleibt stecken
+Situationen | 3 | Tür hinter sich zugeschlagen
+Situationen | 3 | Verlaufen im Spiegelkabinett
+Situationen | 3 | Mondlandung
+Situationen | 3 | Elfmeterschießen
+Situationen | 3 | Kirschkern verschluckt
+Fantasie | 1 | Prinzessin
+Fantasie | 1 | König
+Fantasie | 2 | Zyklop
+Fantasie | 2 | Mumie
+Fantasie | 2 | Kobold
+Fantasie | 2 | Sensenmann
+Fantasie | 3 | Yeti
+Fantasie | 3 | Phönix
+Fantasie | 3 | Minotaurus
+Fantasie | 3 | Golem
+Fantasie | 3 | Sphinx
+Sport | 1 | Fußball
+Sport | 1 | Tennis
+Sport | 1 | Boxen
+Sport | 1 | Skifahren
+Sport | 2 | Golf
+Sport | 2 | Basketball
+Sport | 2 | Gewichtheben
+Sport | 2 | Bogenschießen
+Sport | 2 | Rudern
+Sport | 2 | Reiten
+Sport | 3 | Curling
+Sport | 3 | Fechten
+Sport | 3 | Stabhochsprung
+Sport | 3 | Rhythmische Sportgymnastik
+Sport | 3 | Skispringen
+Sport | 3 | Sumo-Ringen
+Essen | 1 | Spaghetti
+Essen | 1 | Pizza
+Essen | 1 | Banane
+Essen | 1 | Eis am Stiel
+Essen | 2 | Popcorn
+Essen | 2 | Zuckerwatte
+Essen | 2 | Brezel
+Essen | 2 | Hotdog
+Essen | 2 | Wackelpudding
+Essen | 3 | Hummer
+Essen | 3 | Fondue
+Essen | 3 | Sushi
+Essen | 3 | Austern
+18+ | 1 | Flirten an der Bar
+18+ | 1 | Erstes Date
+18+ | 1 | Liebesbrief schreiben
+18+ | 2 | Walk of Shame
+18+ | 2 | Strip-Tanz
+18+ | 2 | Speed-Dating
+18+ | 2 | Kater am Morgen
+18+ | 2 | Heimlich aus dem Fenster klettern
+18+ | 2 | Dating-App wischen
+18+ | 3 | Peinliche Sprachnachricht
+18+ | 3 | Candle-Light-Dinner
+18+ | 3 | Junggesellenabschied
+18+ | 3 | Erwischt beim Knutschen
+18+ | 3 | Massage
+18+ | 3 | Heiratsantrag mit Ring im Glas
+18+ | 3 | Schlafwandeln nach der Party
+Figuren | 1 | Weihnachtself
+Berühmte Personen | 2 | Cristiano Ronaldo
+Berühmte Personen | 2 | Rihanna
+Berühmte Personen | 2 | Lady Gaga
+Berühmte Personen | 2 | Elon Musk
+Berühmte Personen | 2 | Thomas Gottschalk
+Berühmte Personen | 2 | Heidi Klum
+Berühmte Personen | 2 | Dieter Bohlen
+Berühmte Personen | 2 | Jackie Chan
+Berühmte Personen | 2 | Mr. Bean
+Berühmte Personen | 3 | Wilhelm Tell
+Berühmte Personen | 3 | Jeanne d'Arc
+Berühmte Personen | 3 | Marco Polo
+Berühmte Personen | 3 | Johannes Gutenberg
+Berühmte Personen | 3 | Ludwig II.
+Berühmte Personen | 3 | Cäsar und Kleopatra
+Berühmte Personen | 3 | Einstein mit Zunge raus
+Figuren | 1 | Superman
+Figuren | 1 | Schneemann Olaf
+Figuren | 2 | Hulk
+Figuren | 2 | Wonder Woman
+Figuren | 2 | Obelix
+Figuren | 2 | Yoda
+Figuren | 2 | Kermit der Frosch
+Figuren | 2 | Sandmännchen
+Figuren | 3 | Jack Sparrow
+Figuren | 3 | Hermine Granger
+Figuren | 3 | Hannibal Lecter
+Figuren | 3 | Der Hauptmann von Köpenick
+Figuren | 3 | Pinky und Brain
+Filme & Serien | 2 | Toy Story
+Filme & Serien | 2 | Rocky
+Filme & Serien | 2 | Sissi
+Filme & Serien | 3 | Inception
+Filme & Serien | 3 | Breaking Bad
+Filme & Serien | 3 | Der Schuh des Manitu
+Filme & Serien | 3 | Die Sendung mit der Maus
+Filme & Serien | 3 | Wer wird Millionär?
+Situationen | 1 | Weihnachtsbaum schmücken
+Situationen | 2 | Fliege im Auto
+Situationen | 2 | Mücke im Schlafzimmer
+Situationen | 2 | Eis tropft beim Essen
+Situationen | 2 | Auf dem Konzert ganz vorne
+Situationen | 3 | Im Kino falschen Saal erwischt
+Situationen | 3 | Handy fällt ins Klo
+Situationen | 3 | Gewinner beim Bingo
+Situationen | 3 | Fahrstuhl mit dem Chef
+Tätigkeiten | 2 | Kartoffeln schälen
+Tätigkeiten | 2 | Kühlschrank leer finden
+Tätigkeiten | 2 | Hund ausführen
+Tätigkeiten | 3 | Klavier stimmen
+Tätigkeiten | 3 | Schlagzeug spielen
+Tätigkeiten | 3 | Pfannkuchen wenden
+Tiere | 2 | Pinguin auf Eis
+Tiere | 2 | Papagei
+Tiere | 3 | Oktopus
+Tiere | 3 | Flughörnchen
+Gegenstände | 2 | Föhn
+Gegenstände | 2 | Kuckucksuhr
+Gegenstände | 3 | Rasensprenger
+Gegenstände | 3 | Bierdeckel
+Essen | 2 | Döner
+Essen | 3 | Spaghetti-Eis
+Sport | 3 | Eiskunstlauf
+18+ | 2 | Brautstrauß fangen
+18+ | 3 | Nacktschnecke im Salat
+18+ | 3 | Lap Dance
+
+# --- Erweiterung v3 ---
+Tiere | 1 | Maus
+Tiere | 1 | Schwein
+Tiere | 1 | Schaf
+Tiere | 1 | Bär
+Tiere | 1 | Tiger
+Tiere | 1 | Fuchs
+Tiere | 1 | Wal
+Tiere | 1 | Esel
+Tiere | 1 | Ziege
+Tiere | 1 | Wolf
+Tiere | 2 | Koala
+Tiere | 2 | Nashorn
+Tiere | 2 | Storch
+Tiere | 2 | Biber
+Tiere | 2 | Ameise
+Tiere | 2 | Eule
+Tiere | 2 | Zebra
+Tiere | 2 | Giraffe
+Tiere | 2 | Hamster
+Tiere | 2 | Lama
+Tiere | 2 | Waschbär
+Tiere | 2 | Panda
+Tiere | 3 | Kolibri
+Tiere | 3 | Nilpferd
+Tiere | 3 | Skorpion
+Tiere | 3 | Schnecke
+Tiere | 3 | Truthahn
+Tiere | 3 | Fischreiher
+Tiere | 3 | Kakerlake
+Tiere | 3 | Wiesel
+Tiere | 3 | Mammut
+Tiere | 3 | Hyäne
+Tiere | 3 | Leguan
+Tiere | 2 | Kranich
+Tiere | 2 | Marienkäfer
+Berufe | 1 | Polizist
+Berufe | 1 | Lehrer
+Berufe | 1 | Krankenschwester
+Berufe | 1 | Bäuerin
+Berufe | 1 | Maler
+Berufe | 1 | Sänger
+Berufe | 1 | Busfahrer
+Berufe | 1 | Clown
+Berufe | 1 | Verkäufer
+Berufe | 2 | Tierarzt
+Berufe | 2 | Elektrikerin
+Berufe | 2 | Klempner
+Berufe | 2 | Tischler
+Berufe | 2 | Journalistin
+Berufe | 2 | Richter
+Berufe | 2 | Taxifahrer
+Berufe | 2 | Hausmeister
+Berufe | 2 | Metzger
+Berufe | 2 | Optikerin
+Berufe | 2 | Programmierer
+Berufe | 2 | Fitnesstrainerin
+Berufe | 2 | Model
+Berufe | 2 | Nachrichtensprecherin
+Berufe | 2 | Müllmann
+Berufe | 2 | Kassiererin
+Berufe | 2 | Bibliothekarin
+Berufe | 2 | Schneider
+Berufe | 2 | Detektivin
+Berufe | 3 | Kapitän
+Berufe | 3 | Psychologin
+Berufe | 3 | Goldschmied
+Berufe | 3 | Förster
+Berufe | 3 | Lokführer
+Berufe | 3 | Winzerin
+Berufe | 3 | Kammerjäger
+Berufe | 3 | Souffleuse
+Berufe | 3 | Chirurg
+Berufe | 3 | Hufschmied
+Berufe | 3 | Dompteur
+Berufe | 3 | Fensterputzer am Hochhaus
+Berufe | 3 | Stuntfrau
+Berufe | 3 | Auktionator
+Berufe | 3 | Glasbläser
+Berufe | 3 | Masseur
+Berufe | 3 | Hebamme
+Berufe | 3 | Fahrlehrerin
+Berufe | 3 | Pizzabäcker
+Berufe | 3 | Barkeeper
+Tätigkeiten | 1 | Duschen
+Tätigkeiten | 1 | Lesen
+Tätigkeiten | 1 | Malen
+Tätigkeiten | 1 | Singen
+Tätigkeiten | 1 | Laufen
+Tätigkeiten | 1 | Winken
+Tätigkeiten | 1 | Essen mit Stäbchen
+Tätigkeiten | 1 | Ball werfen
+Tätigkeiten | 2 | Kaffee kochen
+Tätigkeiten | 2 | Teig kneten
+Tätigkeiten | 2 | Schuhe binden
+Tätigkeiten | 2 | Koffer packen
+Tätigkeiten | 2 | Brief schreiben
+Tätigkeiten | 2 | Nägel lackieren
+Tätigkeiten | 2 | Holz hacken
+Tätigkeiten | 2 | Auto waschen
+Tätigkeiten | 2 | Blumen gießen
+Tätigkeiten | 2 | Bett beziehen
+Tätigkeiten | 2 | Pfeife rauchen
+Tätigkeiten | 2 | Tauziehen
+Tätigkeiten | 2 | Drachen steigen lassen
+Tätigkeiten | 2 | Schminken
+Tätigkeiten | 2 | Rasieren
+Tätigkeiten | 3 | Fahrradreifen flicken
+Tätigkeiten | 3 | Nähen
+Tätigkeiten | 3 | Hufeisen werfen
+Tätigkeiten | 3 | Kerze auspusten
+Tätigkeiten | 3 | Muscheln sammeln
+Tätigkeiten | 3 | Teppich klopfen
+Tätigkeiten | 3 | Ikea-Schrank tragen
+Tätigkeiten | 3 | Dartpfeil werfen
+Tätigkeiten | 3 | Lasso schwingen
+Tätigkeiten | 3 | Pizza in die Luft werfen
+Tätigkeiten | 3 | Klopapier abrollen
+Gegenstände | 1 | Tisch
+Gegenstände | 1 | Stuhl
+Gegenstände | 1 | Tür
+Gegenstände | 1 | Uhr
+Gegenstände | 1 | Brille
+Gegenstände | 1 | Löffel
+Gegenstände | 1 | Buch
+Gegenstände | 1 | Hammer
+Gegenstände | 1 | Fernseher
+Gegenstände | 1 | Kerze
+Gegenstände | 2 | Toaster
+Gegenstände | 2 | Mixer
+Gegenstände | 2 | Wasserkocher
+Gegenstände | 2 | Tacker
+Gegenstände | 2 | Kopfhörer
+Gegenstände | 2 | Bohrmaschine
+Gegenstände | 2 | Klappstuhl
+Gegenstände | 2 | Gießkanne
+Gegenstände | 2 | Spritze
+Gegenstände | 2 | Bumerang
+Gegenstände | 2 | Schraubenzieher
+Gegenstände | 2 | Brieföffner
+Gegenstände | 2 | Nudelholz
+Gegenstände | 2 | Korkenzieher
+Gegenstände | 2 | Zollstock
+Gegenstände | 3 | Mausefalle
+Gegenstände | 3 | Feuerlöscher
+Gegenstände | 3 | Schneebesen
+Gegenstände | 3 | Springseil
+Gegenstände | 3 | Thermoskanne
+Gegenstände | 3 | Heftklammer
+Gegenstände | 3 | Kaffeemühle
+Gegenstände | 3 | Schneeschaufel
+Gegenstände | 3 | Teebeutel
+Gegenstände | 3 | Wäscheklammer
+Gegenstände | 3 | Briefkasten
+Gegenstände | 3 | Ampel
+Gegenstände | 3 | Parkuhr
+Gegenstände | 3 | Schubkarre
+Situationen | 1 | Geburtstagskerzen auspusten
+Situationen | 1 | Im Regen ohne Schirm
+Situationen | 1 | Zu spät zur Arbeit
+Situationen | 1 | Eis fällt runter
+Situationen | 1 | Schlüssel vergessen
+Situationen | 2 | Stromschlag am Weidezaun
+Situationen | 2 | Im Schnee steckenbleiben
+Situationen | 2 | Erster Arbeitstag
+Situationen | 2 | Blind Date im Restaurant
+Situationen | 2 | Dusche wird plötzlich kalt
+Situationen | 2 | Sonnenbrand am ersten Urlaubstag
+Situationen | 2 | Wespe am Kuchen
+Situationen | 2 | Parkplatz suchen
+Situationen | 2 | Am Flughafen das Gate suchen
+Situationen | 2 | Selfie mit einem Star
+Situationen | 2 | Kinderwagen schieben auf Kopfsteinpflaster
+Situationen | 2 | Fußball ins Fenster
+Situationen | 2 | Toast verbrennt
+Situationen | 2 | Taxi heranwinken
+Situationen | 3 | Ikea-Anleitung verstehen
+Situationen | 3 | Zu viel Wasabi
+Situationen | 3 | Überraschungsparty verraten
+Situationen | 3 | Auf der Hochzeit den Ex treffen
+Situationen | 3 | Mitten im Vortrag den Faden verlieren
+Situationen | 3 | Vor dem Chef niesen
+Situationen | 3 | WLAN fällt beim Spiel aus
+Situationen | 3 | Getränk über die Hose verschüttet
+Situationen | 3 | Im Fitnessstudio vom Laufband fallen
+Situationen | 3 | Lied im Radio, das man hasst
+Situationen | 3 | Spinne in der Dusche
+Situationen | 3 | Sich bei einer Auktion versehentlich melden
+Situationen | 3 | Einparken mit Publikum
+Situationen | 3 | Nachts Geräusche im Haus hören
+Situationen | 3 | Falsches Kind im Kindergarten abholen
+Situationen | 3 | Auf Socken über nassen Boden
+Situationen | 3 | Brief an die falsche Adresse
+Fantasie | 1 | Engel
+Fantasie | 1 | Teufel
+Fantasie | 1 | Königin
+Fantasie | 1 | Prinz
+Fantasie | 1 | Wikinger
+Fantasie | 1 | Ninja
+Fantasie | 1 | Cowboy
+Fantasie | 1 | Burgfräulein
+Fantasie | 2 | Troll
+Fantasie | 2 | Elfe
+Fantasie | 2 | Pegasus
+Fantasie | 2 | Kentaur
+Fantasie | 2 | Gargoyle
+Fantasie | 2 | Wassermann
+Fantasie | 2 | Höhlenmensch
+Fantasie | 2 | Gladiator
+Fantasie | 2 | Samurai
+Fantasie | 2 | Musketier
+Fantasie | 2 | Hofnarr
+Fantasie | 2 | Dschinn aus der Lampe
+Fantasie | 2 | Weihnachtsengel
+Fantasie | 2 | Osterhase im Dienst
+Fantasie | 2 | Zahnfee
+Fantasie | 2 | Bösewicht
+Fantasie | 2 | Zeitreisender
+Fantasie | 2 | Cyborg
+Fantasie | 2 | Astronaut auf dem Mars
+Fantasie | 3 | Medusa
+Fantasie | 3 | Poseidon
+Fantasie | 3 | Zeus mit Blitz
+Fantasie | 3 | Hydra
+Fantasie | 3 | Banshee
+Fantasie | 3 | Nixe
+Fantasie | 3 | Leprechaun
+Fantasie | 3 | Rattenfänger von Hameln
+Fantasie | 3 | Gestiefelter Kater
+Fantasie | 3 | Schneekönigin
+Fantasie | 3 | Rumpelstilzchen
+Fantasie | 3 | Lebkuchenmann
+Fantasie | 3 | Zauberlehrling
+Fantasie | 3 | Geist aus der Flasche
+Fantasie | 3 | Spukende Rüstung
+Fantasie | 3 | Hexe auf dem Besen
+Fantasie | 3 | Drachenreiter
+Fantasie | 3 | Feuerspucker
+Fantasie | 3 | Waldgeist
+Fantasie | 3 | Kraken
+Fantasie | 3 | Dämon
+Fantasie | 3 | Vampirjäger
+Fantasie | 3 | Zauberkünstler im Zirkus
+Berühmte Personen | 1 | Asterix
+Berühmte Personen | 2 | Charlie Chaplin als Tramp
+Berühmte Personen | 2 | Muhammad Ali
+Berühmte Personen | 2 | Roger Federer
+Berühmte Personen | 2 | Franz Beckenbauer
+Berühmte Personen | 2 | Karl Lagerfeld
+Berühmte Personen | 2 | Elvis auf der Bühne
+Berühmte Personen | 2 | Madonna
+Berühmte Personen | 2 | Tutanchamun
+Berühmte Personen | 3 | Martin Luther King
+Berühmte Personen | 3 | Wolfgang Amadeus Mozart am Klavier
+Berühmte Personen | 3 | Thomas Edison
+Berühmte Personen | 3 | Mutter Teresa
+Berühmte Personen | 3 | Robinson Crusoe
+Berühmte Personen | 3 | Bruce Lee
+Figuren | 1 | Pikachu
+Figuren | 1 | Bob der Baumeister
+Figuren | 1 | SpongeBob
+Figuren | 1 | Hello Kitty
+Figuren | 1 | Feuerwehrmann Sam
+Figuren | 2 | Homer Simpson
+Figuren | 2 | Captain America
+Figuren | 2 | Iron Man
+Figuren | 2 | Thor
+Figuren | 2 | Wickie
+Figuren | 2 | Heidi
+Figuren | 2 | Benjamin Blümchen
+Figuren | 2 | Paddington Bär
+Figuren | 2 | Bugs Bunny
+Figuren | 2 | Popeye
+Figuren | 2 | Garfield
+Figuren | 2 | Der kleine Prinz
+Figuren | 2 | Mowgli
+Figuren | 2 | Balu der Bär
+Figuren | 2 | Pumba
+Figuren | 3 | Lara Croft
+Figuren | 3 | Indiana Jones
+Figuren | 3 | Zorro
+Figuren | 3 | Dumbledore
+Figuren | 3 | Lord Voldemort
+Figuren | 3 | Cruella de Vil
+Figuren | 3 | Käpt'n Blaubär
+Figuren | 3 | Das Krümelmonster
+Figuren | 3 | Sonic
+Figuren | 3 | Pac-Man
+Figuren | 3 | Die Hexe Bibi Blocksberg
+Filme & Serien | 1 | Bambi
+Filme & Serien | 1 | Dschungelbuch
+Filme & Serien | 1 | Cars
+Filme & Serien | 1 | Madagascar
+Filme & Serien | 1 | Ice Age
+Filme & Serien | 2 | Avatar
+Filme & Serien | 2 | Die Schöne und das Biest
+Filme & Serien | 2 | Aladdin
+Filme & Serien | 2 | Mamma Mia!
+Filme & Serien | 2 | Grease
+Filme & Serien | 2 | Pretty Woman
+Filme & Serien | 2 | Men in Black
+Filme & Serien | 2 | Top Gun
+Filme & Serien | 2 | Der Zauberer von Oz
+Filme & Serien | 2 | Das Dschungelcamp
+Filme & Serien | 2 | Die Biene Maja
+Filme & Serien | 2 | Friends
+Filme & Serien | 2 | Wetten, dass..?
+Filme & Serien | 2 | Der Bachelor
+Filme & Serien | 2 | Germany's Next Topmodel
+Filme & Serien | 3 | Der Exorzist
+Filme & Serien | 3 | Psycho
+Filme & Serien | 3 | Terminator
+Filme & Serien | 3 | Der Herr der Ringe: Die Gefährten
+Filme & Serien | 3 | Das Schweigen der Lämmer
+Filme & Serien | 3 | Black Panther
+Filme & Serien | 3 | Die Tribute von Panem
+Filme & Serien | 3 | Twilight
+Filme & Serien | 3 | Haus des Geldes
+Filme & Serien | 3 | The Crown
+Filme & Serien | 3 | Babylon Berlin
+Filme & Serien | 3 | Sesamstraße
+Filme & Serien | 3 | Lindenstraße
+Filme & Serien | 3 | Die drei ???
+Filme & Serien | 3 | Raumschiff Enterprise
+Filme & Serien | 3 | Tom und Jerry
+Filme & Serien | 3 | Der kleine Lord
+Filme & Serien | 3 | Drei Haselnüsse für Aschenbrödel
+Filme & Serien | 3 | Shining
+Sport | 1 | Radfahren
+Sport | 1 | Joggen
+Sport | 1 | Volleyball
+Sport | 1 | Handball
+Sport | 1 | Tischtennis
+Sport | 1 | Weitsprung
+Sport | 1 | Hochsprung
+Sport | 1 | Sackhüpfen
+Sport | 1 | Eierlauf
+Sport | 1 | Rodeln
+Sport | 1 | Snowboarden
+Sport | 1 | Inlineskaten
+Sport | 2 | Eishockey
+Sport | 2 | Badminton
+Sport | 2 | Judo
+Sport | 2 | Karate
+Sport | 2 | Kugelstoßen
+Sport | 2 | Speerwerfen
+Sport | 2 | Wasserball
+Sport | 2 | Langlauf
+Sport | 2 | Rugby
+Sport | 2 | American Football
+Sport | 2 | Baseball
+Sport | 2 | Darts
+Sport | 2 | Billard
+Sport | 2 | Kegeln
+Sport | 2 | Turmspringen
+Sport | 2 | Bergsteigen
+Sport | 2 | Wasserski
+Sport | 2 | Kanufahren
+Sport | 2 | Segeln
+Sport | 2 | Bouldern
+Sport | 2 | Gymnastik
+Sport | 2 | Turnen am Barren
+Sport | 2 | Trampolinspringen
+Sport | 3 | Hürdenlauf
+Sport | 3 | Hammerwerfen
+Sport | 3 | Diskuswerfen
+Sport | 3 | Dressurreiten
+Sport | 3 | Kitesurfen
+Sport | 3 | Squash
+Sport | 3 | Cricket
+Sport | 3 | Polo
+Sport | 3 | Bobfahren
+Sport | 3 | Skeleton
+Sport | 3 | Biathlon
+Sport | 3 | Ringen
+Sport | 3 | Wasserballett
+Sport | 3 | Staffellauf
+Sport | 3 | Torwart beim Elfmeter
+Sport | 3 | Schiedsrichter zeigt Rote Karte
+Sport | 3 | Gewichtheber beim Reißen
+Sport | 3 | Marathon im Ziel
+Sport | 3 | Tour de France Bergetappe
+Sport | 3 | Formel-1-Boxenstopp
+Sport | 3 | Rhönrad
+Sport | 3 | Limbo
+Essen | 1 | Apfel
+Essen | 1 | Burger
+Essen | 1 | Pommes
+Essen | 1 | Suppe
+Essen | 1 | Kuchen
+Essen | 1 | Ei
+Essen | 1 | Zitrone
+Essen | 1 | Wassermelone
+Essen | 1 | Lutscher
+Essen | 1 | Schokolade
+Essen | 1 | Müsli
+Essen | 1 | Brot
+Essen | 1 | Käse
+Essen | 1 | Karotte
+Essen | 2 | Pfannkuchen
+Essen | 2 | Taco
+Essen | 2 | Nudelsuppe
+Essen | 2 | Croissant
+Essen | 2 | Spiegelei
+Essen | 2 | Kokosnuss
+Essen | 2 | Ananas
+Essen | 2 | Maiskolben
+Essen | 2 | Gurke
+Essen | 2 | Zwiebel
+Essen | 2 | Knoblauch
+Essen | 2 | Chili
+Essen | 2 | Kartoffel
+Essen | 2 | Lakritz
+Essen | 2 | Brausepulver
+Essen | 2 | Schaumkuss
+Essen | 2 | Muffin
+Essen | 2 | Donut
+Essen | 2 | Smoothie
+Essen | 2 | Milchshake
+Essen | 2 | Kaffee
+Essen | 2 | Tee
+Essen | 2 | Toast
+Essen | 2 | Pudding
+Essen | 2 | Joghurt
+Essen | 3 | Artischocke
+Essen | 3 | Spargel
+Essen | 3 | Weißwurst
+Essen | 3 | Raclette
+Essen | 3 | Paella
+Essen | 3 | Hummus
+Essen | 3 | Spaghetti aufwickeln
+Essen | 3 | Hochzeitstorte
+Essen | 3 | Lebkuchenherz
+Essen | 3 | Zuckerstange
+Essen | 3 | Glückskeks
+Essen | 3 | Wackelpudding mit Sahne
+Essen | 3 | Schaschlik
+Essen | 3 | Fischbrötchen
+Essen | 3 | Currywurst
+Essen | 3 | Fruchtgummi
+Essen | 3 | Granatapfel
+Essen | 3 | Erdnuss
+Essen | 3 | Walnuss knacken
+Essen | 3 | Sauerkraut
+Essen | 3 | Brezel mit Senf
+Essen | 3 | Champagner
+Essen | 3 | Kaugummiblase
+18+ | 1 | Kuss auf die Wange
+18+ | 1 | Händchenhalten
+18+ | 1 | Zwinkern
+18+ | 1 | Luftkuss
+18+ | 1 | Flaschendrehen
+18+ | 1 | Liebeskummer
+18+ | 1 | Kater nach der Party
+18+ | 1 | Heiratsantrag
+18+ | 1 | Hochzeitsnacht – Braut über die Schwelle tragen
+18+ | 1 | Romantischer Tanz
+18+ | 2 | Nummer zustecken
+18+ | 2 | Tinder-Swipe nach links
+18+ | 2 | Tinder-Swipe nach rechts
+18+ | 2 | Knutschfleck verstecken
+18+ | 2 | Strip-Poker
+18+ | 2 | Bauchtanz
+18+ | 2 | Pole-Dance
+18+ | 2 | Schlafzimmerblick
+18+ | 2 | Verführerischer Hüftschwung
+18+ | 2 | Body-Shot
+18+ | 2 | Tequila mit Salz und Zitrone
+18+ | 2 | Betrunken SMS schreiben
+18+ | 2 | Morgens fremdes Bett
+18+ | 2 | Unterwäsche-Shopping
+18+ | 2 | Kondom kaufen
+18+ | 2 | Liebesschloss an der Brücke
+18+ | 2 | Champagner aus dem Schuh
+18+ | 2 | Rosen verteilen
+18+ | 2 | Kuschelparty
+18+ | 2 | Paartherapie
+18+ | 2 | Erwischt von den Eltern
+18+ | 2 | Nacktbaden
+18+ | 2 | Sauna mit Fremden
+18+ | 2 | Sexy Feuerwehrmann
+18+ | 2 | Männerstrip
+18+ | 2 | Ehekrach
+18+ | 2 | Eifersüchtiger Partner
+18+ | 2 | Wasserbett
+18+ | 2 | Liebesbrief im Briefkasten
+18+ | 3 | Walk of Shame mit Schuhen in der Hand
+18+ | 3 | Ex auf der Party treffen
+18+ | 3 | Dirty Dancing Hebefigur
+18+ | 3 | Titanic-Pose am Bug
+18+ | 3 | Ghosting
+18+ | 3 | Sugar Daddy
+18+ | 3 | Midlife-Crisis
+18+ | 3 | Flirt im Fahrstuhl
+18+ | 3 | Romantisches Bad mit Kerzen
+18+ | 3 | Sexy Krankenschwester
+18+ | 3 | Polizist bei der Junggesellinnen-Party
+18+ | 3 | Verliebte Teenager
+18+ | 3 | Fremdgehen fliegt auf
+18+ | 3 | Romeo und Julia am Balkon
+18+ | 3 | Hochzeitstanz mit Fehltritt
+18+ | 3 | Babybauch streicheln
+18+ | 3 | Datingshow-Kandidat
+18+ | 3 | Ring verschluckt
+18+ | 3 | Shotgun-Hochzeit in Las Vegas
+18+ | 3 | Massage mit Öl
+18+ | 3 | Peinliches Morgen-danach-Frühstück
+18+ | 3 | Schwarzlicht-Party
+Filme & Serien | 2 | Die Schlümpfe
+Filme & Serien | 2 | Free Willy
+Filme & Serien | 3 | Jumanji
+Filme & Serien | 3 | Der König der Löwen – Hakuna Matata
+Sport | 2 | Fallrückzieher
+Sport | 3 | Synchronspringen
+Sport | 2 | Minigolf
+Essen | 2 | Eis am Stiel lutschen

@@ -1,0 +1,127 @@
+# Spion – Kategorie | Schwierigkeit | Ort | Rolle, Rolle, …
+
+# --- Bestand ---
+Fantasie & Geschichte | 1 | Piratenschiff | Kapitän, Smutje, Matrose, Papagei-Pfleger, Schatzkartenleser, Ausguck, Gefangener
+Fantasie & Geschichte | 1 | Raumstation | Kommandantin, Techniker, Forscherin, Weltraumtourist, Koch, Ärztin, Roboter
+Arbeit | 1 | Krankenhaus | Chirurgin, Pfleger, Patient, Besucherin, Hausmeister, Notärztin, Praktikant
+Alltag | 1 | Schule | Direktorin, Hausmeister, Schüler, Referendarin, Schulkoch, Sekretärin, Elternteil
+Reisen | 1 | Kreuzfahrtschiff | Kapitänin, Animateur, Passagier, Kellner, Bordärztin, Musiker, Zimmermädchen
+Freizeit | 1 | Zirkus | Clown, Akrobatin, Dompteur, Zuschauer, Zauberin, Popcornverkäufer, Direktor
+Alltag | 1 | Bäckerei | Bäckerin, Lehrling, Kunde, Lieferant, Verkäuferin, Konditor, Stammgast
+Freizeit | 1 | Fußballstadion | Torwart, Schiedsrichterin, Fan, Trainer, Ordner, Reporterin, Maskottchen
+Freizeit | 1 | Kino | Filmvorführer, Kassiererin, Pärchen, Popcornverkäufer, Kritikerin, Schläfer, Kind
+Freizeit | 1 | Zoo | Tierpflegerin, Besucher, Tierärztin, Kassierer, Fotografin, Schulklasse, Eisverkäufer
+Reisen | 1 | Flughafen | Pilotin, Sicherheitskontrolle, Reisender, Gepäckträger, Stewardess, Zollbeamter, Vielflieger
+Reisen | 1 | Hotel | Rezeptionistin, Page, Gast, Zimmermädchen, Koch, Hoteldirektorin, Hochzeitspaar
+Arbeit | 1 | Bauernhof | Bäuerin, Traktorfahrer, Tierärztin, Feriengast, Melker, Kind, Erntehelfer
+Arbeit | 1 | U-Boot | Kapitän, Funker, Köchin, Mechanikerin, Navigator, Taucher, Neuling
+Freizeit | 1 | Museum | Wachmann, Führerin, Besucher, Restauratorin, Schulklasse, Kunstdieb, Kurator
+Alltag | 1 | Supermarkt | Kassiererin, Filialleiter, Kunde, Regalauffüller, Sicherheitsmann, Probierstand, Kind
+Freizeit | 1 | Schwimmbad | Bademeister, Schwimmerin, Kind, Kioskbesitzer, Rentner, Turmspringerin, Trainer
+Arbeit | 1 | Polarstation | Forscherin, Koch, Hundeschlittenführer, Pilot, Ärztin, Fotograf, Techniker
+Freizeit | 1 | Weihnachtsmarkt | Glühweinverkäufer, Besucherin, Weihnachtsmann, Kind, Kunsthandwerker, Musiker, Ordnerin
+Arbeit | 1 | Fernsehstudio | Moderatorin, Kameramann, Gast, Maskenbildnerin, Regisseur, Publikum, Praktikantin
+Fantasie & Geschichte | 1 | Ritterburg | König, Ritterin, Hofnarr, Koch, Wache, Prinzessin, Schmied
+Reisen | 1 | Campingplatz | Platzwart, Camperin, Kind, Grillmeister, Wanderer, Hund, Nachbar
+Arbeit | 1 | Bank | Kassiererin, Filialleiter, Kunde, Wachmann, Beraterin, Azubi, Reinigungskraft
+Freizeit | 1 | Freizeitpark | Fahrgeschäftsbetreiberin, Besucher, Maskottchen, Kind, Imbissverkäufer, Sanitäterin, Fotograf
+Alltag | 1 | Hochzeit | Braut, Bräutigam, Trauzeugin, Fotograf, DJ, Tante, Konditor
+Freizeit | 1 | Theater | Schauspielerin, Souffleur, Zuschauer, Regisseurin, Bühnenbildner, Garderobiere, Kritiker
+Arbeit | 1 | Werkstatt | Mechanikerin, Kunde, Lehrling, Meister, Lackierer, Abschleppfahrerin, Hund
+Reisen | 1 | Strand | Rettungsschwimmerin, Surfer, Eisverkäufer, Tourist, Kind, Sandburgbauerin, Strandkorbvermieter
+Alltag | 1 | Bibliothek | Bibliothekarin, Student, Rentner, Kind, Autorin, Hausmeister, Schläfer
+Arbeit | 1 | Gericht | Richterin, Anwalt, Zeuge, Angeklagter, Protokollantin, Wachtmeister, Zuschauerin
+
+# --- Erweiterung ---
+Alltag | 1 | Friseursalon | Friseurin, Kundin, Azubi, Kind, Stammkunde, Farbberaterin, Wartender
+Alltag | 1 | Arztpraxis | Ärztin, Sprechstundenhilfe, Patient, Kind, Rentnerin, Vertreter, Notfall
+Alltag | 1 | Tankstelle | Kassierer, Autofahrerin, LKW-Fahrer, Motorradfahrer, Waschanlagen-Kunde, Nachtschicht, Kind
+Alltag | 1 | Spielplatz | Mutter, Vater, Kleinkind, Großvater, Babysitterin, Schulkind, Hund
+Alltag | 1 | Waschsalon | Student, Besitzerin, Rentner, Pendlerin, Wartender, Reinigungskraft, Tourist
+Alltag | 2 | Post | Schalterbeamtin, Kunde, Paketbote, Rentnerin, Briefmarkensammler, Azubi, Wartender
+Alltag | 2 | Baumarkt | Verkäufer, Heimwerkerin, Handwerker, Paar, Kassiererin, Gabelstaplerfahrer, Kind
+Alltag | 2 | Elternabend | Lehrerin, Vater, Mutter, Elternvertreterin, Hausmeister, Direktor, Zuspätkommer
+Alltag | 2 | Wartezimmer | Patientin, Kind, Rentner, Sprechstundenhilfe, Pharmavertreter, Hypochonder, Begleitung
+Alltag | 2 | Fahrschule | Fahrlehrer, Fahrschülerin, Prüfer, Sekretärin, nervöser Schüler, Mutter, Wiederholer
+Alltag | 3 | Wohnungsbesichtigung | Makler, Interessentin, Vermieterin, Paar, Student, Nachbar, Hausmeister
+Alltag | 3 | Recyclinghof | Mitarbeiter, Heimwerker, Rentnerin, Familie, Sammler, LKW-Fahrer, Umzugshelfer
+Alltag | 3 | Fundbüro | Beamtin, Verlierer, Finder, Tourist, Kind, Polizist, Ehrlicher Finder
+Reisen | 1 | Zug | Schaffnerin, Lokführer, Pendler, Familie, Studentin, Rentner, Speisewagen-Kellner
+Reisen | 1 | Reisebus | Busfahrer, Reiseleiterin, Rentner, Schulklasse, Tourist, Paar, Schlafender
+Reisen | 1 | Ferienhaus | Vermieterin, Familie, Kind, Großmutter, Hund, Nachbar, Putzkraft
+Reisen | 2 | Skihütte | Skilehrer, Hüttenwirtin, Snowboarder, Anfängerin, Bergretter, Familie, Kellner
+Reisen | 2 | Fähre | Kapitän, Matrosin, Autofahrer, Radfahrerin, Kioskverkäufer, Seekranker, Tourist
+Reisen | 2 | Jugendherberge | Herbergsvater, Rucksacktouristin, Schulklasse, Lehrer, Koch, Nachtwächter, Pärchen
+Reisen | 2 | Autobahnraststätte | Kassiererin, LKW-Fahrer, Familie, Motorradfahrer, Reinigungskraft, Pendler, Hund
+Reisen | 2 | Safari | Rangerin, Fahrer, Fotograf, Tourist, Biologin, Kind, Kamerafrau
+Reisen | 3 | Wüstenoase | Kamelführer, Tourist, Händlerin, Nomade, Fotografin, Brunnenbauer, Reiseleiter
+Reisen | 3 | Berghütte | Hüttenwirt, Wanderin, Bergführer, Kletterer, Hund, Hubschrauberpilotin, Familie
+Reisen | 3 | Zollkontrolle | Zöllnerin, Reisender, Schmuggler, Spürhund, Pilot, Familie, Geschäftsfrau
+Reisen | 3 | Nachtzug | Schaffner, Schläfer, Schnarcher, Rucksacktouristin, Paar, Geschäftsmann, Kind
+Freizeit | 1 | Eisdiele | Eisverkäufer, Kind, Mutter, Teenager, Rentner, Hund, Touristin
+Freizeit | 1 | Bowlingbahn | Spielerin, Mitarbeiter, Kindergeburtstag, Profi, Anfänger, Barkeeper, Techniker
+Freizeit | 1 | Minigolfplatz | Kassiererin, Familie, Paar, Kind, Ehrgeiziger, Rentnerin, Jugendgruppe
+Freizeit | 2 | Escape Room | Spielleiterin, Rätselfan, Schüchterner, Anführerin, Zweifler, Geburtstagskind, Techniker
+Freizeit | 2 | Kletterhalle | Trainerin, Sicherer, Anfänger, Profi, Kind, Thekenkraft, Routenschrauber
+Freizeit | 2 | Konzert | Sängerin, Gitarrist, Fan, Security, Techniker, Merchandise-Verkäuferin, Groupie
+Freizeit | 2 | Musikfestival | Festivalbesucherin, Musiker, Security, Sanitäter, Zeltnachbar, Food-Truck-Koch, Toilettenreiniger
+Freizeit | 2 | Tanzschule | Tanzlehrerin, Paar, Anfänger, Turniertänzerin, Schüchterner, DJ, Mutter
+Freizeit | 2 | Golfplatz | Golfer, Caddie, Platzwart, Anfängerin, Clubpräsident, Gärtner, Sponsor
+Freizeit | 3 | Schachturnier | Großmeisterin, Schiedsrichter, Zuschauer, Kind, Kommentator, Herausforderer, Sponsor
+Freizeit | 3 | Kunstausstellung | Künstlerin, Galerist, Kritiker, Sammlerin, Besucher, Sicherheitsmann, Kellner
+Freizeit | 3 | Planetarium | Sprecherin, Schulklasse, Astronom, Paar, Kind, Techniker, Rentner
+Freizeit | 3 | Pferderennbahn | Jockey, Trainerin, Wettender, Pferdepfleger, Zuschauerin, Ansager, Tierarzt
+Freizeit | 3 | Modenschau | Model, Designerin, Fotograf, Visagistin, Promi, Journalistin, Sicherheitsmann
+Arbeit | 1 | Büro | Chefin, Praktikant, Buchhalter, Sekretärin, IT-Techniker, Reinigungskraft, Neue
+Arbeit | 1 | Baustelle | Polier, Maurerin, Kranführer, Architekt, Lehrling, Bauherrin, Elektriker
+Arbeit | 1 | Feuerwache | Feuerwehrmann, Einsatzleiterin, Maschinist, Rettungssanitäter, Hund, Besucher, Neuling
+Arbeit | 2 | Polizeiwache | Kommissarin, Streifenpolizist, Verdächtiger, Zeuge, Anwältin, Praktikant, Hund
+Arbeit | 2 | Restaurantküche | Chefkoch, Souschefin, Tellerwäscher, Kellner, Lieferant, Konditorin, Restaurantkritiker
+Arbeit | 2 | Callcenter | Agentin, Teamleiter, Anrufer, Neuling, Techniker, Qualitätsprüferin, Praktikant
+Arbeit | 2 | Zahnarztpraxis | Zahnärztin, Helfer, Patient, Kind, Angstpatient, Rezeptionistin, Zahntechniker
+Arbeit | 2 | Tierarztpraxis | Tierärztin, Helfer, Hundebesitzer, Katze, Bäuerin, Kind, Papagei
+Arbeit | 2 | Kindergarten | Erzieherin, Leiter, Kind, Mutter, Praktikantin, Koch, Hausmeister
+Arbeit | 2 | Supermarkt-Lager | Lagerist, Gabelstaplerfahrerin, Filialleiter, Lieferant, Azubi, Inventurhelferin, Kontrolleur
+Arbeit | 3 | Forschungslabor | Professorin, Doktorand, Laborassistentin, Versuchsperson, Sicherheitsbeauftragter, Praktikant, Reinigungskraft
+Arbeit | 3 | Kraftwerk | Ingenieurin, Schichtleiter, Techniker, Besuchergruppe, Sicherheitsmann, Azubi, Kantinenkoch
+Arbeit | 3 | Zeitungsredaktion | Chefredakteurin, Reporter, Fotografin, Volontär, Lektor, Grafikerin, Informant
+Arbeit | 3 | Ölplattform | Bohrmeister, Ingenieurin, Koch, Hubschrauberpilot, Sanitäterin, Taucher, Neuling
+Arbeit | 3 | Druckerei | Drucker, Grafikerin, Kunde, Azubi, Lagerist, Chefin, Techniker
+Arbeit | 3 | Wahllokal | Wahlhelferin, Wähler, Vorsteher, Journalistin, Erstwähler, Rentnerin, Hausmeister
+Fantasie & Geschichte | 1 | Märchenschloss | Prinzessin, König, Hofnarr, Drache, Ritter, Köchin, Zauberer
+Fantasie & Geschichte | 1 | Dinosaurierpark | Paläontologin, Wärter, Tourist, Kind, T-Rex, Tierärztin, Parkdirektor
+Fantasie & Geschichte | 2 | Hexenschule | Zauberschüler, Direktorin, Hausmeister, Eule, Zaubertranklehrer, Geist, Bibliothekarin
+Fantasie & Geschichte | 2 | Römisches Kolosseum | Gladiator, Kaiser, Zuschauer, Löwe, Händlerin, Wache, Ansager
+Fantasie & Geschichte | 2 | Wilder Westen Saloon | Sheriff, Barkeeperin, Cowboy, Pianist, Goldsucher, Revolverheld, Postkutscher
+Fantasie & Geschichte | 2 | Mondbasis | Kommandantin, Ingenieur, Ärztin, Botaniker, Roboter, Tourist, Funkerin
+Fantasie & Geschichte | 2 | Geisterbahn | Kassierer, Monster-Darsteller, Fahrgast, Kind, Techniker, Skelett, Paar
+Fantasie & Geschichte | 3 | Pyramide | Pharao, Archäologin, Grabräuber, Mumie, Führer, Priesterin, Arbeiter
+Fantasie & Geschichte | 3 | Wikingerschiff | Häuptling, Ruderer, Krieger, Schildmaid, Koch, Gefangener, Späher
+Fantasie & Geschichte | 3 | Atlantis | Meerjungfrau, Königin, Forscher, Taucherin, Wächter, Krake, Gelehrter
+Fantasie & Geschichte | 3 | Zeitmaschine | Erfinderin, Zeitreisender, Assistent, Ritter, Roboter, Dinosaurier, Journalistin
+Fantasie & Geschichte | 3 | Mittelaltermarkt | Gaukler, Schmiedin, Händler, Bettler, Ritterin, Wirt, Musikant
+Fantasie & Geschichte | 3 | Raumschiff-Brücke | Kapitänin, Steuermann, Alien, Wissenschaftlerin, Funker, Roboter, Blinder Passagier
+18+ | 1 | Nachtclub | Türsteher, DJ, Barkeeperin, Tänzer, Garderobenfrau, Junggeselle, Stammgast
+18+ | 1 | Junggesellenabschied | Bräutigam, Trauzeugin, Kumpel, Stripper, Taxifahrer, Fotografin, Kneipenwirt
+18+ | 2 | Casino | Croupier, Spieler, Sicherheitsmann, Hostess, Pechvogel, Gewinnerin, Barkeeper
+18+ | 2 | Kneipe | Wirt, Stammgast, Kellnerin, Dartspieler, Student, Musiker, Taxifahrer
+18+ | 2 | Tattoo-Studio | Tätowiererin, Kunde, Piercer, Mutige, Ängstlicher, Freund, Rezeptionist
+18+ | 2 | Speed-Dating | Moderatorin, Single, Nervöser, Flirtprofi, Kellner, Heimliche Verliebte, Ex
+18+ | 2 | Hochzeitsnacht-Suite | Braut, Bräutigam, Zimmerservice, Rezeptionistin, Trauzeuge, Fotograf, Zimmermädchen
+18+ | 3 | Erotikmesse | Ausstellerin, Besucher, Security, Moderator, Journalistin, Verkäuferin, Neugieriger
+18+ | 3 | Kater-Frühstück | Gastgeberin, Verkaterter, Schlafgast, Bäcker, Nachbar, Putzkraft, Frühaufsteher
+18+ | 3 | Swinger-Party | Gastgeber, Paar, Single, Türsteherin, Barkeeper, Schüchterner, Neugierige
+18+ | 3 | Dessous-Boutique | Verkäuferin, Kunde, Paar, Beraterin, Nervöser Ehemann, Freundin, Schneider
+18+ | 3 | Après-Ski-Bar | DJ, Skilehrer, Kellnerin, Tourist, Snowboarderin, Türsteher, Schlagersänger
+Alltag | 1 | Bäckerei am Morgen | Bäcker, Verkäuferin, Frühaufsteher, Schulkind, Lieferant, Rentnerin, Jogger
+Alltag | 2 | Umzug | Umzugshelfer, Möbelpacker, Mieterin, Nachbar, Hund, Vermieter, Pizzabote
+Alltag | 2 | Autowerkstatt | Mechaniker, Kundin, Azubi, Abschleppfahrer, Gutachter, Lackiererin, Meister
+Reisen | 1 | Campingbus | Fahrerin, Beifahrer, Hund, Surfer, Tramper, Platzwart, Nachbarin
+Reisen | 2 | Gepäckband | Reisende, Flughafenmitarbeiter, Verlierer, Zöllner, Taxifahrerin, Familie, Geschäftsmann
+Freizeit | 1 | Hallenbad-Rutsche | Bademeister, Kind, Mutter, Teenager, Mutprobe, Kioskverkäuferin, Rentner
+Freizeit | 2 | Karaoke-Bar | Moderator, Sängerin, Schiefsinger, Barkeeper, Geburtstagskind, Schüchterne, Fan
+Arbeit | 1 | Schule im Lehrerzimmer | Direktorin, Referendar, Sportlehrer, Sekretärin, Hausmeister, Vertretung, Elternteil
+Arbeit | 3 | Rettungswagen | Notärztin, Sanitäter, Patient, Fahrer, Angehörige, Praktikant, Polizist
+Fantasie & Geschichte | 2 | Zauberwald | Elfe, Waldhüter, Hexe, Wanderer, sprechender Baum, Einhorn, Troll
+Fantasie & Geschichte | 3 | Goldrausch-Camp | Goldsucher, Händlerin, Sheriff, Koch, Glücksritter, Bankier, Esel
+18+ | 2 | Weinprobe | Winzerin, Sommelier, Genießer, Paar, Kenner, Fahrerin, Touristin

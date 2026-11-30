@@ -1,0 +1,922 @@
+# Tabu-Blitz – Kategorie | Schwierigkeit | Begriff | 5 verbotene Wörter, kommagetrennt
+
+# --- Bestand ---
+Gemischt | 2 | Pizza | Italien, Käse, Teig, Tomate, rund
+Gemischt | 2 | Fahrrad | Rad, treten, Pedal, Lenker, Helm
+Gemischt | 2 | Zahnarzt | Zähne, Bohrer, Praxis, Loch, Schmerz
+Gemischt | 2 | Weihnachten | Dezember, Geschenke, Baum, Fest, Christkind
+Gemischt | 2 | Regenschirm | Regen, nass, aufspannen, Wetter, Schutz
+Gemischt | 2 | Fußball | Tor, Ball, Spiel, Mannschaft, kicken
+Gemischt | 2 | Kühlschrank | kalt, Küche, Lebensmittel, Tür, Strom
+Gemischt | 2 | Pinguin | Vogel, Eis, schwarz, weiß, watscheln
+Gemischt | 2 | Flughafen | Flugzeug, fliegen, Koffer, Urlaub, Start
+Gemischt | 2 | Geburtstag | Kuchen, Kerzen, Geschenk, Jahr, feiern
+Gemischt | 2 | Zahnbürste | Zähne, putzen, Paste, Bad, morgens
+Gemischt | 2 | Kino | Film, Popcorn, Leinwand, Ticket, dunkel
+Gemischt | 2 | Schneemann | Schnee, Karotte, Winter, bauen, Nase
+Gemischt | 2 | Handy | Telefon, anrufen, Smartphone, Akku, Display
+Gemischt | 2 | Bibliothek | Bücher, leihen, leise, lesen, Regal
+Gemischt | 2 | Vampir | Blut, Zähne, Nacht, Dracula, beißen
+Gemischt | 2 | Kaffee | Bohne, Tasse, trinken, morgens, wach
+Gemischt | 2 | Schwimmbad | Wasser, schwimmen, Becken, Bademeister, Rutsche
+Gemischt | 2 | Gitarre | Saiten, Instrument, spielen, Musik, Akkord
+Gemischt | 2 | Feuerwehr | Feuer, löschen, Brand, rot, Sirene
+Gemischt | 2 | Hochzeit | heiraten, Braut, Ring, Kirche, Kleid
+Gemischt | 2 | Astronaut | Weltraum, Rakete, Mond, All, Anzug
+Gemischt | 2 | Brille | Augen, sehen, Gläser, Nase, Optiker
+Gemischt | 2 | Zelt | Camping, schlafen, Hering, draußen, aufbauen
+Gemischt | 2 | Bäcker | Brot, Brötchen, backen, früh, Mehl
+Gemischt | 2 | Achterbahn | Freizeitpark, Looping, schnell, fahren, schreien
+Gemischt | 2 | Wecker | Uhr, klingeln, aufstehen, morgens, Zeit
+Gemischt | 2 | Elefant | Rüssel, groß, grau, Afrika, Stoßzahn
+Gemischt | 2 | Detektiv | Fall, Lupe, ermitteln, Verbrecher, Sherlock
+Gemischt | 2 | Kissen | Bett, Kopf, schlafen, weich, Bezug
+Gemischt | 2 | Zauberer | Zauberstab, Hut, Trick, Magie, Kaninchen
+Gemischt | 2 | Supermarkt | einkaufen, Kasse, Einkaufswagen, Lebensmittel, Regal
+Gemischt | 2 | Leuchtturm | Licht, Meer, Schiff, Küste, Turm
+Gemischt | 2 | Staubsauger | Staub, saugen, putzen, Boden, laut
+Gemischt | 2 | Pirat | Schiff, Schatz, Augenklappe, Meer, Kapitän
+Gemischt | 2 | Hängematte | schaukeln, liegen, Garten, Netz, entspannen
+Gemischt | 2 | Sonnenbrand | Sonne, Haut, rot, Creme, Strand
+Gemischt | 2 | Fernbedienung | Fernseher, Knopf, Sofa, Programm, umschalten
+Gemischt | 2 | Känguru | Australien, springen, Beutel, Tier, hüpfen
+Gemischt | 2 | Karaoke | singen, Mikrofon, Lied, Text, Bühne
+Gemischt | 2 | Dinosaurier | ausgestorben, T-Rex, groß, Urzeit, Fossil
+Gemischt | 2 | Waschmaschine | Wäsche, waschen, Trommel, schleudern, Kleidung
+Gemischt | 2 | Picknick | Decke, Korb, draußen, essen, Park
+Gemischt | 2 | Rakete | Weltraum, fliegen, Start, Countdown, Feuer
+Gemischt | 2 | Bergsteigen | Berg, klettern, Gipfel, Seil, hoch
+Gemischt | 2 | Spiegel | Glas, sehen, Bild, Bad, reflektieren
+Gemischt | 2 | Schnecke | langsam, Haus, Schleim, Fühler, kriechen
+Gemischt | 2 | Hausaufgaben | Schule, Lehrer, Heft, machen, nachmittags
+Gemischt | 2 | Toaster | Brot, Toast, Küche, heiß, springen
+Gemischt | 2 | Gespenst | Geist, Laken, spuken, Buh, Nacht
+Gemischt | 2 | Marathon | laufen, Kilometer, Rennen, lang, Ziel
+Gemischt | 2 | Schokolade | süß, Kakao, braun, Tafel, naschen
+Gemischt | 2 | Klassenfahrt | Schule, Reise, Lehrer, Jugendherberge, Klasse
+Gemischt | 2 | Seifenblase | Seife, pusten, platzen, rund, schillern
+Gemischt | 2 | Tiefsee | Meer, tief, dunkel, Fisch, Wasser
+Gemischt | 2 | Flohmarkt | gebraucht, verkaufen, Stand, kaufen, Trödel
+Gemischt | 2 | Gewitter | Blitz, Donner, Regen, Wetter, Sturm
+Gemischt | 2 | Kreuzworträtsel | Rätsel, Kästchen, Wort, senkrecht, waagerecht
+Gemischt | 2 | Liebesbrief | Liebe, schreiben, Herz, verliebt, Brief
+Gemischt | 2 | Ausrede | Lüge, Grund, Entschuldigung, erfinden, Schuld
+Gemischt | 2 | Gruppenchat | Nachricht, Handy, Gruppe, schreiben, Emoji
+Gemischt | 2 | Kater am Morgen | Katze, Kopfschmerz, Party, müde, Nacht
+
+# --- Erweiterung ---
+Essen | 1 | Spaghetti | Nudeln, Italien, Soße, lang, Tomate
+Essen | 1 | Banane | gelb, Affe, krumm, Obst, schälen
+Essen | 1 | Pommes | Kartoffel, frittiert, Ketchup, Mayo, Imbiss
+Essen | 1 | Erdbeere | rot, Sommer, Frucht, Sahne, Feld
+Essen | 1 | Brot | Bäcker, backen, Scheibe, Butter, Mehl
+Essen | 1 | Ei | Huhn, Frühstück, Schale, kochen, Ostern
+Essen | 2 | Döner | Fleisch, Spieß, türkisch, Brot, Soße
+Essen | 2 | Popcorn | Kino, Mais, süß, salzig, platzen
+Essen | 2 | Lebkuchen | Weihnachten, Nürnberg, Herz, Gewürz, Markt
+Essen | 2 | Zitrone | sauer, gelb, Saft, Limonade, Frucht
+Essen | 2 | Müsli | Frühstück, Milch, Haferflocken, Schüssel, Löffel
+Essen | 2 | Käsefondue | Schweiz, schmelzen, Topf, Brot, Gabel
+Essen | 3 | Sushi | Japan, Fisch, Reis, roh, Stäbchen
+Essen | 3 | Knoblauch | Zehe, Geruch, Vampir, Knolle, würzen
+Essen | 3 | Weißwurst | Bayern, München, Senf, Brezel, Frühstück
+Essen | 3 | Kaiserschmarrn | Österreich, Pfannkuchen, Puderzucker, zerreißen, süß
+Tiere & Natur | 1 | Hund | bellen, Haustier, Gassi, Leine, Wau
+Tiere & Natur | 1 | Katze | miauen, Haustier, Maus, Fell, schnurren
+Tiere & Natur | 1 | Biene | Honig, summen, stechen, gelb, Blume
+Tiere & Natur | 1 | Regenbogen | Farben, Regen, Sonne, Himmel, bunt
+Tiere & Natur | 1 | Schnee | weiß, Winter, kalt, Flocke, Schneemann
+Tiere & Natur | 2 | Giraffe | Hals, lang, Afrika, Flecken, groß
+Tiere & Natur | 2 | Krokodil | Zähne, Fluss, Reptil, grün, gefährlich
+Tiere & Natur | 2 | Vulkan | Lava, Ausbruch, Berg, heiß, Asche
+Tiere & Natur | 2 | Wüste | Sand, heiß, trocken, Kamel, Sahara
+Tiere & Natur | 2 | Eule | Nacht, Vogel, weise, Augen, Uhu
+Tiere & Natur | 2 | Mond | Nacht, Himmel, voll, Erde, Licht
+Tiere & Natur | 3 | Gletscher | Eis, Berg, schmelzen, kalt, Alpen
+Tiere & Natur | 3 | Tsunami | Welle, Meer, Erdbeben, Flut, Katastrophe
+Tiere & Natur | 3 | Fledermaus | Nacht, fliegen, Höhle, Vampir, Ultraschall
+Tiere & Natur | 3 | Ebbe | Flut, Meer, Wasser, Watt, Nordsee
+Tiere & Natur | 3 | Chamäleon | Farbe, Zunge, Echse, wechseln, Tarnung
+Orte | 1 | Schule | Lehrer, Schüler, lernen, Klasse, Unterricht
+Orte | 1 | Krankenhaus | Arzt, krank, Bett, Notaufnahme, Patient
+Orte | 1 | Strand | Sand, Meer, Urlaub, Sonne, Muschel
+Orte | 2 | Kirche | Gott, beten, Pfarrer, Glocke, Sonntag
+Orte | 2 | Gefängnis | Zelle, Verbrecher, Gitter, Wärter, eingesperrt
+Orte | 2 | Bahnhof | Zug, Gleis, warten, Fahrkarte, Bahn
+Orte | 2 | Friseur | Haare, schneiden, Schere, Salon, Frisur
+Orte | 2 | Spielplatz | Kinder, Rutsche, Schaukel, Sand, spielen
+Orte | 2 | Hotel | Zimmer, übernachten, Rezeption, Urlaub, Bett
+Orte | 3 | Paris | Frankreich, Eiffelturm, Hauptstadt, Liebe, Louvre
+Orte | 3 | Venedig | Italien, Gondel, Kanal, Wasser, Stadt
+Orte | 3 | Bundestag | Politik, Berlin, Abgeordnete, Reichstag, Regierung
+Orte | 3 | Oktoberfest | München, Wiesn, Bier, Dirndl, Zelt
+Berufe | 1 | Polizist | Uniform, Verbrecher, Streife, Blaulicht, Gesetz
+Berufe | 1 | Lehrer | Schule, Schüler, unterrichten, Tafel, Klasse
+Berufe | 1 | Koch | Küche, Essen, Restaurant, Mütze, kochen
+Berufe | 2 | Pilot | Flugzeug, fliegen, Cockpit, Kapitän, Flughafen
+Berufe | 2 | Briefträger | Post, Brief, Paket, zustellen, gelb
+Berufe | 2 | Bauer | Feld, Hof, Traktor, Kuh, Ernte
+Berufe | 2 | Feuerwehrmann | Feuer, löschen, Schlauch, Brand, rot
+Berufe | 3 | Richter | Gericht, Urteil, Hammer, Anwalt, Recht
+Berufe | 3 | Clown | Zirkus, lustig, Nase, rot, lachen
+Berufe | 3 | Bestatter | Tod, Sarg, Beerdigung, Friedhof, Leiche
+Berufe | 3 | Influencer | Instagram, Follower, Social Media, Werbung, Handy
+Freizeit & Sport | 1 | Schwimmen | Wasser, Becken, Bahn, nass, Schwimmbad
+Freizeit & Sport | 1 | Fahrradfahren | Rad, Pedale, treten, Helm, Lenker
+Freizeit & Sport | 2 | Tennis | Schläger, Ball, Netz, Platz, Aufschlag
+Freizeit & Sport | 2 | Skifahren | Schnee, Piste, Berg, Lift, Winter
+Freizeit & Sport | 2 | Yoga | Matte, Dehnen, Entspannung, Meditation, Pose
+Freizeit & Sport | 2 | Zelten | Zelt, Camping, schlafen, Natur, Schlafsack
+Freizeit & Sport | 2 | Angeln | Fisch, Rute, Haken, Wurm, See
+Freizeit & Sport | 2 | Karten spielen | Karten, Mischen, Skat, Poker, Stich
+Freizeit & Sport | 3 | Schach | König, Dame, Brett, matt, Figur
+Freizeit & Sport | 3 | Tauchen | Wasser, Meer, Sauerstoff, Flasche, tief
+Freizeit & Sport | 3 | Golf | Schläger, Loch, Ball, Rasen, Abschlag
+Freizeit & Sport | 3 | Olympische Spiele | Medaille, Gold, Sportler, Ringe, vier Jahre
+Freizeit & Sport | 3 | Bungee-Jumping | springen, Seil, Brücke, Mut, Gummi
+Technik | 1 | Fernseher | Bildschirm, Programm, schauen, Fernbedienung, Sender
+Technik | 1 | Computer | Tastatur, Maus, Bildschirm, Internet, PC
+Technik | 2 | Internet | online, surfen, WLAN, Google, Netz
+Technik | 2 | Taschenrechner | rechnen, Zahlen, Mathe, Tasten, Ergebnis
+Technik | 2 | Kopfhörer | Ohren, Musik, hören, Kabel, Bluetooth
+Technik | 2 | Mikrowelle | warm, Essen, Küche, Strahlung, Pling
+Technik | 3 | Akku | Strom, laden, leer, Handy, Batterie
+Technik | 3 | Passwort | geheim, Login, Zeichen, vergessen, Sicherheit
+Technik | 3 | Drohne | fliegen, Kamera, Propeller, fernsteuern, Himmel
+Technik | 3 | Navi | Weg, Auto, Route, Karte, Stimme
+Technik | 3 | Roboter | Maschine, Metall, Künstliche Intelligenz, programmieren, Arm
+Alltag | 1 | Zähneputzen | Zahnbürste, Zahnpasta, Mund, morgens, abends
+Alltag | 1 | Einkaufen | Supermarkt, Liste, Kasse, Wagen, kaufen
+Alltag | 2 | Urlaub | Reise, Ferien, Koffer, Hotel, Strand
+Alltag | 2 | Stau | Auto, Autobahn, warten, Verkehr, stehen
+Alltag | 2 | Umzug | Kartons, Wohnung, packen, neu, Möbel
+Alltag | 2 | Kalender | Datum, Termin, Monat, Tag, Woche
+Alltag | 3 | Steuererklärung | Finanzamt, Formular, Geld, Jahr, Belege
+Alltag | 3 | Mülltrennung | Abfall, gelber Sack, Tonne, Papier, Recycling
+Alltag | 3 | Montag | Woche, Anfang, Arbeit, Wochenende, Tag
+Alltag | 3 | Schluckauf | hicksen, Luft, Zwerchfell, erschrecken, Wasser
+Alltag | 3 | Verschlafen | Wecker, spät, aufstehen, Bett, Morgen
+Popkultur | 1 | Weihnachtsmann | Geschenke, Rentier, Bart, rot, Nordpol
+Popkultur | 1 | Harry Potter | Zauberer, Hogwarts, Brille, Narbe, Buch
+Popkultur | 2 | Superman | Held, fliegen, Umhang, Kryptonit, Superkraft
+Popkultur | 2 | Star Wars | Film, Laserschwert, Jedi, Weltraum, Darth Vader
+Popkultur | 2 | Märchen | Grimm, Prinzessin, Es war einmal, Geschichte, Wolf
+Popkultur | 2 | Disney | Micky Maus, Film, Zeichentrick, Prinzessin, Freizeitpark
+Popkultur | 2 | Selfie | Foto, Handy, selbst, Kamera, Instagram
+Popkultur | 3 | Eurovision Song Contest | Lied, Länder, Punkte, Musik, Wettbewerb
+Popkultur | 3 | Titanic | Schiff, Eisberg, Film, sinken, Leonardo
+Popkultur | 3 | James Bond | Agent, 007, Martini, Geheimdienst, Film
+Popkultur | 3 | Netflix | Serie, streamen, Film, Abo, schauen
+Popkultur | 3 | Emoji | Smiley, Handy, Nachricht, Gesicht, gelb
+Popkultur | 3 | Meme | Internet, lustig, Bild, Witz, teilen
+18+ | 1 | Kuss | Lippen, küssen, Mund, Liebe, Schmatzer
+18+ | 1 | Date | Treffen, Essen, Liebe, Flirt, Abend
+18+ | 2 | Flirten | anmachen, Blick, Lächeln, Bar, verliebt
+18+ | 2 | Kater | Alkohol, Kopfschmerzen, Morgen, Party, trinken
+18+ | 2 | Junggesellenabschied | Hochzeit, Freunde, Feiern, Bräutigam, Party
+18+ | 2 | Tinder | App, wischen, Dating, Match, Profil
+18+ | 2 | Ex | früher, Beziehung, Trennung, Freund, vorbei
+18+ | 2 | Liebeskummer | traurig, Herz, Trennung, weinen, verlassen
+18+ | 2 | Knutschfleck | Hals, Kuss, saugen, blau, verstecken
+18+ | 3 | One-Night-Stand | Nacht, einmal, fremd, Bett, Morgen
+18+ | 3 | Unterwäsche | Slip, BH, darunter, Boxershorts, Dessous
+18+ | 3 | Walk of Shame | Morgen, nach Hause, Kleidung, peinlich, Nacht
+18+ | 3 | Flaschendrehen | Flasche, drehen, Kuss, Spiel, Kreis
+18+ | 3 | Striptease | ausziehen, tanzen, Kleidung, langsam, Musik
+18+ | 3 | Seitensprung | fremdgehen, Partner, heimlich, Affäre, betrügen
+18+ | 3 | Kondom | Verhütung, Gummi, Schutz, Sex, Apotheke
+18+ | 3 | Handschellen | Polizei, fesseln, Metall, Schlüssel, Handgelenk
+Essen | 2 | Burger | Brötchen, Fleisch, Fast Food, Käse, McDonald's
+Essen | 2 | Honig | Biene, süß, klebrig, gelb, Brot
+Essen | 3 | Sauerkraut | Kohl, sauer, Deutschland, Würstchen, gegoren
+Essen | 3 | Croissant | Frankreich, Hörnchen, Butter, Frühstück, Bäcker
+Tiere & Natur | 1 | Pferd | reiten, Stall, wiehern, Huf, Sattel
+Tiere & Natur | 1 | Sonne | hell, warm, Himmel, Stern, scheinen
+Tiere & Natur | 2 | Schmetterling | Flügel, Raupe, bunt, fliegen, Blume
+Tiere & Natur | 2 | Hai | Meer, Zähne, Flosse, gefährlich, Fisch
+Tiere & Natur | 3 | Polarlicht | Himmel, Norden, grün, Nacht, Aurora
+Tiere & Natur | 3 | Erdbeben | Boden, wackeln, Richterskala, Katastrophe, Erde
+Tiere & Natur | 3 | Igel | Stacheln, Winterschlaf, klein, Garten, rollen
+Orte | 1 | Zoo | Tiere, Käfig, Gehege, besuchen, Löwe
+Orte | 3 | Museum | Kunst, ausstellen, Bild, Geschichte, Besucher
+Orte | 3 | Berlin | Hauptstadt, Deutschland, Mauer, Brandenburger Tor, Stadt
+Orte | 3 | Freizeitpark | Achterbahn, Fahrgeschäft, Spaß, Eintritt, Schlange
+Berufe | 1 | Arzt | krank, Praxis, Medizin, Patient, Kittel
+Berufe | 2 | Friseurin | Haare, schneiden, Salon, Schere, föhnen
+Berufe | 2 | Kellner | Restaurant, bedienen, Trinkgeld, Tablett, bestellen
+Berufe | 2 | Bäckerin | Brot, Brötchen, backen, früh, Mehl
+Berufe | 3 | Dirigent | Orchester, Taktstock, Musik, leiten, Konzert
+Freizeit & Sport | 1 | Basketball | Korb, Ball, werfen, NBA, dribbeln
+Freizeit & Sport | 2 | Grillen | Würstchen, Kohle, Sommer, Garten, Feuer
+Freizeit & Sport | 2 | Wandern | Berge, laufen, Rucksack, Weg, Natur
+Freizeit & Sport | 2 | Kino gehen | Film, Popcorn, Leinwand, Kinosaal, Ticket
+Freizeit & Sport | 3 | Boxen | Handschuh, Ring, schlagen, Runde, K.O.
+Freizeit & Sport | 3 | Puzzle | Teile, zusammensetzen, Bild, legen, Rand
+Freizeit & Sport | 3 | Formel 1 | Rennen, Auto, schnell, Boxenstopp, Strecke
+Technik | 2 | Fahrstuhl | hoch, runter, Etage, Knopf, Lift
+Technik | 3 | Solarzelle | Sonne, Strom, Dach, Energie, Panel
+Technik | 3 | Bluetooth | kabellos, verbinden, Kopfhörer, Handy, Funk
+Technik | 3 | Künstliche Intelligenz | KI, Computer, denken, Roboter, lernen
+Alltag | 1 | Frühstück | morgens, essen, Brötchen, Kaffee, Müsli
+Alltag | 2 | Wäsche | waschen, Maschine, Kleidung, Trockner, schmutzig
+Alltag | 2 | Pausenbrot | Schule, Brot, Dose, Mittag, essen
+Alltag | 2 | Schlüssel | Tür, aufschließen, Schloss, verlieren, Bund
+Alltag | 3 | Kassenzettel | Bon, einkaufen, Quittung, Supermarkt, Preis
+Alltag | 3 | Nachbar | nebenan, wohnen, Haus, Tür, Wand
+Alltag | 3 | Sonntag | Wochenende, Ruhe, Kirche, frei, Tag
+Popkultur | 1 | Micky Maus | Disney, Maus, Ohren, Comic, Minnie
+Popkultur | 2 | Spider-Man | Spinne, Netz, Held, Peter Parker, Marvel
+Popkultur | 2 | Monopoly | Spiel, Geld, Straße, Hotel, Gefängnis
+Popkultur | 3 | Tatort | Krimi, Sonntag, ARD, Kommissar, Mord
+Popkultur | 3 | Super Mario | Nintendo, Klempner, Pilz, Prinzessin, springen
+Popkultur | 3 | Die Simpsons | gelb, Homer, Serie, Springfield, Zeichentrick
+Popkultur | 3 | Rotkäppchen | Wolf, Großmutter, Korb, Märchen, rot
+18+ | 1 | Verliebt | Liebe, Herz, Schmetterlinge, Bauch, Partner
+18+ | 2 | Candle-Light-Dinner | Kerzen, romantisch, Essen, Abend, Date
+18+ | 2 | Single | allein, Beziehung, Partner, ledig, frei
+18+ | 2 | Heiratsantrag | Ring, Knie, heiraten, fragen, Verlobung
+18+ | 3 | Massage | kneten, Rücken, Öl, entspannen, Hände
+18+ | 3 | Dessous | Unterwäsche, Spitze, sexy, BH, Slip
+18+ | 3 | Anmachspruch | flirten, Satz, Bar, ansprechen, peinlich
+18+ | 3 | Schlafzimmer | Bett, schlafen, Raum, Nacht, Kissen
+Essen | 2 | Waffel | Eisen, Teig, Puderzucker, Kästchen, backen
+Essen | 3 | Gummibärchen | Haribo, bunt, Fruchtgummi, Tüte, Bär
+Tiere & Natur | 2 | Pinguin auf Eis | Antarktis, Vogel, schwarz-weiß, watscheln, kalt
+Tiere & Natur | 3 | Hummel | Biene, brummen, dick, pelzig, fliegen
+Orte | 2 | Kindergarten | Kinder, Erzieherin, spielen, klein, Kita
+Orte | 3 | Baustelle | Kran, Bagger, bauen, Helm, Lärm
+Berufe | 2 | Tierarzt | Tiere, krank, Praxis, Hund, Impfung
+Berufe | 3 | Hausmeister | Schule, reparieren, Schlüssel, Gebäude, Hof
+Freizeit & Sport | 2 | Trampolin | springen, hüpfen, Garten, Netz, Sprung
+Freizeit & Sport | 3 | Sudoku | Zahlen, Rätsel, neun, Kästchen, logisch
+Alltag | 2 | Duschen | Wasser, waschen, Bad, Seife, Shampoo
+Popkultur | 2 | Pippi Langstrumpf | Zöpfe, rot, Pferd, Astrid Lindgren, stark
+18+ | 2 | Brautstrauß | Hochzeit, werfen, Blumen, fangen, Braut
+
+# --- Erweiterung v3 ---
+Gemischt | 1 | Ball | rund, werfen, spielen, Fußball, rollen
+Gemischt | 1 | Hut | Kopf, tragen, Krempe, Mütze, Sonne
+Gemischt | 2 | Leiter | steigen, Sprossen, hoch, Dach, klettern
+Gemischt | 2 | Schatzkarte | Pirat, Kreuz, Gold, finden, Insel
+Gemischt | 2 | Zirkus | Clown, Zelt, Manege, Akrobat, Löwe
+Gemischt | 2 | Bumerang | werfen, zurück, Australien, Holz, fliegen
+Gemischt | 2 | Kompass | Norden, Nadel, Richtung, Süden, wandern
+Gemischt | 2 | Glühbirne | Licht, Lampe, hell, Strom, Edison
+Gemischt | 2 | Flaschenpost | Meer, Nachricht, Glas, Brief, treiben
+Gemischt | 2 | Kuckucksuhr | Vogel, Schwarzwald, Zeit, rufen, Wand
+Gemischt | 2 | Hängebrücke | Seil, wackeln, Fluss, Schlucht, überqueren
+Gemischt | 2 | Lagerfeuer | Holz, Flammen, Stockbrot, Camping, warm
+Gemischt | 2 | Wunschzettel | Weihnachten, Geschenke, schreiben, Liste, Kinder
+Gemischt | 2 | Seifenkiste | Rennen, bauen, bergab, Holz, Räder
+Gemischt | 3 | Déjà-vu | kennen, erlebt, Gefühl, wieder, Französisch
+Gemischt | 3 | Murphys Gesetz | schiefgehen, Regel, Pech, alles, Gesetz
+Gemischt | 3 | Lampenfieber | Bühne, nervös, Auftritt, Angst, Publikum
+Gemischt | 3 | Galgenhumor | Witz, schlimm, lachen, trotzdem, dunkel
+Gemischt | 3 | Schnapsidee | verrückt, Idee, betrunken, spontan, Plan
+Gemischt | 3 | Fernweh | Reisen, Sehnsucht, weg, Heimweh, Urlaub
+Gemischt | 3 | Ohrwurm | Lied, Kopf, Melodie, immer, summen
+Gemischt | 3 | Bauchgefühl | Intuition, spüren, Entscheidung, Instinkt, Magen
+Gemischt | 3 | Eselsbrücke | merken, lernen, Trick, Gedächtnis, Hilfe
+Gemischt | 3 | Kummerkasten | Sorgen, Briefe, Schule, anonym, Box
+Gemischt | 3 | Glückspilz | Glück, Gewinner, Pilz, Pech, Zufall
+Gemischt | 3 | Zeitkapsel | vergraben, Zukunft, öffnen, Erinnerungen, Jahre
+Gemischt | 3 | Wolkenkratzer | Hochhaus, hoch, Stadt, Stockwerke, New York
+Gemischt | 3 | Dominoeffekt | umfallen, Steine, Kette, nacheinander, Reaktion
+Gemischt | 3 | Zungenbrecher | schwierig, sprechen, schnell, Fischers Fritz, Wörter
+Gemischt | 3 | Sandburg | Strand, bauen, Eimer, Schaufel, Meer
+Gemischt | 3 | Bauernregel | Wetter, Spruch, Landwirt, Hahn, Mist
+Essen | 1 | Apfel | Obst, rot, grün, Baum, Saft
+Essen | 1 | Kuchen | backen, Geburtstag, süß, Torte, Stück
+Essen | 1 | Suppe | Löffel, heiß, Teller, Brühe, flüssig
+Essen | 1 | Butter | Brot, gelb, Milch, streichen, Fett
+Essen | 1 | Milch | Kuh, weiß, trinken, Glas, Kühlschrank
+Essen | 1 | Eis | kalt, Waffel, Kugel, Sommer, lecken
+Essen | 1 | Karotte | Möhre, orange, Hase, Gemüse, Wurzel
+Essen | 1 | Kartoffel | Pommes, Knolle, Brei, schälen, Acker
+Essen | 1 | Tomate | rot, Ketchup, Salat, Gemüse, Soße
+Essen | 1 | Nudeln | Pasta, kochen, Italien, Spaghetti, Wasser
+Essen | 1 | Pfannkuchen | Pfanne, Teig, Eier, wenden, flach
+Essen | 1 | Salat | grün, Blätter, Dressing, Schüssel, gesund
+Essen | 1 | Hotdog | Würstchen, Brötchen, Senf, Ketchup, Stand
+Essen | 1 | Wassermelone | grün, rot, Kerne, Sommer, groß
+Essen | 2 | Lasagne | Schichten, Nudelplatten, Hackfleisch, Ofen, Garfield
+Essen | 2 | Gulasch | Ungarn, Fleisch, Paprika, Topf, Soße
+Essen | 2 | Schnitzel | Wiener, paniert, Fleisch, Pommes, klopfen
+Essen | 2 | Bratwurst | grillen, Senf, Thüringen, Fleisch, Brötchen
+Essen | 2 | Currywurst | Berlin, Soße, Pommes, Pulver, scharf
+Essen | 2 | Brezel | Laugen, Salz, Bayern, Knoten, Bäcker
+Essen | 2 | Spiegelei | Ei, Pfanne, Dotter, braten, Frühstück
+Essen | 2 | Rührei | Eier, Pfanne, verquirlen, Frühstück, gelb
+Essen | 2 | Joghurt | Becher, Milch, Löffel, Frucht, Kühlschrank
+Essen | 2 | Ananas | gelb, Frucht, Krone, tropisch, Pizza
+Essen | 2 | Avocado | grün, Kern, Guacamole, Toast, Mexiko
+Essen | 2 | Kokosnuss | Palme, braun, Milch, hart, tropisch
+Essen | 2 | Kirsche | rot, Stein, Baum, Kuchen, klein
+Essen | 2 | Erdnuss | Butter, Schale, Allergie, Nüsse, salzig
+Essen | 2 | Zimt | Gewürz, Stange, braun, Weihnachten, Schnecke
+Essen | 2 | Senf | gelb, scharf, Wurst, Tube, Würstchen
+Essen | 2 | Ketchup | Tomate, rot, Pommes, Flasche, Soße
+Essen | 2 | Mayonnaise | weiß, Pommes, Ei, Soße, Öl
+Essen | 2 | Sahne | schlagen, weiß, Kuchen, Kuh, steif
+Essen | 2 | Quark | Milch, weiß, Löffel, Kuchen, Becher
+Essen | 2 | Marmelade | Brot, Frucht, Glas, süß, Erdbeere
+Essen | 2 | Honigmelone | gelb, süß, Frucht, Kerne, Schinken
+Essen | 2 | Paprika | Gemüse, rot, grün, gelb, Schote
+Essen | 2 | Zwiebel | weinen, schneiden, Schale, Gemüse, Ringe
+Essen | 2 | Lakritz | schwarz, Schnecke, salzig, Bonbon, Holland
+Essen | 2 | Brokkoli | grün, Gemüse, Röschen, Baum, gesund
+Essen | 2 | Muffin | Kuchen, Förmchen, klein, Schokolade, backen
+Essen | 2 | Donut | Loch, rund, Glasur, Simpson, Ring
+Essen | 2 | Pizza Hawaii | Ananas, Schinken, Käse, Insel, Streit
+Essen | 2 | Würstchen | Wurst, Wiener, heiß, Senf, Kinder
+Essen | 2 | Leberkäse | Bayern, Semmel, Fleisch, Scheibe, Senf
+Essen | 3 | Maultaschen | Schwaben, Teig, Füllung, Brühe, Herrgottsbescheißerle
+Essen | 3 | Labskaus | Seemann, Norden, Rote Bete, Hering, Brei
+Essen | 3 | Königsberger Klopse | Kapern, Soße, Fleisch, Bällchen, weiß
+Essen | 3 | Rote Grütze | rot, Beeren, Vanillesoße, Nachtisch, Norden
+Essen | 3 | Bienenstich | Kuchen, Mandeln, Creme, Insekt, stechen
+Essen | 3 | Schwarzwälder Kirschtorte | Sahne, Schokolade, Kirsche, Torte, Wald
+Essen | 3 | Dampfnudel | Hefe, Pfanne, Kruste, süß, Bayern
+Essen | 3 | Flammkuchen | Elsass, dünn, Speck, Zwiebeln, Ofen
+Essen | 3 | Kartoffelpuffer | Reibekuchen, Apfelmus, braten, Pfanne, Kartoffel
+Essen | 3 | Grünkohl | Winter, Pinkel, Gemüse, Norden, Frost
+Essen | 3 | Spargel | weiß, grün, Hollandaise, Frühling, stechen
+Essen | 3 | Zuckerwatte | Jahrmarkt, rosa, Stab, Zucker, flauschig
+Essen | 3 | Tiramisu | Italien, Mascarpone, Kaffee, Löffelbiskuit, Kakao
+Essen | 3 | Paella | Spanien, Reis, Pfanne, Meeresfrüchte, gelb
+Essen | 3 | Guacamole | Avocado, Dip, Mexiko, grün, Nachos
+Essen | 3 | Ratatouille | Gemüse, Frankreich, Ratte, Film, Aubergine
+Essen | 3 | Pumpernickel | Brot, schwarz, Roggen, Westfalen, dunkel
+Essen | 3 | Kaiserschmarrn mit Apfelmus | Teig, Puderzucker, Österreich, zerrupft, Rosinen
+Essen | 3 | Bubble Tea | Perlen, Strohhalm, Tee, Taiwan, bunt
+Essen | 3 | Ramen | Nudeln, Japan, Suppe, Stäbchen, Brühe
+Essen | 3 | Falafel | Kichererbsen, frittiert, Bällchen, orientalisch, Wrap
+Essen | 3 | Ceviche | Fisch, roh, Limette, Peru, sauer
+Essen | 3 | Schokofondue | Schokolade, Früchte, tunken, Spieß, schmelzen
+Essen | 3 | Germknödel | Hefe, Mohn, Pflaumenmus, Vanillesoße, Österreich
+Tiere & Natur | 1 | Löwe | König, Mähne, Afrika, brüllen, Raubkatze
+Tiere & Natur | 1 | Fisch | Wasser, schwimmen, Flosse, Schuppen, Aquarium
+Tiere & Natur | 1 | Vogel | fliegen, Flügel, Nest, Federn, zwitschern
+Tiere & Natur | 1 | Baum | Blätter, Stamm, Wald, Holz, Äste
+Tiere & Natur | 1 | Blume | Blüte, duften, Garten, Strauß, Rose
+Tiere & Natur | 1 | Regen | nass, Wolken, Schirm, Tropfen, Wetter
+Tiere & Natur | 1 | Wolke | Himmel, weiß, Regen, grau, schweben
+Tiere & Natur | 1 | Meer | Wasser, Salz, Wellen, Strand, Ozean
+Tiere & Natur | 1 | Kuh | Milch, Weide, Muh, Bauernhof, Fleck
+Tiere & Natur | 1 | Schwein | rosa, Ferkel, Bauernhof, Ringelschwanz, grunzen
+Tiere & Natur | 1 | Hase | Ohren, Ostern, Karotte, hoppeln, Kaninchen
+Tiere & Natur | 1 | Affe | Banane, Dschungel, klettern, Gorilla, Schimpanse
+Tiere & Natur | 1 | Tiger | Streifen, Raubkatze, gelb, Asien, Dschungel
+Tiere & Natur | 2 | Panda | Bambus, China, schwarz, weiß, Bär
+Tiere & Natur | 2 | Zebra | Streifen, Pferd, Afrika, schwarz, weiß
+Tiere & Natur | 2 | Koala | Australien, Eukalyptus, Bär, Baum, schlafen
+Tiere & Natur | 2 | Wal | Meer, groß, Säugetier, Fontäne, Blauwal
+Tiere & Natur | 2 | Delfin | Meer, schlau, springen, Flipper, Säugetier
+Tiere & Natur | 2 | Papagei | bunt, sprechen, Vogel, nachplappern, Pirat
+Tiere & Natur | 2 | Ameise | klein, Haufen, fleißig, Insekt, Kolonie
+Tiere & Natur | 2 | Spinne | acht, Beine, Netz, Insekt, Angst
+Tiere & Natur | 2 | Frosch | grün, quaken, Teich, Prinz, springen
+Tiere & Natur | 2 | Wolf | Rudel, heulen, Mond, Rotkäppchen, Hund
+Tiere & Natur | 2 | Fuchs | rot, schlau, Schwanz, Wald, Hühner
+Tiere & Natur | 2 | Bär | Honig, groß, Winterschlaf, Braunbär, Wald
+Tiere & Natur | 2 | Kamel | Höcker, Wüste, Dromedar, Wasser, reiten
+Tiere & Natur | 2 | Eisbär | weiß, Arktis, Eis, Robbe, kalt
+Tiere & Natur | 2 | Krake | Arme, acht, Tinte, Meer, Oktopus
+Tiere & Natur | 2 | Blitz | Gewitter, Donner, hell, Strom, einschlagen
+Tiere & Natur | 2 | Donner | Gewitter, laut, Blitz, grollen, Wetter
+Tiere & Natur | 2 | Vollmond | rund, Nacht, Werwolf, hell, Himmel
+Tiere & Natur | 2 | Sternschnuppe | Wunsch, Himmel, Nacht, fallen, Komet
+Tiere & Natur | 2 | Wasserfall | Wasser, fallen, Niagara, Fluss, hoch
+Tiere & Natur | 2 | Wald | Bäume, grün, Förster, Pilze, spazieren
+Tiere & Natur | 2 | Höhle | dunkel, Fels, Fledermaus, Berg, Eingang
+Tiere & Natur | 2 | Insel | Meer, Wasser, Palme, umgeben, Strand
+Tiere & Natur | 2 | Kaktus | Stacheln, Wüste, grün, Pflanze, trocken
+Tiere & Natur | 2 | Sonnenblume | gelb, groß, Kerne, Sonne, Blume
+Tiere & Natur | 2 | Rose | Blume, rot, Dornen, Liebe, duften
+Tiere & Natur | 2 | Pilz | Wald, Hut, giftig, sammeln, Fliegenpilz
+Tiere & Natur | 2 | Herbst | Blätter, bunt, Jahreszeit, fallen, Oktober
+Tiere & Natur | 2 | Frühling | Blumen, Jahreszeit, März, warm, blühen
+Tiere & Natur | 3 | Nebel | grau, sehen, Dunst, Morgen, dicht
+Tiere & Natur | 3 | Hagel | Eis, Körner, Gewitter, fallen, Dach
+Tiere & Natur | 3 | Lawine | Schnee, Berg, rutschen, Gefahr, Ski
+Tiere & Natur | 3 | Tornado | Wirbel, Sturm, Amerika, drehen, Wind
+Tiere & Natur | 3 | Korallenriff | Meer, bunt, Fische, tauchen, Australien
+Tiere & Natur | 3 | Ameisenbär | Zunge, Ameisen, Rüssel, Südamerika, fressen
+Tiere & Natur | 3 | Faultier | langsam, hängen, Baum, schlafen, faul
+Tiere & Natur | 3 | Schnabeltier | Australien, Ente, Biber, Eier, Säugetier
+Tiere & Natur | 3 | Seestern | Meer, fünf, Arme, Strand, Stern
+Tiere & Natur | 3 | Glühwürmchen | leuchten, Nacht, Käfer, Licht, Sommer
+Tiere & Natur | 3 | Libelle | Flügel, Teich, Insekt, schnell, schillern
+Tiere & Natur | 3 | Kolibri | klein, Vogel, Nektar, schwirren, bunt
+Tiere & Natur | 3 | Erdmännchen | Wache, stehen, Afrika, aufrecht, Gruppe
+Tiere & Natur | 3 | Gezeiten | Ebbe, Flut, Mond, Meer, Wasserstand
+Tiere & Natur | 3 | Morgentau | Gras, Tropfen, nass, früh, Wiese
+Tiere & Natur | 3 | Mondfinsternis | Mond, Schatten, Erde, rot, dunkel
+Tiere & Natur | 3 | Regenwald | Dschungel, Amazonas, Bäume, feucht, Tiere
+Tiere & Natur | 3 | Steinpilz | Pilz, Wald, braun, essbar, sammeln
+Tiere & Natur | 3 | Kastanie | Herbst, braun, Baum, Igel, basteln
+Tiere & Natur | 3 | Bienenstock | Honig, Bienen, Imker, Waben, summen
+Tiere & Natur | 3 | Laubfrosch | grün, Baum, Wetter, quaken, klein
+Tiere & Natur | 3 | Maikäfer | Mai, Käfer, braun, fliegen, Insekt
+Tiere & Natur | 3 | Gänseblümchen | weiß, Wiese, klein, Blume, gelb
+Tiere & Natur | 3 | Vulkanausbruch | Lava, Asche, Berg, Feuer, Explosion
+Tiere & Natur | 3 | Sandsturm | Wüste, Wind, Sand, Sicht, Staub
+Orte | 1 | Kinderzimmer | Spielzeug, Kinder, Bett, Zimmer, aufräumen
+Orte | 1 | Küche | kochen, Herd, Essen, Kühlschrank, Raum
+Orte | 1 | Garten | Blumen, Rasen, draußen, Haus, Gemüse
+Orte | 1 | Bauernhof | Tiere, Bauer, Kuh, Traktor, Stall
+Orte | 1 | Wohnzimmer | Sofa, Fernseher, Raum, gemütlich, Haus
+Orte | 1 | Bad | Badewanne, Dusche, Toilette, waschen, Raum
+Orte | 1 | Park | Bäume, Wiese, Bank, spazieren, Stadt
+Orte | 1 | Bäckerei | Brot, Brötchen, Kuchen, kaufen, Bäcker
+Orte | 1 | Eisdiele | Eis, Kugel, Sommer, Waffel, Italien
+Orte | 2 | Rathaus | Bürgermeister, Stadt, Amt, Gemeinde, Verwaltung
+Orte | 2 | Postamt | Briefe, Pakete, Marken, schicken, Schalter
+Orte | 2 | Apotheke | Medikamente, Rezept, Tabletten, Apotheker, Arzt
+Orte | 2 | Tankstelle | Benzin, Auto, tanken, Zapfsäule, Diesel
+Orte | 2 | Feuerwache | Feuerwehr, Löschzug, Rutschstange, Brand, rot
+Orte | 2 | Polizeistation | Polizei, Wache, Verhaftung, Anzeige, Beamte
+Orte | 2 | Hafen | Schiff, Boot, Meer, anlegen, Kai
+Orte | 2 | Hallenbad | schwimmen, Becken, Wasser, Bademeister, drinnen
+Orte | 2 | Fitnessstudio | Sport, Gewichte, trainieren, Muskeln, Geräte
+Orte | 2 | Theater | Bühne, Schauspieler, Vorhang, Stück, Publikum
+Orte | 2 | Friedhof | Gräber, Tod, Grabstein, Beerdigung, Blumen
+Orte | 2 | Universität | studieren, Hörsaal, Professor, Studenten, Vorlesung
+Orte | 2 | Waschstraße | Auto, waschen, Bürsten, sauber, Schaum
+Orte | 2 | Autobahn | Auto, schnell, Stau, Fahrstreifen, Raststätte
+Orte | 2 | Bushaltestelle | Bus, warten, Fahrplan, Station, Haltestelle
+Orte | 2 | Burg | Ritter, Mauern, Turm, Mittelalter, Graben
+Orte | 2 | Dorf | klein, Land, Kirche, wohnen, Stadt
+Orte | 2 | Hotelzimmer | Bett, übernachten, Urlaub, Schlüssel, Zimmerservice
+Orte | 2 | Campingplatz | Zelt, Wohnwagen, Urlaub, draußen, Camping
+Orte | 2 | Jahrmarkt | Karussell, Riesenrad, Zuckerwatte, Fahrgeschäft, Kirmes
+Orte | 2 | Skigebiet | Ski, Lift, Piste, Schnee, Berg
+Orte | 2 | Sauna | heiß, schwitzen, Aufguss, Handtuch, nackt
+Orte | 2 | Wellnesshotel | Massage, entspannen, Spa, Sauna, Urlaub
+Orte | 2 | Weinkeller | Wein, Fässer, Flaschen, kühl, unter
+Orte | 2 | Disco | tanzen, Musik, DJ, Nacht, Club
+Orte | 3 | London | England, Big Ben, Themse, Königin, Hauptstadt
+Orte | 3 | Rom | Italien, Kolosseum, Papst, Hauptstadt, Pizza
+Orte | 3 | New York | Amerika, Freiheitsstatue, Big Apple, Manhattan, Wolkenkratzer
+Orte | 3 | Hamburg | Hafen, Elbe, Michel, Norden, Fischmarkt
+Orte | 3 | München | Bayern, Oktoberfest, Bier, Isar, Hauptstadt
+Orte | 3 | Köln | Dom, Karneval, Rhein, Kölsch, Stadt
+Orte | 3 | Ägypten | Pyramiden, Pharao, Nil, Wüste, Afrika
+Orte | 3 | Mallorca | Insel, Spanien, Ballermann, Urlaub, Strand
+Orte | 3 | Nordpol | Arktis, kalt, Eis, Weihnachtsmann, Norden
+Orte | 3 | Mount Everest | Berg, höchster, Himalaya, Gipfel, klettern
+Orte | 3 | Eiffelturm | Paris, Frankreich, Turm, Stahl, hoch
+Orte | 3 | Chinesische Mauer | China, lang, Mauer, Stein, Weltwunder
+Orte | 3 | Las Vegas | Kasino, Wüste, Glücksspiel, Amerika, heiraten
+Orte | 3 | Hollywood | Film, Stars, Los Angeles, Schild, Kalifornien
+Orte | 3 | Alpen | Berge, Österreich, Schweiz, Gipfel, Schnee
+Orte | 3 | Nordsee | Meer, Watt, Küste, Ebbe, Insel
+Orte | 3 | Sahara | Wüste, Afrika, Sand, heiß, Kamel
+Orte | 3 | Antarktis | Südpol, Eis, Pinguine, kalt, Kontinent
+Orte | 3 | Schrebergarten | Laube, Kleingarten, Zaun, Gartenzwerg, Verein
+Orte | 3 | Spielhalle | Automaten, Glücksspiel, Geld, Arcade, zocken
+Orte | 3 | Notaufnahme | Krankenhaus, Notfall, Arzt, warten, Unfall
+Orte | 3 | Großraumbüro | Arbeit, Schreibtische, Kollegen, laut, viele
+Orte | 3 | Wartezimmer | Arzt, warten, Zeitschriften, Stühle, Termin
+Orte | 3 | Baumhaus | Baum, Holz, Kinder, klettern, Leiter
+Orte | 3 | Kreuzfahrtschiff | Meer, Urlaub, Schiff, Deck, Kabine
+Orte | 3 | Raststätte | Autobahn, Pause, tanken, essen, Toilette
+Orte | 3 | Freibad | schwimmen, Sommer, draußen, Becken, Pommes
+Berufe | 1 | Feuerwehrfrau | Feuer, löschen, Brand, Schlauch, retten
+Berufe | 1 | Krankenschwester | Krankenhaus, Pflege, Patient, Arzt, Spritze
+Berufe | 1 | Verkäufer | Laden, Kasse, verkaufen, Kunde, Geschäft
+Berufe | 1 | Gärtner | Pflanzen, Garten, Blumen, Erde, gießen
+Berufe | 1 | Maler | Farbe, Pinsel, Wand, streichen, Leiter
+Berufe | 1 | Sänger | singen, Lieder, Bühne, Mikrofon, Stimme
+Berufe | 1 | Busfahrer | Bus, fahren, Haltestelle, Fahrgäste, Lenkrad
+Berufe | 1 | Tänzerin | tanzen, Ballett, Bühne, Musik, Schritte
+Berufe | 2 | Elektriker | Strom, Kabel, Steckdose, Leitung, Licht
+Berufe | 2 | Klempner | Rohr, Wasser, Toilette, verstopft, Installateur
+Berufe | 2 | Tischler | Holz, Möbel, Säge, Schreiner, Hobel
+Berufe | 2 | Journalist | Zeitung, Artikel, schreiben, Reporter, Nachrichten
+Berufe | 2 | Anwalt | Gericht, Recht, Mandant, verteidigen, Paragraf
+Berufe | 2 | Taxifahrer | Taxi, fahren, Fahrgast, Taxameter, gelb
+Berufe | 2 | Metzger | Fleisch, Wurst, schlachten, Messer, Theke
+Berufe | 2 | Optiker | Brille, Augen, Gläser, sehen, Kontaktlinsen
+Berufe | 2 | Programmierer | Computer, Code, Software, programmieren, App
+Berufe | 2 | Fitnesstrainer | Sport, Training, Muskeln, Fitnessstudio, Übungen
+Berufe | 2 | Mechaniker | Auto, reparieren, Werkstatt, Motor, Schrauber
+Berufe | 2 | Kassierer | Kasse, Geld, Supermarkt, bezahlen, Wechselgeld
+Berufe | 2 | Bibliothekar | Bücher, ausleihen, Bibliothek, leise, Regal
+Berufe | 2 | Schneider | Nähen, Stoff, Kleidung, Nadel, Maß
+Berufe | 2 | Soldat | Armee, Uniform, Waffe, Krieg, Bundeswehr
+Berufe | 2 | Politiker | Regierung, Partei, Wahl, Bundestag, Rede
+Berufe | 2 | Lehrerin | Schule, Unterricht, Schüler, Tafel, Klasse
+Berufe | 2 | Müllmann | Müll, Tonne, Müllauto, abholen, Abfall
+Berufe | 2 | Kapitän | Schiff, Kommando, Meer, Steuer, Matrosen
+Berufe | 2 | Stewardess | Flugzeug, Getränke, Passagiere, Kabine, fliegen
+Berufe | 2 | Rettungsschwimmer | Wasser, retten, Strand, Schwimmbad, ertrinken
+Berufe | 2 | Postbotin | Briefe, Post, Pakete, austragen, Briefkasten
+Berufe | 2 | Model | Laufsteg, Fotos, Mode, schön, posieren
+Berufe | 2 | Fotografin | Kamera, Fotos, Bilder, knipsen, Objektiv
+Berufe | 2 | Polizistin | Polizei, Uniform, verhaften, Streife, Gesetz
+Berufe | 2 | Schauspieler | Film, Theater, Rolle, spielen, Bühne
+Berufe | 3 | Chirurg | Operation, Arzt, Skalpell, Krankenhaus, schneiden
+Berufe | 3 | Psychologe | Seele, Therapie, Gespräch, Couch, zuhören
+Berufe | 3 | Goldschmied | Schmuck, Gold, Ring, Juwelier, Silber
+Berufe | 3 | Förster | Wald, Bäume, Jäger, grün, Revier
+Berufe | 3 | Lokführer | Zug, Lokomotive, Bahn, fahren, Gleis
+Berufe | 3 | Winzer | Wein, Trauben, Weinberg, ernten, Keller
+Berufe | 3 | Kammerjäger | Ungeziefer, Schädlinge, Ratten, Gift, bekämpfen
+Berufe | 3 | Notar | Vertrag, beglaubigen, Unterschrift, Testament, Stempel
+Berufe | 3 | Steuerberater | Steuern, Finanzamt, Erklärung, Zahlen, Geld
+Berufe | 3 | Dompteur | Zirkus, Löwe, Peitsche, Tiere, Manege
+Berufe | 3 | Auktionator | Versteigerung, Hammer, bieten, Zuschlag, Preis
+Berufe | 3 | Glasbläser | Glas, blasen, heiß, Rohr, formen
+Berufe | 3 | Hebamme | Geburt, Baby, Mutter, Schwangerschaft, entbinden
+Berufe | 3 | Fahrlehrer | Fahrschule, Führerschein, Auto, Prüfung, lernen
+Berufe | 3 | Barkeeper | Bar, Cocktail, mixen, Theke, Getränke
+Berufe | 3 | Pizzabäcker | Pizza, Ofen, Teig, Italien, werfen
+Berufe | 3 | Stuntman | gefährlich, Film, Double, springen, Actionszene
+Berufe | 3 | Pfarrer | Kirche, Predigt, Gott, Messe, Gemeinde
+Berufe | 3 | Bürgermeister | Stadt, Rathaus, Gemeinde, gewählt, Chef
+Berufe | 3 | Fluglotse | Flughafen, Tower, Flugzeuge, Radar, landen
+Berufe | 3 | Tierpräparator | ausstopfen, Tiere, Museum, tot, Haut
+Berufe | 3 | Synchronsprecher | Stimme, Film, Deutsch, sprechen, Rolle
+Berufe | 3 | Hochzeitsplaner | Hochzeit, planen, Braut, Feier, organisieren
+Berufe | 3 | Kriminalkommissar | Polizei, Mord, ermitteln, Tatort, Verbrecher
+Berufe | 3 | Meteorologe | Wetter, Vorhersage, Regen, Temperatur, Wolken
+Berufe | 3 | Personal Trainer | Fitness, privat, Training, Kunde, Sport
+Berufe | 3 | Sterneköchin | Restaurant, Michelin, kochen, Gourmet, Küche
+Berufe | 3 | Kanalarbeiter | Kanal, Abwasser, unten, Rohre, Gully
+Berufe | 3 | Gerichtsvollzieher | Schulden, pfänden, Kuckuck, Gericht, Geld
+Berufe | 3 | Dachdecker | Dach, Ziegel, oben, Haus, decken
+Berufe | 3 | Sprengmeister | Sprengung, Dynamit, Explosion, Abriss, Gebäude
+Berufe | 3 | Tierpflegerin | Zoo, Tiere, füttern, Gehege, pflegen
+Berufe | 3 | Hutmacher | Hut, Kopf, nähen, Mütze, verrückt
+Berufe | 3 | Uhrmacher | Uhr, reparieren, Zeiger, Zahnrad, Zeit
+Freizeit & Sport | 1 | Fußball spielen | Tor, Ball, kicken, Mannschaft, Rasen
+Freizeit & Sport | 1 | Malen | Pinsel, Farbe, Bild, Leinwand, zeichnen
+Freizeit & Sport | 1 | Lesen | Buch, Seiten, Geschichte, Bibliothek, Roman
+Freizeit & Sport | 1 | Tanzen | Musik, bewegen, Disco, Schritte, Party
+Freizeit & Sport | 1 | Joggen | laufen, rennen, Schuhe, Ausdauer, Park
+Freizeit & Sport | 1 | Schlittenfahren | Schnee, Schlitten, Berg, Winter, rodeln
+Freizeit & Sport | 1 | Videospiele | Konsole, zocken, Controller, Computer, spielen
+Freizeit & Sport | 1 | Fernsehen | TV, Programm, schauen, Sofa, Fernbedienung
+Freizeit & Sport | 2 | Handball | Tor, Ball, werfen, Halle, Mannschaft
+Freizeit & Sport | 2 | Volleyball | Netz, Ball, Beach, baggern, pritschen
+Freizeit & Sport | 2 | Tischtennis | Platte, Schläger, Ball, Netz, Ping-Pong
+Freizeit & Sport | 2 | Eishockey | Puck, Schläger, Eis, Tor, Schlittschuhe
+Freizeit & Sport | 2 | Badminton | Federball, Schläger, Netz, Halle, Ball
+Freizeit & Sport | 2 | Reiten | Pferd, Sattel, Stall, Zügel, galoppieren
+Freizeit & Sport | 2 | Klettern | Wand, Seil, hoch, Berg, Griffe
+Freizeit & Sport | 2 | Surfen | Welle, Brett, Meer, Strand, reiten
+Freizeit & Sport | 2 | Segeln | Boot, Wind, Meer, Segel, See
+Freizeit & Sport | 2 | Rudern | Boot, Ruder, Wasser, Team, Achter
+Freizeit & Sport | 2 | Bowling | Kugel, Kegel, Strike, Bahn, Schuhe
+Freizeit & Sport | 2 | Billard | Queue, Kugeln, Tisch, Loch, Kreide
+Freizeit & Sport | 2 | Darts | Pfeile, Scheibe, werfen, Bullseye, Kneipe
+Freizeit & Sport | 2 | Karate | Kampfsport, Gürtel, Japan, treten, schlagen
+Freizeit & Sport | 2 | Judo | Kampfsport, werfen, Matte, Gürtel, Japan
+Freizeit & Sport | 2 | Snowboarden | Schnee, Brett, Piste, Berg, Winter
+Freizeit & Sport | 2 | Inlineskaten | Rollen, Schuhe, fahren, Skates, Straße
+Freizeit & Sport | 2 | Skateboard | Brett, Rollen, Tricks, Rampe, fahren
+Freizeit & Sport | 2 | Gartenarbeit | Garten, Pflanzen, Unkraut, graben, Rasen
+Freizeit & Sport | 2 | Kochkurs | kochen, lernen, Rezept, Küche, Gruppe
+Freizeit & Sport | 2 | Fotografieren | Kamera, Bilder, Motiv, Fotos, knipsen
+Freizeit & Sport | 2 | Tauziehen | Seil, ziehen, Mannschaft, Kraft, gegeneinander
+Freizeit & Sport | 2 | Minigolf | Bahn, Schläger, Ball, Loch, Hindernis
+Freizeit & Sport | 2 | Kartfahren | Kart, schnell, Bahn, Rennen, Helm
+Freizeit & Sport | 2 | Lasertag | Laser, schießen, Weste, dunkel, Team
+Freizeit & Sport | 2 | Paintball | Farbe, schießen, Kugeln, Team, Maske
+Freizeit & Sport | 2 | Spieleabend | Brettspiele, Freunde, Würfel, Karten, gemeinsam
+Freizeit & Sport | 2 | Puzzeln | Teile, Bild, zusammensetzen, Puzzle, tausend
+Freizeit & Sport | 2 | Häkeln | Garn, Nadel, Wolle, Masche, stricken
+Freizeit & Sport | 2 | Radtour | Fahrrad, fahren, Ausflug, Strecke, Helm
+Freizeit & Sport | 2 | Baden im See | Wasser, schwimmen, See, Sommer, Ufer
+Freizeit & Sport | 3 | Stabhochsprung | Stab, springen, hoch, Latte, Leichtathletik
+Freizeit & Sport | 3 | Triathlon | schwimmen, Rad, laufen, drei, Ironman
+Freizeit & Sport | 3 | Dressurreiten | Pferd, Reiten, elegant, Turnier, Figuren
+Freizeit & Sport | 3 | Eiskunstlauf | Eis, Pirouette, Schlittschuhe, Sprung, Kür
+Freizeit & Sport | 3 | Kitesurfen | Drachen, Wind, Brett, Wasser, Schirm
+Freizeit & Sport | 3 | Biathlon | Ski, schießen, Langlauf, Gewehr, Winter
+Freizeit & Sport | 3 | Curling | Stein, Eis, Besen, wischen, schieben
+Freizeit & Sport | 3 | Fechten | Degen, Florett, Maske, Kampf, stechen
+Freizeit & Sport | 3 | Sumo | Ringer, Japan, dick, schieben, Ring
+Freizeit & Sport | 3 | Rugby | Ei, Ball, England, Gedränge, Mannschaft
+Freizeit & Sport | 3 | Baseball | Schläger, Amerika, Home Run, werfen, Handschuh
+Freizeit & Sport | 3 | Cricket | England, Schläger, Ball, Indien, Wicket
+Freizeit & Sport | 3 | Fallschirmspringen | Flugzeug, springen, Fallschirm, Himmel, Tandem
+Freizeit & Sport | 3 | Bungee | springen, Seil, Brücke, Gummi, Höhe
+Freizeit & Sport | 3 | Escape Room | Rätsel, Raum, Schlüssel, entkommen, Zeit
+Freizeit & Sport | 3 | Poetry Slam | Gedicht, Bühne, vortragen, Wettbewerb, Texte
+Freizeit & Sport | 3 | Geocaching | Schatz, GPS, suchen, Dose, Koordinaten
+Freizeit & Sport | 3 | Wellness-Tag | entspannen, Sauna, Massage, Spa, erholen
+Freizeit & Sport | 3 | Kanutour | Paddel, Boot, Fluss, Kanu, Wasser
+Freizeit & Sport | 3 | Speerwurf | Speer, werfen, weit, Leichtathletik, Olympia
+Freizeit & Sport | 3 | Synchronschwimmen | Wasser, Musik, gleichzeitig, Figuren, Nasenklammer
+Freizeit & Sport | 3 | Turmspringen | Sprung, Becken, Brett, hoch, Wasser
+Freizeit & Sport | 3 | Marathon laufen | 42, Kilometer, Lauf, Ausdauer, Ziel
+Freizeit & Sport | 3 | Gewichtheben | Hantel, schwer, stemmen, Kraft, Kilo
+Freizeit & Sport | 3 | Parkour | springen, Hindernisse, Stadt, Mauern, laufen
+Freizeit & Sport | 3 | Bogenschießen | Pfeil, Bogen, Zielscheibe, schießen, Robin Hood
+Freizeit & Sport | 3 | Tanzturnier | Tanzen, Paar, Wettbewerb, Jury, Standard
+Freizeit & Sport | 3 | Kegelabend | Kegel, Kugel, Bahn, Verein, Bier
+Freizeit & Sport | 3 | Angelausflug | Fisch, Rute, See, Haken, warten
+Technik | 1 | Lampe | Licht, hell, Glühbirne, Schalter, leuchten
+Technik | 1 | Kamera | Foto, Bild, Objektiv, knipsen, Linse
+Technik | 1 | Radio | Musik, Sender, hören, Nachrichten, UKW
+Technik | 1 | Uhr | Zeit, Zeiger, Stunde, Minute, Wecker
+Technik | 1 | Tablet | iPad, Bildschirm, wischen, flach, Apple
+Technik | 1 | Laptop | Computer, aufklappen, Tastatur, tragbar, Notebook
+Technik | 1 | Föhn | Haare, trocknen, heiß, Luft, laut
+Technik | 2 | Drucker | Papier, ausdrucken, Tinte, Patrone, Seiten
+Technik | 2 | Tastatur | tippen, Tasten, Buchstaben, Computer, schreiben
+Technik | 2 | Maus | klicken, Computer, Cursor, Zeiger, Tier
+Technik | 2 | USB-Stick | speichern, Daten, klein, Anschluss, Dateien
+Technik | 2 | Powerbank | Akku, laden, unterwegs, Handy, Strom
+Technik | 2 | Ladekabel | Handy, laden, Stecker, Strom, Akku
+Technik | 2 | Mikrofon | sprechen, singen, laut, Ton, Aufnahme
+Technik | 2 | Lautsprecher | Musik, Boxen, laut, Ton, Bluetooth
+Technik | 2 | Webcam | Kamera, Video, Computer, Gesicht, Konferenz
+Technik | 2 | Smartwatch | Uhr, Handgelenk, Schritte, Nachrichten, Apple
+Technik | 2 | Spielkonsole | Videospiele, PlayStation, Controller, zocken, Xbox
+Technik | 2 | Wasserkocher | Wasser, kochen, Tee, heiß, Strom
+Technik | 2 | Kaffeemaschine | Kaffee, Bohnen, Tasse, Filter, morgens
+Technik | 2 | Spülmaschine | Geschirr, spülen, Teller, sauber, Küche
+Technik | 2 | Ventilator | Wind, Luft, drehen, kühlen, Sommer
+Technik | 2 | Satellit | Weltall, Umlaufbahn, Erde, Signal, TV
+Technik | 2 | E-Mail | Nachricht, schreiben, Postfach, senden, Computer
+Technik | 2 | App | Handy, herunterladen, Programm, Store, Anwendung
+Technik | 2 | Videocall | Kamera, Zoom, Gespräch, online, sehen
+Technik | 2 | Selfie-Stick | Selfie, Stange, Handy, Foto, lang
+Technik | 2 | Rauchmelder | Feuer, piepen, Decke, Alarm, Brand
+Technik | 2 | Batterie | Strom, leer, AA, Energie, Akku
+Technik | 2 | Steckdose | Strom, Stecker, Wand, Kabel, Loch
+Technik | 2 | Ampel | rot, grün, gelb, Straße, Verkehr
+Technik | 2 | Rolltreppe | Stufen, hoch, Kaufhaus, fahren, Treppe
+Technik | 2 | Elektroauto | Strom, laden, Tesla, Batterie, leise
+Technik | 3 | Virtuelle Realität | Brille, VR, Spiel, Welt, digital
+Technik | 3 | Algorithmus | Computer, Regel, berechnen, Schritte, Programm
+Technik | 3 | Hacker | Computer, einbrechen, Passwort, illegal, Daten
+Technik | 3 | Virus | Computer, krank, Programm, infiziert, Schutz
+Technik | 3 | Cloud | online, speichern, Wolke, Daten, Internet
+Technik | 3 | Suchmaschine | Google, suchen, Internet, Ergebnisse, finden
+Technik | 3 | Download | herunterladen, Datei, Internet, laden, speichern
+Technik | 3 | Update | neu, Software, aktualisieren, Version, installieren
+Technik | 3 | Hotspot | WLAN, Handy, teilen, Internet, verbinden
+Technik | 3 | Bildschirmschoner | Computer, Bild, Pause, Monitor, bewegt
+Technik | 3 | Akkuschrauber | Schrauben, bohren, Werkzeug, drehen, Akku
+Technik | 3 | Lötkolben | Löten, heiß, Zinn, Elektronik, Draht
+Technik | 3 | Mikrochip | klein, Computer, Prozessor, Silizium, Chip
+Technik | 3 | Navigationsgerät | Navi, Weg, Route, Auto, Stimme
+Technik | 3 | Barcode | Striche, Scanner, Kasse, Produkt, Code
+Technik | 3 | QR-Code | scannen, Quadrat, Handy, Link, Pixel
+Technik | 3 | Bluetooth-Kopfhörer | kabellos, Ohren, Musik, verbinden, Bluetooth
+Technik | 3 | Fitnesstracker | Schritte, Puls, Armband, Sport, zählen
+Technik | 3 | Sprachassistent | Alexa, Siri, sprechen, Befehl, hören
+Technik | 3 | Teleskop | Sterne, Fernrohr, Astronomie, weit, Himmel
+Technik | 3 | Mikroskop | klein, vergrößern, Labor, Zellen, Linse
+Technik | 3 | Taschenlampe | Licht, dunkel, Batterie, leuchten, Nacht
+Technik | 3 | Plattenspieler | Schallplatte, Vinyl, Nadel, Musik, drehen
+Technik | 3 | Kassettenrekorder | Kassette, Band, alt, Musik, spulen
+Technik | 3 | Walkie-Talkie | Funk, sprechen, Gerät, Over, Kinder
+Technik | 3 | Faxgerät | Fax, alt, schicken, Papier, Telefon
+Technik | 3 | Röntgengerät | Knochen, Arzt, Strahlen, Bild, durchleuchten
+Technik | 3 | Wärmebildkamera | Wärme, Infrarot, sehen, Temperatur, Bild
+Technik | 3 | Funkuhr | Uhr, Funk, genau, Signal, Zeit
+Technik | 3 | Roboterarm | Roboter, Fabrik, greifen, Maschine, Montage
+Technik | 3 | Spracherkennung | sprechen, Computer, verstehen, Text, Stimme
+Technik | 3 | Smart-TV | Fernseher, Internet, Apps, Netflix, Bildschirm
+Technik | 3 | Saugroboter | Roboter, saugen, Boden, automatisch, Staub
+Technik | 3 | Akkuwechsel | Batterie, tauschen, leer, Gerät, neu
+Technik | 3 | Ladestation | laden, Strom, Auto, Kabel, Säule
+Technik | 3 | Notebook-Ständer | Laptop, hoch, Schreibtisch, Halterung, Bildschirm
+Technik | 3 | Funkmaus | Maus, kabellos, Computer, klicken, Batterie
+Alltag | 1 | Aufstehen | Bett, Wecker, morgens, wach, Schlafen
+Alltag | 1 | Frühstücken | morgens, Brötchen, Kaffee, essen, Tisch
+Alltag | 1 | Abendessen | Abend, essen, Familie, Tisch, kochen
+Alltag | 1 | Schlafengehen | Bett, müde, Nacht, Licht, schlafen
+Alltag | 1 | Haare waschen | Shampoo, Dusche, nass, Kopf, föhnen
+Alltag | 1 | Spazierengehen | laufen, draußen, Park, Hund, frische Luft
+Alltag | 1 | Müll rausbringen | Tonne, Abfall, Beutel, raus, Mülleimer
+Alltag | 2 | Wäsche waschen | Waschmaschine, Kleidung, Waschmittel, schmutzig, trocknen
+Alltag | 2 | Abwaschen | Geschirr, spülen, Wasser, Teller, Spüle
+Alltag | 2 | Bett machen | Decke, Kissen, morgens, ordentlich, Laken
+Alltag | 2 | Bügeln | Bügeleisen, Falten, Hemd, heiß, glatt
+Alltag | 2 | Staubwischen | Staub, Tuch, putzen, Regal, sauber
+Alltag | 2 | Fenster putzen | Glas, sauber, Schlieren, Lappen, durchsichtig
+Alltag | 2 | Rasen mähen | Gras, Rasenmäher, Garten, kurz, laut
+Alltag | 2 | Pflanzen gießen | Wasser, Gießkanne, Blumen, grün, trocken
+Alltag | 2 | Einkaufszettel | Liste, Supermarkt, schreiben, vergessen, kaufen
+Alltag | 2 | Parkplatz suchen | Auto, parken, Lücke, Stadt, kreisen
+Alltag | 2 | Pendeln | Arbeit, Zug, fahren, täglich, Weg
+Alltag | 2 | Mittagspause | Arbeit, essen, Kantine, Pause, Mittag
+Alltag | 2 | Feierabend | Arbeit, Schluss, Abend, nach Hause, Büro
+Alltag | 2 | Wochenende | Samstag, Sonntag, frei, ausschlafen, Arbeit
+Alltag | 2 | Ausschlafen | Bett, Wochenende, lang, Wecker, Schlaf
+Alltag | 2 | Termin | Kalender, Uhrzeit, Arzt, verabreden, pünktlich
+Alltag | 2 | Rechnung | bezahlen, Geld, Betrag, Restaurant, Brief
+Alltag | 2 | Miete | Wohnung, bezahlen, Vermieter, monatlich, Geld
+Alltag | 2 | Paket | Post, liefern, Karton, Bote, bestellen
+Alltag | 2 | Briefkasten | Post, Briefe, Schlitz, Haus, Schlüssel
+Alltag | 2 | Hausschuhe | Pantoffeln, Füße, warm, drinnen, Schuhe
+Alltag | 2 | Regenschirm vergessen | nass, Regen, Schirm, zu Hause, ärgern
+Alltag | 2 | Wecker klingelt | aufwachen, morgens, schlummern, laut, Uhr
+Alltag | 2 | Kaffeepause | Kaffee, Pause, Büro, Kollegen, Tasse
+Alltag | 2 | Arztbesuch | Arzt, Praxis, Termin, krank, Wartezimmer
+Alltag | 2 | Friseurtermin | Haare, schneiden, Friseur, Termin, Frisur
+Alltag | 2 | Hund ausführen | Leine, Gassi, Spaziergang, Hund, Park
+Alltag | 2 | Zimmer aufräumen | Ordnung, Unordnung, Chaos, Sachen, sauber
+Alltag | 2 | Geschenk einpacken | Papier, Schleife, Geburtstag, Tesa, verpacken
+Alltag | 2 | Kochen | Herd, Topf, Essen, Rezept, Küche
+Alltag | 2 | Familienessen | Familie, Tisch, Sonntag, zusammen, Oma
+Alltag | 3 | Akku leer | Handy, laden, Strom, aus, Prozent
+Alltag | 3 | Schlüssel suchen | verlegt, finden, Haus, Tasche, wo
+Alltag | 3 | Zug verpasst | Bahn, zu spät, rennen, Bahnsteig, abgefahren
+Alltag | 3 | Verspätung | Bahn, zu spät, warten, Minuten, pünktlich
+Alltag | 3 | Nachbarschaftsstreit | Nachbar, Streit, laut, Zaun, Ärger
+Alltag | 3 | Elternabend | Schule, Eltern, Lehrer, Abend, Klasse
+Alltag | 3 | Hausordnung | Regeln, Mieter, Treppenhaus, Ruhezeit, Haus
+Alltag | 3 | Kehrwoche | Schwaben, putzen, Treppe, Woche, Plan
+Alltag | 3 | Bürokratie | Amt, Formular, Papierkram, Behörde, Antrag
+Alltag | 3 | Formular | ausfüllen, Amt, Papier, Antrag, Unterschrift
+Alltag | 3 | Warteschleife | Telefon, Musik, warten, Hotline, Anruf
+Alltag | 3 | Reklamation | zurückgeben, kaputt, Laden, umtauschen, Beschwerde
+Alltag | 3 | Sonderangebot | billig, Rabatt, Supermarkt, Prospekt, günstig
+Alltag | 3 | Pfandautomat | Flaschen, Pfand, zurückgeben, Bon, Supermarkt
+Alltag | 3 | Selbstbedienungskasse | Kasse, scannen, selbst, Supermarkt, bezahlen
+Alltag | 3 | Kassenschlange | warten, Supermarkt, anstellen, Kasse, lang
+Alltag | 3 | Lieferdienst | Essen, bestellen, Lieferando, Fahrrad, liefern
+Alltag | 3 | Abo kündigen | Vertrag, Abonnement, Frist, beenden, Zeitung
+Alltag | 3 | Handyvertrag | Tarif, Daten, Monat, Anbieter, Telefon
+Alltag | 3 | Umzugskarton | Umzug, Karton, packen, Kisten, Wohnung
+Alltag | 3 | Nebenkosten | Miete, Heizung, Wasser, Abrechnung, Strom
+Alltag | 3 | Frühjahrsputz | putzen, Frühling, sauber, Fenster, gründlich
+Alltag | 3 | Wochenmarkt | Stände, Gemüse, Markt, kaufen, Samstag
+Alltag | 3 | Spieleabend mit Familie | Familie, Spiel, Abend, zusammen, Brettspiel
+Alltag | 3 | Pausenhof | Schule, Pause, Kinder, spielen, draußen
+Alltag | 3 | Hausaufgabenhilfe | Hausaufgaben, Kinder, helfen, Schule, lernen
+Alltag | 3 | Mittagsschlaf | schlafen, Mittag, Nickerchen, müde, Sofa
+Alltag | 3 | Fahrrad reparieren | Platten, Reifen, Werkzeug, Kette, flicken
+Alltag | 3 | Gartenparty | Garten, Party, Grill, draußen, Gäste
+Alltag | 3 | Grillabend | grillen, Würstchen, Kohle, Abend, Garten
+Alltag | 3 | Zeitumstellung | Uhr, Sommerzeit, Stunde, vor, zurück
+Alltag | 3 | Glatteis | rutschig, Winter, Eis, fallen, Straße
+Alltag | 3 | Silvesterknaller | Feuerwerk, Raketen, Neujahr, laut, Böller
+Popkultur | 1 | Batman | Fledermaus, Superheld, Gotham, Joker, Bruce Wayne
+Popkultur | 1 | Pinocchio | Nase, Lügen, Holz, Puppe, Geppetto
+Popkultur | 1 | Schneewittchen | Zwerge, Apfel, Spiegel, Märchen, Königin
+Popkultur | 1 | Aschenputtel | Schuh, Prinz, Ball, Märchen, Stiefmutter
+Popkultur | 1 | Biene Maja | Biene, Willi, Zeichentrick, gelb, fliegen
+Popkultur | 1 | Pokémon | Pikachu, fangen, Pokéball, Spiel, Monster
+Popkultur | 1 | Tetris | Blöcke, Spiel, fallen, Reihe, Russland
+Popkultur | 1 | Lego | Steine, bauen, Dänemark, bunt, Spielzeug
+Popkultur | 1 | Barbie | Puppe, blond, Ken, rosa, Spielzeug
+Popkultur | 1 | Superheld | Kräfte, retten, Umhang, Marvel, Bösewicht
+Popkultur | 2 | Frozen | Elsa, Anna, Eiskönigin, Disney, Olaf
+Popkultur | 2 | Der König der Löwen | Simba, Löwe, Disney, Afrika, Mufasa
+Popkultur | 2 | Findet Nemo | Fisch, Clownfisch, Dorie, Disney, Meer
+Popkultur | 2 | Toy Story | Woody, Buzz, Spielzeug, Pixar, Film
+Popkultur | 2 | Shrek | Oger, grün, Esel, Fiona, Sumpf
+Popkultur | 2 | Minions | gelb, Banane, Gru, klein, Brille
+Popkultur | 2 | Die Schlümpfe | blau, Gargamel, Mütze, klein, Pilz
+Popkultur | 2 | SpongeBob | Schwamm, gelb, Meer, Patrick, Ananas
+Popkultur | 2 | Asterix | Gallier, Obelix, Zaubertrank, Römer, Comic
+Popkultur | 2 | Pumuckl | Kobold, rot, Meister Eder, Schreiner, unsichtbar
+Popkultur | 2 | Sesamstraße | Ernie, Bert, Krümelmonster, Kinder, Puppen
+Popkultur | 2 | Die Maus | Sendung, orange, Elefant, Kinder, Sachgeschichten
+Popkultur | 2 | Tom und Jerry | Katze, Maus, jagen, Zeichentrick, Streit
+Popkultur | 2 | Mario Kart | Rennen, Nintendo, Bananen, Spiel, Mario
+Popkultur | 2 | Fortnite | Spiel, Battle Royale, tanzen, bauen, Insel
+Popkultur | 2 | Minecraft | Blöcke, bauen, Spiel, Pixel, Creeper
+Popkultur | 2 | Instagram | Fotos, App, Follower, Story, Likes
+Popkultur | 2 | TikTok | Videos, App, tanzen, kurz, Trend
+Popkultur | 2 | YouTube | Videos, Kanal, abonnieren, Influencer, Plattform
+Popkultur | 2 | WhatsApp | Chat, Nachrichten, grün, Haken, Gruppe
+Popkultur | 2 | Hashtag | Raute, Instagram, Twitter, Thema, Zeichen
+Popkultur | 2 | Influencerin | Instagram, Follower, Werbung, Social Media, berühmt
+Popkultur | 2 | Podcast | hören, Folge, Audio, sprechen, Spotify
+Popkultur | 2 | Spotify | Musik, Streaming, Playlist, App, grün
+Popkultur | 2 | Rapper | Rap, Musik, Reime, Mikrofon, Hip-Hop
+Popkultur | 2 | Boyband | Jungs, singen, Gruppe, Fans, Backstreet Boys
+Popkultur | 2 | Castingshow | DSDS, Jury, Kandidaten, singen, Fernsehen
+Popkultur | 2 | Dschungelcamp | Australien, Prüfung, Promis, Dschungel, Show
+Popkultur | 2 | Wer wird Millionär | Quiz, Jauch, Million, Joker, Fragen
+Popkultur | 2 | Tagesschau | Nachrichten, 20 Uhr, ARD, Sprecher, Gong
+Popkultur | 2 | Mensch ärgere dich nicht | Brettspiel, Würfel, Figuren, rauswerfen, Haus
+Popkultur | 2 | Uno | Karten, Farbe, Ziehen, rufen, Spiel
+Popkultur | 2 | Rubik's Cube | Würfel, drehen, Farben, Zauberwürfel, lösen
+Popkultur | 2 | Star Trek | Enterprise, Spock, Weltraum, beamen, Kirk
+Popkultur | 3 | Avengers | Marvel, Superhelden, Iron Man, Team, Thanos
+Popkultur | 3 | Herr der Ringe | Frodo, Ring, Mittelerde, Hobbit, Gandalf
+Popkultur | 3 | Game of Thrones | Drachen, Thron, Winter, Westeros, Serie
+Popkultur | 3 | Stranger Things | Netflix, Serie, Eleven, Achtziger, Upside Down
+Popkultur | 3 | Breaking Bad | Walter White, Serie, Chemie, Lehrer, Drogen
+Popkultur | 3 | Der Pate | Mafia, Corleone, Film, Angebot, Familie
+Popkultur | 3 | Jurassic Park | Dinosaurier, Insel, Film, Spielberg, T-Rex
+Popkultur | 3 | Indiana Jones | Archäologe, Peitsche, Hut, Schatz, Abenteuer
+Popkultur | 3 | Zurück in die Zukunft | Zeitreise, DeLorean, Marty, Doc, Film
+Popkultur | 3 | Matrix | Neo, Pille, rot, blau, Simulation
+Popkultur | 3 | Dirty Dancing | Tanzfilm, Baby, Hebefigur, Johnny, Sommer
+Popkultur | 3 | Mamma Mia | ABBA, Musical, Griechenland, Hochzeit, Vater
+Popkultur | 3 | ABBA | Schweden, Band, Waterloo, Mamma Mia, Pop
+Popkultur | 3 | Beatles | Band, Liverpool, John Lennon, Pilzköpfe, Yellow Submarine
+Popkultur | 3 | Michael Jackson | Moonwalk, Thriller, Pop, König, Handschuh
+Popkultur | 3 | Queen | Band, Freddie Mercury, Bohemian Rhapsody, Rock, Königin
+Popkultur | 3 | Helene Fischer | Schlager, Atemlos, Sängerin, Deutschland, Konzert
+Popkultur | 3 | Rammstein | Band, Metal, Feuer, deutsch, Till Lindemann
+Popkultur | 3 | Eurovision | Song Contest, Länder, Punkte, Europa, singen
+Popkultur | 3 | Oscar | Preis, Film, Statue, Hollywood, gold
+Popkultur | 3 | Grammy | Preis, Musik, Award, Amerika, Grammophon
+Popkultur | 3 | Netflix-Serie | Streaming, Staffel, Folge, binge, schauen
+Popkultur | 3 | Meme-Katze | Internet, Katze, lustig, Bild, viral
+Popkultur | 3 | Rickroll | Rick Astley, Link, Lied, Trick, Never Gonna
+Popkultur | 3 | Baby Shark | Lied, Kinder, Hai, doo doo, Ohrwurm
+Popkultur | 3 | Gangnam Style | Psy, Tanz, Korea, Pferd, YouTube
+Popkultur | 3 | Among Us | Spiel, Impostor, Raumschiff, Crewmate, abstimmen
+Popkultur | 3 | Squid Game | Serie, Korea, Spiele, Netflix, Grün
+Popkultur | 3 | Wednesday | Addams, Netflix, Tanz, Serie, Zöpfe
+Popkultur | 3 | Barbenheimer | Barbie, Oppenheimer, Kino, gleichzeitig, rosa
+Popkultur | 3 | Selfie-Pose | Selfie, Foto, Duckface, posieren, Handy
+18+ | 1 | Rotwein | Wein, rot, trinken, Glas, Traube
+18+ | 1 | Bier | trinken, Kneipe, Hopfen, Flasche, Prost
+18+ | 1 | Cocktail | Bar, mixen, Getränk, bunt, Schirmchen
+18+ | 1 | Valentinstag | Liebe, Februar, Rosen, Paare, Herz
+18+ | 2 | Hochzeitsnacht | Hochzeit, Nacht, Ehepaar, Bett, Braut
+18+ | 2 | Flitterwochen | Hochzeit, Urlaub, Ehepaar, Honeymoon, Reise
+18+ | 2 | Pärchenabend | Paare, Abend, Freunde, zusammen, Spiele
+18+ | 2 | Kuschelsocken | Füße, warm, weich, Socken, Sofa
+18+ | 2 | Fremdflirten | Flirten, Partner, fremd, Bar, eifersüchtig
+18+ | 2 | Eifersucht | eifersüchtig, Partner, misstrauisch, Neid, Liebe
+18+ | 2 | Tequila | Salz, Zitrone, Schnaps, Mexiko, Shot
+18+ | 2 | Trinkspiel | Alkohol, Party, trinken, Regeln, Bierpong
+18+ | 2 | Bierpong | Becher, Ball, Tisch, trinken, werfen
+18+ | 2 | Schnaps | Alkohol, Shot, Glas, trinken, stark
+18+ | 2 | Sekt | prickeln, anstoßen, Silvester, Champagner, Glas
+18+ | 2 | Afterparty | Party, danach, Nacht, weiterfeiern, spät
+18+ | 2 | Betrunken | Alkohol, voll, lallen, Kater, Bier
+18+ | 2 | Heimlich knutschen | Kuss, versteckt, erwischen, verliebt, Lippen
+18+ | 2 | Verlobung | Ring, Antrag, heiraten, verlobt, Hochzeit
+18+ | 2 | Speed-Dating | Minuten, Treffen, Single, schnell, Dates
+18+ | 2 | Blind Date | unbekannt, Treffen, Date, Überraschung, verkuppeln
+18+ | 2 | Schwarm | verliebt, heimlich, schwärmen, Crush, mögen
+18+ | 2 | Crush | verliebt, Schwarm, heimlich, Englisch, mögen
+18+ | 2 | Herzschmerz | Liebeskummer, traurig, Trennung, weinen, Liebe
+18+ | 2 | Schlussmachen | Trennung, Beziehung, beenden, Partner, Schluss
+18+ | 2 | Kuscheln | Arme, nah, Sofa, umarmen, warm
+18+ | 2 | Bademantel | Bad, Hotel, flauschig, Sauna, anziehen
+18+ | 2 | Schaumbad | Badewanne, Blasen, entspannen, warm, Wasser
+18+ | 2 | Liebesnest | Wohnung, Paar, gemütlich, Nest, verliebt
+18+ | 2 | Hickey | Knutschfleck, Hals, Kuss, Fleck, verstecken
+18+ | 2 | Lippenstift | rot, Lippen, schminken, Kuss, Make-up
+18+ | 2 | Parfüm | Duft, riechen, Flakon, sprühen, Chanel
+18+ | 2 | High Heels | Schuhe, hoch, Absatz, Frauen, laufen
+18+ | 2 | Minirock | kurz, Rock, Beine, sexy, Mode
+18+ | 2 | Sixpack | Bauch, Muskeln, Training, sechs, Sport
+18+ | 3 | Love Island | Insel, Reality, Singles, Villa, Paare
+18+ | 3 | Der Bachelor | Rosen, Show, Kandidatinnen, Single, Fernsehen
+18+ | 3 | Fifty Shades of Grey | Film, Buch, Grau, Christian, Peitsche
+18+ | 3 | Champagnerdusche | Champagner, spritzen, feiern, Sieger, nass
+18+ | 3 | Wasserbett | Bett, Wasser, wackeln, schlafen, Matratze
+18+ | 3 | Rosenblätter | Rosen, Bett, romantisch, rot, Blüten
+18+ | 3 | Duftkerze | Kerze, Duft, romantisch, Licht, Wachs
+18+ | 3 | Kamasutra | Indien, Buch, Liebe, Stellungen, alt
+18+ | 3 | Sexy Feuerwehrmann | Kalender, Muskeln, Uniform, Feuer, heiß
+18+ | 3 | Männerstrip | ausziehen, Männer, Show, Junggesellinnenabschied, tanzen
+18+ | 3 | Poledance | Stange, tanzen, Fitness, drehen, Club
+18+ | 3 | Burlesque | Show, Tanz, Federn, Korsett, Kabarett
+18+ | 3 | Rotlichtviertel | Reeperbahn, rot, Viertel, Nacht, Hamburg
+18+ | 3 | Reeperbahn | Hamburg, St. Pauli, Kiez, Nacht, Straße
+18+ | 3 | Ballermann | Mallorca, Party, Sangria, Eimer, Schlager
+18+ | 3 | Sangria | Wein, Spanien, Eimer, Früchte, Mallorca
+18+ | 3 | Affäre | heimlich, Beziehung, fremdgehen, Liebhaber, verheiratet
+18+ | 3 | Ehekrise | Ehe, Streit, Paartherapie, Krise, Scheidung
+18+ | 3 | Scheidung | Ehe, Trennung, Anwalt, geschieden, Gericht
+18+ | 3 | Toyboy | jünger, Mann, älter, Frau, Partner
+18+ | 3 | Cougar | ältere, Frau, jünger, Mann, Raubkatze
+18+ | 3 | Sugar Baby | reich, jünger, Geld, Daddy, Geschenke
+18+ | 3 | Fummeln | anfassen, Hände, heimlich, Kino, knutschen
+18+ | 3 | Nackt | ausgezogen, ohne, Kleidung, Haut, FKK
+18+ | 3 | FKK | nackt, Strand, Freikörperkultur, Sonne, ohne
+18+ | 3 | Vorspiel | vorher, Zärtlichkeit, Fußball, Theater, Anfang
+18+ | 3 | Schäferstündchen | romantisch, Treffen, Stunde, Schäfer, heimlich
+18+ | 3 | Mitternachtssauna | Sauna, Nacht, schwitzen, nackt, spät
+Orte | 2 | Spielplatz im Regen | Rutsche, nass, Schaukel, Kinder, Sandkasten
+Orte | 2 | Tiefgarage | Auto, parken, unten, dunkel, Etage
+Orte | 2 | Treppenhaus | Stufen, Haus, Nachbarn, Geländer, Etage
+Orte | 2 | Dachterrasse | oben, Dach, Aussicht, draußen, Haus
+Orte | 2 | Kantine | essen, Mittag, Arbeit, Tablett, Mensa
+Orte | 2 | Kaufhaus | einkaufen, Etagen, Rolltreppe, Abteilungen, Geschäft
+Orte | 3 | Venedig bei Nacht | Gondel, Kanäle, Italien, Brücke, Lagune
+Orte | 3 | Berliner Mauer | DDR, Teilung, Ost, West, 1989
+Orte | 3 | Brandenburger Tor | Berlin, Tor, Quadriga, Wahrzeichen, Säulen
+Orte | 3 | Neuschwanstein | Schloss, Bayern, Ludwig, Märchen, Disney
+Orte | 3 | Bodensee | See, Schweiz, Österreich, Konstanz, Wasser
+Orte | 3 | Zugspitze | Berg, höchster, Deutschland, Alpen, Gipfel
+Berufe | 2 | Kellnerin | Restaurant, bedienen, Bestellung, Trinkgeld, Tablett
+Berufe | 3 | Archäologe | graben, Ausgrabung, alt, Knochen, Geschichte
+Berufe | 3 | Astronautin | Weltall, Rakete, Raumstation, schweben, NASA
+Berufe | 3 | Imker | Bienen, Honig, Waben, Schleier, Bienenstock
+Technik | 2 | Smartphone-Hülle | Schutz, Handy, Case, bunt, Kratzer
+Technik | 2 | Router | WLAN, Internet, Kabel, blinken, Box
+Technik | 3 | Solaranlage | Sonne, Strom, Dach, Panel, Energie
+Technik | 3 | 3D-Drucker | drucken, Kunststoff, Modell, schichten, Filament
+18+ | 2 | Romantisches Dinner | Kerzen, Essen, Paar, Restaurant, Date
+18+ | 3 | Massageöl | Massage, Öl, Haut, entspannen, Duft
+Technik | 3 | Glasfaserkabel | Internet, schnell, Licht, Leitung, Anschluss

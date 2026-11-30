@@ -1,0 +1,145 @@
+# Wer ist der Lügner – Kategorie | Frage für alle | Frage für den Lügner (gleiche Antwortart!)
+
+# --- Bestand ---
+Alltag | Wie viele Stunden schläfst du am Wochenende? | Wie viele Stunden würdest du am Stück wandern?
+Alltag | Wie viele Tassen Kaffee oder Tee trinkst du pro Tag? | Wie viele Geschwister hättest du gern?
+Alltag | Wie alt warst du bei deinem ersten Handy? | In welchem Alter möchtest du in Rente gehen?
+Alltag | Wie viele Minuten brauchst du morgens im Bad? | Wie viele Minuten hältst du eine kalte Dusche aus?
+Alltag | Wie viele Paar Schuhe besitzt du? | Wie viele Pizzastücke schaffst du am Stück?
+Alltag | Wie viele Länder hast du schon besucht? | Wie viele Sprachen würdest du gern sprechen?
+Alltag | Welches Tier wärst du am liebsten? | Welches Tier würdest du nie streicheln?
+Alltag | Welches Essen könntest du jeden Tag essen? | Welches Essen hast du als Kind gehasst?
+Alltag | In welche Stadt würdest du gern ziehen? | In welcher Stadt würdest du nie wohnen wollen?
+Alltag | Welche Superkraft hättest du gern? | Welche Superkraft wäre am nutzlosesten?
+Alltag | Welchen Beruf wolltest du als Kind haben? | Welchen Beruf könntest du dir gar nicht vorstellen?
+Alltag | Welche Farbe hat dein Lieblingspullover? | Welche Farbe würdest du nie als Auto kaufen?
+Alltag | Wie viele Stunden am Tag bist du am Handy? | Wie viele Stunden könntest du ohne Essen auskommen?
+Alltag | Wie viele Kilometer bist du maximal am Stück gelaufen? | Wie viele Kilometer wohnt dein nächster Supermarkt entfernt?
+Alltag | Welches Lied singst du unter der Dusche? | Welches Lied geht dir richtig auf die Nerven?
+Alltag | Welcher Wochentag ist dein Lieblingstag? | An welchem Wochentag bist du am müdesten?
+Alltag | Wie viele Apps hast du auf dem Handy? | Wie viele Bücher hast du dieses Jahr gelesen?
+Alltag | Welche Jahreszeit magst du am liebsten? | In welcher Jahreszeit bist du am häufigsten krank?
+Alltag | Was würdest du mit 1000 Euro sofort kaufen? | Was hast du zuletzt verloren?
+Alltag | Wie viele Haustiere hättest du gern? | Wie viele Kissen liegen auf deinem Bett?
+Alltag | Welchen Film könntest du immer wieder schauen? | Bei welchem Film bist du eingeschlafen?
+Alltag | Welches Gemüse magst du am meisten? | Welches Gemüse würdest du verbieten?
+Alltag | Mit welcher berühmten Person würdest du gern essen gehen? | Welche berühmte Person nervt dich am meisten?
+Alltag | Wie viele Wecker stellst du morgens? | Wie viele Kugeln Eis isst du auf einmal?
+Alltag | Welches Spiel hast du als Kind am liebsten gespielt? | Welches Spiel endet bei euch immer im Streit?
+Alltag | Wohin geht deine Traumreise? | Wohin würdest du für kein Geld der Welt reisen?
+Alltag | Wie viele Stunden hast du in der letzten Nacht geschlafen? | Wie viele Stunden würdest du für 100 Euro Schlange stehen?
+Alltag | Wie viel Uhr gehst du am Wochenende ins Bett? | Um wie viel Uhr hast du heute zu Mittag gegessen?
+Alltag | Welches Emoji benutzt du am häufigsten? | Welches Emoji ist das peinlichste?
+Alltag | Wie viele Menschen würdest du zu deinem Geburtstag einladen? | Wie viele Menschen kennst du mit Vornamen in deiner Straße?
+Peinlich | Wie viele Dates hattest du schon? | Wie viele Ex-Partner würdest du zur Hochzeit einladen?
+Peinlich | Wie viele ungelesene Nachrichten hast du gerade? | Wie viele Leute hast du schon mal blockiert?
+Peinlich | Was war das Peinlichste, das du je gegoogelt hast? | Was würdest du nie jemandem erzählen?
+Peinlich | Wie viele Minuten brauchst du, um auf eine Nachricht zu antworten? | Wie viele Minuten kommst du durchschnittlich zu spät?
+Peinlich | Mit wem hier würdest du eine WG gründen? | Wen hier würdest du als Letztes um Hilfe bitten?
+
+# --- Erweiterung ---
+Zahlen | Wie viele Stunden Schlaf brauchst du mindestens? | Wie viele Stunden könntest du am Stück Videospiele spielen?
+Zahlen | Wie viele Geschwister hast du? | Wie viele Haustiere hättest du gern?
+Zahlen | Wie viele Tassen Kaffee trinkst du in der Woche? | Wie viele Bücher hast du in deinem Leben gelesen?
+Zahlen | Wie viele Minuten brauchst du zur Arbeit oder Schule? | Wie viele Minuten brauchst du zum Duschen?
+Zahlen | Wie alt warst du beim ersten Konzertbesuch? | Wie alt warst du, als du schwimmen gelernt hast?
+Zahlen | Wie viele Länder möchtest du noch bereisen? | Wie viele Sprachen würdest du gern sprechen?
+Zahlen | Wie viele Kissen hast du im Bett? | Wie viele Paar Turnschuhe besitzt du?
+Zahlen | Wie viele Pizzastücke schaffst du? | Wie viele Pfannkuchen schaffst du?
+Zahlen | Um wie viel Uhr stehst du am Wochenende auf? | Um wie viel Uhr isst du am liebsten zu Abend?
+Zahlen | Wie viele Fotos hast du auf dem Handy (geschätzt)? | Wie viele Kontakte hast du im Handy (geschätzt)?
+Zahlen | Wie viele Kilometer bist du am weitesten Fahrrad gefahren? | Wie viele Kilometer wohnst du von deinem Geburtsort entfernt?
+Zahlen | Wie viele Grad ist deine Wohlfühltemperatur? | Wie viele Grad hat das kälteste Wasser, in dem du geschwommen bist?
+Zahlen | Wie viele Wecker brauchst du morgens? | Wie viele Gläser Wasser trinkst du am Tag?
+Zahlen | Wie viel Euro würdest du maximal für ein Konzertticket ausgeben? | Wie viel Euro hast du für dein teuerstes Paar Schuhe ausgegeben?
+Zahlen | Wie viele Stunden am Tag hörst du Musik? | Wie viele Stunden am Tag bist du draußen?
+Zahlen | Wie viele Serienstaffeln hast du dieses Jahr geschaut? | Wie viele Kinofilme hast du dieses Jahr gesehen?
+Zahlen | Wie alt möchtest du werden? | Wie alt war dein ältestes Familienmitglied?
+Zahlen | Wie viele Hochzeiten hast du schon besucht? | Wie viele Umzüge hast du schon gemacht?
+Zahlen | Wie viele Zahnbürsten hast du dieses Jahr verbraucht? | Wie viele Regenschirme hast du schon verloren?
+Zahlen | Wie viele Apps hast du heute schon geöffnet? | Wie viele Nachrichten hast du heute geschrieben?
+Vorlieben | Was ist dein Lieblingsessen? | Was würdest du nie wieder essen?
+Vorlieben | Welche Farbe hat dein Lieblingskleidungsstück? | Welche Farbe hätte dein Traumauto?
+Vorlieben | Welche Stadt magst du am meisten? | In welcher Stadt hast du dich mal verlaufen?
+Vorlieben | Welches Tier findest du am süßesten? | Vor welchem Tier hast du Angst?
+Vorlieben | Welches Getränk bestellst du immer? | Welches Getränk hast du zuletzt probiert?
+Vorlieben | Welcher ist dein Lieblingsfilm? | Welchen Film hast du zuletzt gesehen?
+Vorlieben | Welches Obst isst du am liebsten? | Welches Obst hast du zuletzt gekauft?
+Vorlieben | Welche Sportart schaust du am liebsten? | Welche Sportart hast du zuletzt ausprobiert?
+Vorlieben | Welcher Wochentag ist dein Favorit? | An welchem Wochentag hast du am meisten Stress?
+Vorlieben | Welcher Musiker begleitet dich seit Jahren? | Welchen Musiker hast du zuletzt live gesehen?
+Vorlieben | Was ist deine Lieblingseissorte? | Welche Eissorte würdest du nie bestellen?
+Vorlieben | Welches Spiel spielst du am liebsten? | Welches Spiel hast du als Kind gehasst?
+Vorlieben | Welches Land würdest du gern bereisen? | In welchem Land warst du zuletzt?
+Vorlieben | Welches Gemüse kochst du am häufigsten? | Welches Gemüse mochtest du als Kind nicht?
+Vorlieben | Welche Süßigkeit kaufst du am meisten? | Welche Süßigkeit bekommst du immer geschenkt?
+Vorlieben | Welche Blume findest du am schönsten? | Welche Blume hast du zuletzt verschenkt?
+Vorlieben | Welches Buch würdest du weiterempfehlen? | Welches Buch hast du nie zu Ende gelesen?
+Vorlieben | Welchen Beruf findest du am spannendsten? | Welchen Beruf hatten deine Großeltern?
+Vorlieben | Welcher Promi wäre dein bester Freund? | Welchen Promi hast du schon einmal getroffen?
+Erlebnisse | Wohin ging deine schönste Klassenfahrt? | Wohin ging deine letzte Dienstreise oder Tagesausflug?
+Erlebnisse | Was war dein erstes Konzert? | Was war das letzte Lied, das du gehört hast?
+Erlebnisse | Was war dein erstes Handy? | Was war dein erstes Fahrrad (Farbe oder Marke)?
+Erlebnisse | Was hast du zuletzt im Internet bestellt? | Was hast du zuletzt verloren?
+Erlebnisse | Wo hast du deinen letzten Geburtstag gefeiert? | Wo warst du zuletzt essen?
+Erlebnisse | Was war dein letzter Urlaubsort? | Was war dein letzter Wochenendausflug?
+Erlebnisse | Was hast du gestern zu Abend gegessen? | Was hast du zuletzt gekocht?
+Erlebnisse | Mit wem hast du zuletzt telefoniert? | Wem hast du zuletzt eine Karte geschrieben?
+Erlebnisse | Was war das schönste Geschenk, das du bekommen hast? | Was war das letzte Geschenk, das du gemacht hast?
+Erlebnisse | Welche Sehenswürdigkeit hat dich am meisten beeindruckt? | Welche Sehenswürdigkeit liegt in deiner Nähe?
+Erlebnisse | Was war dein erster Job? | Was war dein erster Ferienjob oder Nebenjob?
+Erlebnisse | Welches Tier hast du zuletzt gestreichelt? | Welches Tier hast du zuletzt im Zoo gesehen?
+Erlebnisse | Welchen Film hast du im Kino zuletzt gesehen? | Welchen Film hast du schon mehr als fünfmal gesehen?
+Erlebnisse | Wohin führte dein längster Flug? | Wohin führte deine längste Zugfahrt?
+Erlebnisse | Was hast du zuletzt repariert? | Was hast du zuletzt kaputt gemacht?
+Alltag | Welche Marke hat dein Handy? | Welche Marke hat dein Kühlschrank?
+Alltag | Was isst du meistens zum Frühstück? | Was isst du meistens als Mitternachtssnack?
+Alltag | Was ist dein häufigstes Gericht in der Kantine? | Was bestellst du beim Lieferdienst am häufigsten?
+Alltag | Welche App öffnest du morgens zuerst? | Welche App würdest du am ehesten löschen?
+Alltag | In welchem Supermarkt kaufst du meistens ein? | In welchem Laden warst du zuletzt?
+Alltag | Wie kommst du meistens zur Arbeit oder Schule? | Wie bist du zuletzt in den Urlaub gefahren?
+Alltag | Welcher Raum in deiner Wohnung ist dein liebster? | Welcher Raum ist am unordentlichsten?
+Alltag | Welches Haushaltsgerät benutzt du am häufigsten? | Welches Haushaltsgerät hast du zuletzt gekauft?
+Alltag | Was liegt immer in deiner Tasche? | Was hast du zuletzt in deiner Tasche gefunden?
+Alltag | Welchen Fernsehsender schaust du am meisten? | Welchen Streamingdienst hast du zuletzt gekündigt?
+Peinlich | Was war deine peinlichste Frisur? | Welche Frisur würdest du gern einmal ausprobieren?
+Peinlich | Welches Lied singst du heimlich mit? | Welches Lied nervt dich am meisten?
+Peinlich | Was war dein peinlichstes Outfit? | Was ist dein Lieblingsoutfit?
+Peinlich | Welche Serie schaust du heimlich? | Welche Serie würdest du allen empfehlen?
+Peinlich | Wovor hast du heimlich Angst? | Wovor hattest du als Kind Angst?
+Peinlich | Was ist dein peinlichster Spitzname? | Wie würdest du gern genannt werden?
+Peinlich | Was war dein schlimmster Kochfehler? | Was kannst du am besten kochen?
+Peinlich | Wann bist du zuletzt hingefallen? | Wann hast du zuletzt laut gelacht?
+Peinlich | Bei welchem Film hast du geweint? | Bei welchem Film bist du eingeschlafen?
+Peinlich | Welche Ausrede benutzt du am häufigsten? | Welche Ausrede hast du zuletzt gehört?
+18+ | Wie alt warst du bei deinem ersten Kuss? | Wie alt warst du bei deiner ersten Party ohne Eltern?
+18+ | Wie viele Dates hattest du dieses Jahr? | Wie viele Partys hast du dieses Jahr besucht?
+18+ | Was war der Ort deines ersten Dates? | Was war der Ort deiner letzten Party?
+18+ | Welche Eigenschaft findest du bei anderen am attraktivsten? | Welche Eigenschaft magst du an dir selbst?
+18+ | Wie viele Ex-Partner hattest du? | Wie viele beste Freunde hattest du im Leben?
+18+ | Welchen Promi findest du am attraktivsten? | Welchen Promi findest du am lustigsten?
+18+ | Wie lange war deine längste Beziehung (in Monaten)? | Wie lange hast du an deinem jetzigen Wohnort gewohnt (in Monaten)?
+18+ | Was war dein schlimmster Anmachspruch? | Was war dein lustigster Versprecher?
+18+ | Wo würdest du am liebsten einen Heiratsantrag bekommen? | Wo würdest du am liebsten Urlaub machen?
+18+ | Wie viele Nachrichten schickst du einem Schwarm am Tag? | Wie viele Nachrichten schickst du deiner Familie am Tag?
+18+ | Was war dein peinlichster Moment beim Date? | Was war dein peinlichster Moment in der Schule?
+18+ | Welches Kleidungsstück findest du am attraktivsten? | Welches Kleidungsstück trägst du am liebsten?
+18+ | Wie viele Dating-Apps hattest du schon installiert? | Wie viele Spiele-Apps hast du installiert?
+18+ | Um wie viel Uhr bist du nach deiner längsten Party heimgekommen? | Um wie viel Uhr gehst du unter der Woche ins Bett?
+18+ | Welches Lied läuft bei einem romantischen Abend? | Welches Lied läuft beim Putzen?
+18+ | Welches Körperteil findest du bei anderen am schönsten? | Welches Körperteil würdest du dir tätowieren lassen?
+18+ | Wie viele Sekunden dauerte dein längster Kuss? | Wie viele Sekunden kannst du die Luft anhalten?
+18+ | Was war das teuerste Date-Essen? | Was war das teuerste Essen, das du je bezahlt hast?
+18+ | Wen würdest du aus der Runde zum Date einladen? | Wen aus der Runde würdest du zum Umzug um Hilfe bitten?
+18+ | Was war die verrückteste Sache auf einer Party? | Was war die verrückteste Sache im Urlaub?
+Zahlen | Wie viele Stunden warst du heute am Handy? | Wie viele Stunden hast du heute gearbeitet oder gelernt?
+Zahlen | Wie viele Schritte gehst du am Tag (geschätzt)? | Wie viele Treppenstufen hat dein Wohnhaus (geschätzt)?
+Zahlen | Wie viele Personen passen in dein Auto? | Wie viele Personen leben in deinem Haushalt?
+Vorlieben | Welches Brettspiel spielst du am liebsten? | Welches Brettspiel steht bei dir im Schrank?
+Vorlieben | Welche Pizza bestellst du am häufigsten? | Welche Pizza würdest du nie bestellen?
+Erlebnisse | Welches Instrument hast du mal gelernt? | Welches Instrument würdest du gern lernen?
+Erlebnisse | Wo hast du zuletzt übernachtet, außer zu Hause? | Wo hast du deinen letzten Kaffee getrunken?
+Alltag | Was ist das Erste, was du nach dem Aufstehen machst? | Was ist das Letzte, was du vor dem Schlafen machst?
+Alltag | Welche Farbe hat deine Zahnbürste? | Welche Farbe hat dein Handtuch?
+Peinlich | Was hast du als Kind gesammelt? | Was sammelst du heute?
+Peinlich | Was war das Albernste, wofür du Geld ausgegeben hast? | Was war dein letzter Spontankauf?

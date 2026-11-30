@@ -1,0 +1,749 @@
+# Wahrheit oder Pflicht – Kategorie | W (Wahrheit) oder P (Pflicht) | Text
+
+# --- Bestand ---
+Klassisch | W | Was war dein peinlichster Moment in der Schule?
+Klassisch | W | Welches Essen magst du gar nicht, obwohl alle es lieben?
+Klassisch | W | Was war dein lustigster Traum?
+Klassisch | W | Wen hier würdest du auf eine einsame Insel mitnehmen?
+Klassisch | W | Was ist dein heimliches Talent?
+Klassisch | W | Welche Superkraft hättest du gern und warum?
+Klassisch | W | Was war das Dümmste, das du je gekauft hast?
+Klassisch | W | Welches Lied hörst du heimlich in Dauerschleife?
+Klassisch | W | Hast du schon mal so getan, als wärst du krank?
+Klassisch | W | Was hast du als Kind geglaubt, das völlig falsch war?
+Klassisch | W | Was ist die seltsamste Angewohnheit, die du hast?
+Klassisch | W | Wofür hast du dich zuletzt so richtig geschämt?
+Klassisch | W | Welche App würdest du nie löschen?
+Klassisch | W | Was war dein schlimmster Haarschnitt?
+Klassisch | W | Mit welcher Zeichentrickfigur kannst du dich identifizieren?
+Klassisch | W | Was war die beste Ausrede, die du je benutzt hast?
+Peinlich | W | Was ist das Peinlichste in deinem Fotoalbum?
+Peinlich | W | Wem hier hast du zuletzt eine Nachricht nicht beantwortet – und warum?
+Peinlich | W | Was war dein schlimmstes Date?
+Peinlich | W | Welche Lüge erzählst du am häufigsten?
+Peinlich | W | Wen hier würdest du um Rat bei Liebeskummer fragen?
+Peinlich | W | Was war dein peinlichster Moment auf einer Party?
+Peinlich | W | Welche Nachricht bereust du am meisten?
+Peinlich | W | Was googelst du heimlich?
+Klassisch | P | Mach 10 Hampelmänner und zähle dabei laut rückwärts.
+Klassisch | P | Sprich die nächsten zwei Runden nur mit Roboterstimme.
+Klassisch | P | Imitiere ein Tier deiner Wahl, bis jemand es errät.
+Klassisch | P | Erzähle einen Witz – wenn niemand lacht, gleich noch einen.
+Klassisch | P | Tanze 20 Sekunden ohne Musik.
+Klassisch | P | Sing den Refrain eines Kinderlieds wie ein Opernstar.
+Klassisch | P | Balanciere ein Buch auf dem Kopf für 30 Sekunden.
+Klassisch | P | Sag das Alphabet rückwärts – so weit du kommst.
+Klassisch | P | Mach ein Kompliment an jede Person in der Runde.
+Klassisch | P | Spiele eine Szene aus einem Film nach, die anderen raten.
+Klassisch | P | Sprich bis zu deinem nächsten Zug nur in Reimen.
+Klassisch | P | Mach eine Wettervorhersage für das Wohnzimmer.
+Klassisch | P | Zeichne mit geschlossenen Augen ein Porträt deiner linken Nachbarin bzw. deines linken Nachbarn.
+Klassisch | P | Erfinde einen Werbespot für das nächstbeste Objekt im Raum.
+Klassisch | P | Lass die Gruppe dir eine neue Frisur mit den Händen machen.
+Klassisch | P | Halte eine 30-Sekunden-Rede über Socken.
+Peinlich | P | Lies deine letzte gesendete Nachricht laut vor.
+Peinlich | P | Zeig das dritte Foto in deiner Galerie.
+Peinlich | P | Lass die Gruppe deinen nächsten Status schreiben (du darfst ablehnen).
+Peinlich | P | Mach deine beste Liebeserklärung an ein Kissen.
+Peinlich | P | Ruf eine Person deiner Wahl an und sing ihr ‚Happy Birthday‘.
+Peinlich | P | Imitiere eine Person aus der Runde, bis sie erraten wird.
+Peinlich | P | Erzähle eine peinliche Geschichte in nur drei Sätzen.
+Peinlich | P | Lass die Gruppe ein Emoji wählen, das du eine Runde lang als Gesichtsausdruck trägst.
+
+# --- Erweiterung ---
+Klassisch | W | Was ist dein größter Traum?
+Klassisch | W | Welche drei Dinge würdest du auf eine einsame Insel mitnehmen?
+Klassisch | W | Was war das beste Geschenk, das du je bekommen hast?
+Klassisch | W | Wovor hast du am meisten Angst?
+Klassisch | W | Welche Person in dieser Runde kennst du am längsten?
+Klassisch | W | Was würdest du mit einer Million Euro machen?
+Klassisch | W | Was war dein Lieblingsspielzeug als Kind?
+Klassisch | W | Welches Tier wärst du am liebsten?
+Klassisch | W | Was ist dein größtes Talent?
+Klassisch | W | Was war dein schönster Urlaub?
+Klassisch | W | Welche Regel hast du als Kind am häufigsten gebrochen?
+Klassisch | W | Welchen Promi würdest du gern einen Tag lang sein?
+Klassisch | W | Was ist das Netteste, das jemals jemand für dich getan hat?
+Klassisch | W | Was ist dein Lieblingswort?
+Klassisch | W | Wofür würdest du um 4 Uhr morgens aufstehen?
+Klassisch | P | Erzähle einen Witz, der so schlecht ist, dass alle stöhnen.
+Klassisch | P | Mach 15 Kniebeugen, während du ein Lied summst.
+Klassisch | P | Beschreibe deinen Tag in genau fünf Wörtern.
+Klassisch | P | Mach die anderen 30 Sekunden lang zum Lachen – ohne zu sprechen.
+Klassisch | P | Zähle so viele Länder auf, wie du in 20 Sekunden schaffst.
+Klassisch | P | Mach ein Gruppenfoto mit der lustigsten Pose.
+Klassisch | P | Erfinde einen Namen für die Gruppe und einen Schlachtruf.
+Klassisch | P | Sprich eine Minute lang ohne „äh“ über dein Lieblingsessen.
+Klassisch | P | Spiele ein Tier nach, bis jemand es errät.
+Klassisch | P | Sag drei nette Dinge über die Person rechts neben dir.
+Klassisch | P | Mach einen Handstand an der Wand – oder versuche es.
+Klassisch | P | Erzähle die Handlung deines Lieblingsfilms in 30 Sekunden.
+Klassisch | P | Singe „Alle meine Entchen“ im Opernstil.
+Klassisch | P | Lass dir von der Gruppe einen neuen Spitznamen geben.
+Lustig | W | Welche Grimasse kannst du am besten?
+Lustig | W | Was war der seltsamste Traum, an den du dich erinnerst?
+Lustig | W | Welches Lied kannst du komplett auswendig – und schämst dich dafür?
+Lustig | W | Mit welchem Gegenstand würdest du dich vergleichen?
+Lustig | W | Was ist das Merkwürdigste, das du je gegessen hast?
+Lustig | W | Welche Zeichentrickfigur wärst du?
+Lustig | W | Was ist dein bester Partytrick?
+Lustig | W | Wie würde dein Leben als Film heißen?
+Lustig | W | Welche Superkraft hättest du gern – und welche bekämst du wahrscheinlich?
+Lustig | W | Was ist das Seltsamste in deiner Handtasche oder Hosentasche?
+Lustig | P | Sprich bis zu deinem nächsten Zug wie ein Nachrichtensprecher.
+Lustig | P | Tanze wie ein Roboter, bis jemand lacht.
+Lustig | P | Mach eine Werbung für deinen linken Schuh.
+Lustig | P | Erfinde ein Lied über die Person links von dir.
+Lustig | P | Mach deinen besten Tierlaut-Mix aus drei Tieren.
+Lustig | P | Sprich eine Runde lang nur mit Akzent.
+Lustig | P | Imitiere einen berühmten Menschen, bis jemand ihn errät.
+Lustig | P | Lauf wie ein Model einmal durch den Raum.
+Lustig | P | Erkläre in 30 Sekunden, warum Socken wichtig sind.
+Lustig | P | Mach drei Runden lang alles in Zeitlupe.
+Lustig | P | Halte eine Dankesrede, als hättest du einen Oscar gewonnen.
+Lustig | P | Versuche, mit der Zunge deine Nase zu berühren.
+Lustig | P | Spiele Pantomime: Du bist ein Toaster am Morgen.
+Lustig | P | Sprich bis zum nächsten Zug nur in Fragen.
+Lustig | P | Erzähle eine Gruselgeschichte über einen Kühlschrank.
+Peinlich | W | Was war die peinlichste Nachricht, die du je verschickt hast?
+Peinlich | W | Wann hast du zuletzt so getan, als würdest du jemanden nicht sehen?
+Peinlich | W | Welches peinliche Hobby hattest du früher?
+Peinlich | W | Was war dein schlimmster Versprecher?
+Peinlich | W | Welche Serie schaust du heimlich?
+Peinlich | W | Wann bist du zuletzt richtig rot geworden?
+Peinlich | W | Was ist das Kindischste, das du immer noch machst?
+Peinlich | W | Was war deine schlimmste Kochpanne?
+Peinlich | W | Wofür hast du zuletzt zu viel Geld ausgegeben?
+Peinlich | W | Welches Foto von dir sollte niemand sehen?
+Peinlich | W | Hast du schon mal jemanden mit falschem Namen angesprochen?
+Peinlich | W | Was war dein peinlichster Moment beim Sport?
+Peinlich | P | Zeig der Gruppe dein ältestes Foto auf dem Handy.
+Peinlich | P | Lies die letzte Nachricht vor, die du an deine Familie geschickt hast.
+Peinlich | P | Mach deine beste Imitation deiner Mutter oder deines Vaters.
+Peinlich | P | Zeig deinen peinlichsten Tanzschritt.
+Peinlich | P | Sing den Refrain deines peinlichsten Lieblingslieds.
+Peinlich | P | Lass die Gruppe dein nächstes Profilbild auswählen (du darfst ablehnen).
+Peinlich | P | Erzähl deinen peinlichsten Moment in der Ich-Form – als Sportreporter.
+Peinlich | P | Zeig den Emoji, den du am häufigsten benutzt, mit deinem Gesicht.
+Peinlich | P | Mach ein Selfie mit dem dümmsten Gesicht und zeig es herum.
+Peinlich | P | Lies deinen letzten Suchbegriff im Browser vor.
+Mutprobe | P | Iss einen Löffel Senf oder Ketchup pur.
+Mutprobe | P | Lass dir von der Gruppe eine Frisur machen und behalte sie eine Runde.
+Mutprobe | P | Halte 30 Sekunden einen Eiswürfel in der Hand.
+Mutprobe | P | Ruf eine Person aus deinen Kontakten an und sag nur „Ich wollte nur Hallo sagen“.
+Mutprobe | P | Trink ein Glas Wasser, ohne die Hände zu benutzen.
+Mutprobe | P | Probiere eine Mischung aus zwei Getränken, die die Gruppe aussucht (alkoholfrei).
+Mutprobe | P | Sprich 20 Sekunden mit vollem Mund deinen Namen und dein Lieblingsessen.
+Mutprobe | P | Zieh eine Socke an die Hand und spiele eine Handpuppe.
+Mutprobe | P | Lass jemanden ein lustiges Wort auf deinen Arm schreiben (abwaschbar).
+Mutprobe | P | Erzähle einem Familienmitglied per Sprachnachricht, dass du gerade Wahrheit oder Pflicht spielst.
+Mutprobe | P | Balanciere einen Löffel auf der Nase für 10 Sekunden.
+Mutprobe | P | Mach 10 Liegestütze – oder so viele, wie du schaffst.
+Mutprobe | P | Iss etwas, ohne die Hände zu benutzen.
+Mutprobe | P | Trag eine Runde lang deine Kleidung verkehrt herum.
+Mutprobe | P | Erzähle einen Witz in einer Fremdsprache – erfunden zählt auch.
+18+ | W | Wer in dieser Runde wäre dein bester Date-Partner?
+18+ | W | Was ist dein bester Anmachspruch?
+18+ | W | Wann hattest du deinen ersten Kuss?
+18+ | W | Was findest du an einem Menschen am attraktivsten?
+18+ | W | Hast du schon mal jemanden geghostet?
+18+ | W | Was war deine längste Beziehung?
+18+ | W | Wen hier würdest du am ehesten heiraten?
+18+ | W | Hattest du schon mal einen Schwarm auf eine Lehrkraft?
+18+ | W | Was ist die verrückteste Sache, die du für die Liebe getan hast?
+18+ | W | Welche Eigenschaft ist ein absolutes No-Go beim Date?
+18+ | W | Was war dein peinlichster Moment beim Flirten?
+18+ | W | Wie viele Dating-Apps hast du schon ausprobiert?
+18+ | W | Was war das romantischste Erlebnis deines Lebens?
+18+ | W | Hast du schon mal jemanden heimlich geküsst?
+18+ | W | Wen hast du zuletzt gestalkt – online?
+18+ | W | Was ist dein heimlicher Typ?
+18+ | W | Welchen Promi würdest du sofort daten?
+18+ | P | Mach der Person links von dir dein bestes Kompliment.
+18+ | P | Schick deinem Schwarm ein Emoji deiner Wahl (die Gruppe darf zuschauen).
+18+ | P | Flirte 30 Sekunden mit einem Gegenstand im Raum.
+18+ | P | Zeig, wie du jemanden zum Tanzen aufforderst.
+18+ | P | Lies deinen letzten Flirt-Chat vor – oder nimm einen Strafpunkt.
+18+ | P | Gib einer Person deiner Wahl eine Schultermassage für 30 Sekunden (wenn sie einverstanden ist).
+18+ | P | Erfinde einen Anmachspruch für die Person rechts von dir.
+18+ | P | Mach deinen besten Schlafzimmerblick.
+18+ | P | Sing ein Liebeslied mit voller Hingabe.
+18+ | P | Zeig das letzte Foto, das du jemandem geschickt hast.
+18+ | P | Halte eine Minute lang Augenkontakt mit einer Person deiner Wahl.
+18+ | P | Lass die Gruppe deine Dating-App-Bio schreiben.
+18+ | P | Erzähl in drei Sätzen von deinem ersten Kuss.
+18+ | P | Mach eine romantische Szene aus einem Film nach.
+18+ | P | Tausche ein Kleidungsstück mit der Person links von dir (wenn sie einverstanden ist).
+Klassisch | W | Was würdest du an dir ändern, wenn du könntest?
+Klassisch | W | Wer war dein Vorbild als Kind?
+Klassisch | W | Was ist das Mutigste, das du je getan hast?
+Klassisch | W | Welche Gewohnheit möchtest du loswerden?
+Klassisch | P | Erzähle eine wahre Geschichte – die anderen raten, ob sie stimmt.
+Klassisch | P | Mach ein Kompliment an jede Person, das mit dem gleichen Buchstaben beginnt wie ihr Name.
+Lustig | W | Welche App würdest du nie jemandem zeigen?
+Lustig | W | Was ist die dümmste Frage, die du je gegoogelt hast?
+Lustig | P | Mach drei Minuten lang alles, was die Person rechts von dir vormacht.
+Lustig | P | Tu so, als wärst du ein Staubsauger.
+Lustig | P | Halte eine Minute lang einen Vortrag über Bananen.
+Peinlich | W | Was ist das Peinlichste, das deine Eltern über dich wissen?
+Peinlich | W | Wann hast du zuletzt im Bett weitergeschlafen, obwohl du wach sein solltest?
+Peinlich | P | Lies die letzte Nachricht in deinem Gruppenchat mit dramatischer Stimme vor.
+Mutprobe | P | Sprich eine Sprachnachricht an deine beste Freundin oder deinen besten Freund als Opernsänger ein.
+Mutprobe | P | Iss eine Zitronenscheibe ohne das Gesicht zu verziehen.
+Mutprobe | P | Lass dir die Augen verbinden und errate drei Gegenstände nur durch Tasten.
+Mutprobe | P | Halte die Luft an, während die Gruppe bis 20 zählt.
+18+ | W | Was ist das Unromantischste, das dir je passiert ist?
+18+ | W | Hast du schon mal ein Date angelogen, um früher zu gehen?
+18+ | P | Beschreibe deinen Traumpartner in drei Emojis.
+
+# --- Erweiterung v3 ---
+Klassisch | W | Was war dein erster Berufswunsch?
+Klassisch | W | Welches Fach in der Schule hast du am meisten gehasst?
+Klassisch | W | Wer war dein erster Schwarm?
+Klassisch | W | Was ist deine früheste Erinnerung?
+Klassisch | W | Welches Gericht kannst du am besten kochen?
+Klassisch | W | Was machst du, wenn du ganz allein zu Hause bist?
+Klassisch | W | Wen in dieser Runde würdest du um 3 Uhr nachts anrufen?
+Klassisch | W | Welche Eigenschaft magst du an dir am meisten?
+Klassisch | W | Welche Eigenschaft würdest du an dir ändern?
+Klassisch | W | Was war dein schönster Geburtstag?
+Klassisch | W | Was war die längste Zeit, die du ohne Handy warst?
+Klassisch | W | Welchen Film kannst du immer wieder schauen?
+Klassisch | W | Was war dein erstes Handy?
+Klassisch | W | Hast du jemals bei einer Prüfung geschummelt?
+Klassisch | W | Was war die schlimmste Strafe, die du als Kind bekommen hast?
+Klassisch | W | Welches Buch hat dich am meisten beeindruckt?
+Klassisch | W | Welches Land möchtest du unbedingt einmal bereisen?
+Klassisch | W | Was ist dein liebster Ort auf der Welt?
+Klassisch | W | Welches Tier hattest du als Kind oder hättest du gern gehabt?
+Klassisch | W | Welche drei Wörter beschreiben dich am besten?
+Klassisch | W | Was war der beste Rat, den du je bekommen hast?
+Klassisch | W | Was ist deine liebste Jahreszeit und warum?
+Klassisch | W | Wen bewunderst du am meisten?
+Klassisch | W | Was wolltest du schon immer mal lernen?
+Klassisch | W | Was war dein schlechtester Job?
+Klassisch | W | Was ist dein größtes Laster?
+Klassisch | W | Welche Kleinigkeit bringt dich sofort auf die Palme?
+Klassisch | W | Welches Essen könntest du jeden Tag essen?
+Klassisch | W | Was war dein Lieblingsfach in der Schule?
+Klassisch | W | Welches Lied verbindest du mit einer besonderen Erinnerung?
+Klassisch | W | Wann hast du zuletzt geweint?
+Klassisch | W | Was war die größte Überraschung deines Lebens?
+Klassisch | W | Was würdest du tun, wenn du einen Tag unsichtbar wärst?
+Klassisch | W | Welche Person aus der Geschichte würdest du gern treffen?
+Klassisch | W | Was ist dein liebster Feiertag?
+Klassisch | W | Wie lange schläfst du am Wochenende wirklich?
+Klassisch | W | Was ist deine größte Sammlerleidenschaft?
+Klassisch | W | Welches Spiel hast du als Kind am liebsten gespielt?
+Klassisch | W | Wer in dieser Runde bringt dich am meisten zum Lachen?
+Klassisch | W | Was ist das Teuerste, das du je verloren hast?
+Klassisch | W | Was war dein letzter Spontankauf?
+Klassisch | W | Welche Sprache würdest du gern sofort fließend sprechen?
+Klassisch | W | Was ist das Schönste, das du je gesehen hast?
+Klassisch | W | Welche Gewohnheit möchtest du dir abgewöhnen?
+Klassisch | W | Welche Musik hörst du beim Autofahren?
+Klassisch | W | Hättest du lieber einen Hund oder eine Katze?
+Klassisch | W | Was ist das Netteste, das du je für einen Fremden getan hast?
+Klassisch | W | Welche Erfindung findest du am wichtigsten?
+Klassisch | W | Was ist dein Lieblingsgeräusch?
+Klassisch | W | Was würdest du deinem 12-jährigen Ich sagen?
+Klassisch | W | Worauf freust du dich gerade am meisten?
+Klassisch | W | Welches Ziel möchtest du dieses Jahr noch erreichen?
+Klassisch | W | Welche Serie hast du zuletzt durchgesuchtet?
+Klassisch | W | Was ist dein liebster Snack für einen Filmabend?
+Klassisch | W | Wer kennt dich in dieser Runde am besten?
+Klassisch | P | Erzähle eine Geschichte, in der jeder Satz mit dem nächsten Buchstaben des Alphabets beginnt.
+Klassisch | P | Nenne in 15 Sekunden zehn Tiere.
+Klassisch | P | Mach einen Zungenbrecher dreimal schnell hintereinander: „Fischers Fritz fischt frische Fische“.
+Klassisch | P | Verwandle dich für eine Runde in einen Sportkommentator und kommentiere das Spiel.
+Klassisch | P | Mach 20 Sekunden lang Hampelmänner.
+Klassisch | P | Sag fünf Dinge, die du an der Person links von dir magst.
+Klassisch | P | Zeichne ein Haus mit der falschen Hand.
+Klassisch | P | Beschreibe deinen Lieblingsfilm nur mit Emojis auf dem Handy.
+Klassisch | P | Nenne drei Länder, die mit dem gleichen Buchstaben beginnen wie dein Vorname.
+Klassisch | P | Stell dich 30 Sekunden auf ein Bein und erzähle dabei von deinem Tag.
+Klassisch | P | Errate in drei Versuchen das Lieblingsessen der Person rechts von dir.
+Klassisch | P | Lass die Gruppe dir ein Wort sagen und mach daraus einen Vierzeiler.
+Klassisch | P | Mach die Geräusche eines Bauernhofs nach – mindestens fünf Tiere.
+Klassisch | P | Zähle von 50 in Dreierschritten rückwärts.
+Klassisch | P | Halte eine kurze Rede als Bürgermeister dieses Wohnzimmers.
+Klassisch | P | Nenne in 20 Sekunden so viele Obstsorten wie möglich.
+Klassisch | P | Mach eine Minute lang alles, was die Person links dir vormacht.
+Klassisch | P | Sing ein Lied, bei dem alle mitsingen können.
+Klassisch | P | Erfinde einen Tanz und bring ihn der Runde bei.
+Klassisch | P | Erkläre ein Gesellschaftsspiel, ohne seinen Namen zu sagen.
+Klassisch | P | Mach ein Foto der Gruppe aus einer ungewöhnlichen Perspektive.
+Klassisch | P | Verteile allen in der Runde einen neuen Spitznamen.
+Klassisch | P | Spiel einen Kellner und nimm die Bestellungen aller auf.
+Klassisch | P | Beschreibe die Person gegenüber, als wäre sie ein Gericht auf der Speisekarte.
+Klassisch | P | Mach eine Minute Stand-up-Comedy über dein Leben.
+Klassisch | P | Errate mit verbundenen Augen einen Gegenstand, den man dir in die Hand gibt.
+Klassisch | P | Mach eine Yoga-Pose und halte sie 30 Sekunden.
+Klassisch | P | Klatsche einen Rhythmus vor, den die Gruppe nachklatschen muss.
+Klassisch | P | Nenne fünf Filme mit einem Tier im Titel.
+Klassisch | P | Wirf eine Münze: Bei Kopf erzählst du ein Geheimnis, bei Zahl singst du.
+Klassisch | P | Sprich bis zu deinem nächsten Zug nur in der dritten Person über dich.
+Klassisch | P | Baue in einer Minute einen Turm aus Gegenständen auf dem Tisch.
+Klassisch | P | Imitiere drei Personen aus der Runde – die anderen raten, wer gemeint ist.
+Klassisch | P | Sag einen Satz mit möglichst vielen Wörtern, die mit S beginnen.
+Klassisch | P | Mach eine Werbepause und präsentiere ein ausgedachtes Produkt.
+Klassisch | P | Lass die Gruppe eine Frage stellen, die du nur mit Ja oder Nein beantworten darfst.
+Klassisch | P | Mach den Wetterbericht für morgen – mit vollem Körpereinsatz.
+Klassisch | P | Wähle eine Person, die beim nächsten Zug für dich entscheiden darf.
+Klassisch | P | Nenne zehn Dinge, die man in einer Küche findet, in 15 Sekunden.
+Klassisch | P | Spiele 30 Sekunden Luftgitarre zu einem Lied, das die Gruppe summt.
+Klassisch | P | Sag das Wort „Banane“ in fünf verschiedenen Stimmungen.
+Klassisch | P | Erzähle, wie du heute aufgewacht bist – als Dokumentarfilm.
+Klassisch | P | Lass dir von der Gruppe drei Wörter nennen und erzähle eine Geschichte damit.
+Klassisch | P | Versuche, mit geschlossenen Augen deine Nase mit dem Zeigefinger zu treffen – dreimal.
+Klassisch | P | Mach zehn Kniebeugen und sage bei jeder ein Wort mit K.
+Peinlich | W | Was war dein peinlichstes Erlebnis beim Arzt?
+Peinlich | W | Wurdest du schon mal beim Lästern erwischt?
+Peinlich | W | Was ist das Peinlichste, das deine Eltern je über dich erzählt haben?
+Peinlich | W | Hast du schon mal in der Öffentlichkeit laut gepupst?
+Peinlich | W | Wann hast du dich zuletzt so richtig blamiert?
+Peinlich | W | Was war dein peinlichster Spitzname?
+Peinlich | W | Hast du schon mal einer Person zugewunken, die gar nicht dich gemeint hat?
+Peinlich | W | Was war dein schlimmster Modefehler?
+Peinlich | W | Welchen Song singst du unter der Dusche?
+Peinlich | W | Was ist das Peinlichste, was in deinem Suchverlauf steht?
+Peinlich | W | Hast du schon mal mit dir selbst gesprochen und wurdest dabei gesehen?
+Peinlich | W | Was war deine peinlichste Situation in der Bahn?
+Peinlich | W | Bist du schon mal im Unterricht eingeschlafen?
+Peinlich | W | Was war das Peinlichste, das dir bei einer Hochzeit passiert ist?
+Peinlich | W | Hast du schon mal eine Nachricht an die falsche Person geschickt?
+Peinlich | W | Wem in dieser Runde hast du schon mal etwas verschwiegen?
+Peinlich | W | Was war dein peinlichster Moment im Urlaub?
+Peinlich | W | Was war das Kindischste, worüber du dich zuletzt gestritten hast?
+Peinlich | W | Hast du schon mal etwas Kaputtes heimlich versteckt?
+Peinlich | W | Welchen Promi findest du heimlich toll?
+Peinlich | W | Was ist dein peinlichster Ohrwurm?
+Peinlich | W | Hast du schon mal so getan, als würdest du telefonieren?
+Peinlich | W | Was war das Peinlichste, das dir beim Einkaufen passiert ist?
+Peinlich | W | Was war dein peinlichster Moment vor einem Schwarm?
+Peinlich | W | Hast du schon mal in einem Geschäft etwas umgeworfen?
+Peinlich | W | Welche Angewohnheit von dir würde niemand vermuten?
+Peinlich | W | Was ist das peinlichste Geschenk, das du je verschenkt hast?
+Peinlich | W | Wann hast du zuletzt jemanden heimlich nachgeäfft?
+Peinlich | W | Was hast du schon mal vom Boden gegessen?
+Peinlich | W | Hast du schon mal eine Tür aufgedrückt, an der „Ziehen“ stand – vor Publikum?
+Peinlich | W | Was war deine peinlichste Ausrede?
+Peinlich | W | Hast du schon mal bei einem traurigen Film laut geschluchzt?
+Peinlich | W | Was war das Peinlichste, das du je gepostet hast?
+Peinlich | W | Was war dein schlimmster Moment bei einem Vorstellungsgespräch?
+Peinlich | W | Welche Kindersendung schaust du heute noch?
+Peinlich | W | Was hast du als Teenager getragen, das du heute bereust?
+Peinlich | W | Wem hast du zuletzt eine Notlüge erzählt?
+Peinlich | W | Was war dein peinlichster Sturz?
+Peinlich | W | Hast du schon mal jemanden mit „Mama“ oder „Papa“ angesprochen, der es nicht war?
+Peinlich | W | Was war dein peinlichster Moment am Telefon?
+Peinlich | W | Was ist der kitschigste Film, den du liebst?
+Peinlich | W | Was war das Peinlichste, das du je laut vorgelesen hast?
+Peinlich | W | Hast du schon mal ein Geschenk weiterverschenkt – an die Person, von der es kam?
+Peinlich | W | Wann hast du zuletzt völlig falsch mitgesungen?
+Peinlich | W | Was war deine peinlichste Frisur auf einem Foto?
+Peinlich | P | Lies deine letzte Sprachnachricht in einer übertriebenen Stimme nach.
+Peinlich | P | Mach dein bestes Model-Foto und zeig es der Runde.
+Peinlich | P | Sing ein Liebeslied an einen Gegenstand im Raum.
+Peinlich | P | Erzähle, wie du deinen letzten Schwarm angesprochen hast – mit Nachspielen.
+Peinlich | P | Zeig deine letzten fünf Emojis und erkläre jedes.
+Peinlich | P | Mach eine Minute lang Werbung für dich selbst als Mitbewohner.
+Peinlich | P | Tanze den Tanz, den du auf Partys immer machst.
+Peinlich | P | Imitiere eine Lehrkraft aus deiner Schulzeit.
+Peinlich | P | Spiele vor, wie du morgens aussiehst, wenn der Wecker klingelt.
+Peinlich | P | Sprich eine Runde lang wie dein Lieblingspromi.
+Peinlich | P | Zeig das älteste Selfie in deiner Galerie.
+Peinlich | P | Lies den letzten Eintrag in deinen Notizen auf dem Handy vor.
+Peinlich | P | Mach deine beste Imitation eines Babys, das Hunger hat.
+Peinlich | P | Spiel eine Szene nach, in der du einem Promi begegnest.
+Peinlich | P | Sing die Titelmelodie einer Kinderserie.
+Peinlich | P | Mach einen Heiratsantrag an die Fernbedienung.
+Peinlich | P | Lass die Person rechts dein Gesicht mit Grimassen „formen“ und halte es 10 Sekunden.
+Peinlich | P | Zeig deinen schlechtesten Tanzschritt in Zeitlupe.
+Peinlich | P | Erzähle deinen peinlichsten Moment, aber als Märchen.
+Peinlich | P | Lies die letzte Suchanfrage in deiner Karten-App vor.
+Peinlich | P | Spiele vor, wie du dich vor dem Spiegel fertig machst.
+Peinlich | P | Schreibe einer Person deiner Wahl „Ich vermisse unsere Gespräche“ (du darfst es danach erklären).
+Peinlich | P | Mach eine Runde lang jedes Mal ein „Ta-da!“, wenn du etwas sagst.
+Peinlich | P | Lass die Gruppe dein Handy-Hintergrundbild für eine Stunde aussuchen.
+Peinlich | P | Spiele die Hauptrolle in einer dramatischen Seifenoper-Szene.
+Peinlich | P | Zeig der Runde, wie du flirtest – mit einer Zimmerpflanze.
+Peinlich | P | Mach ein Gedicht über deine peinlichste Erinnerung.
+Peinlich | P | Laufe einmal durch den Raum, als würdest du über einen roten Teppich gehen.
+Peinlich | P | Rede die nächste Minute mit einer Babystimme.
+Peinlich | P | Spiel vor, wie du klingst, wenn du allein singst.
+Peinlich | P | Zeig das letzte Meme, das du verschickt hast.
+Peinlich | P | Erzähle eine erfundene Liebesgeschichte über zwei Gegenstände auf dem Tisch.
+Peinlich | P | Lass die Gruppe dir eine Pose vorgeben und halte sie bis zu deinem nächsten Zug.
+Peinlich | P | Ruf jemanden an und frag, was dein bester Charakterzug ist.
+Peinlich | P | Mach die Geräusche nach, die du beim Aufwachen machst.
+Peinlich | P | Spiele dein eigenes Spiegelbild, während jemand vor dir Grimassen schneidet.
+Peinlich | P | Schreib eine Liebeserklärung an Pizza und lies sie vor.
+Peinlich | P | Zeig das peinlichste Lied in deiner Playlist und spiele 10 Sekunden ab.
+Peinlich | P | Zeig, wie du tanzt, wenn niemand zuschaut.
+Peinlich | P | Mach eine dramatische Abschiedsrede an dein Lieblingskissen.
+Peinlich | P | Spiel einen Influencer, der ein Glas Wasser bewirbt.
+Peinlich | P | Beschreibe dein letztes Date, als wäre es ein Fußballspiel.
+Peinlich | P | Spiele vor, wie du reagierst, wenn du eine Spinne siehst.
+Peinlich | P | Erkläre die Runde deine peinlichste Phase in drei Sätzen.
+Peinlich | P | Lies deinen letzten gesendeten Kommentar in sozialen Netzwerken vor.
+Peinlich | P | Mach eine Runde lang alle Gesten doppelt so groß.
+Peinlich | P | Singe deinen Namen als Opernarie.
+Peinlich | P | Lass die Gruppe dir einen Satz vorgeben, den du in einem Sprachmemo an dich selbst sprichst.
+Lustig | W | Welche Superkraft wäre völlig nutzlos, aber lustig?
+Lustig | W | Was würdest du als Erstes tun, wenn du ein Tier wärst?
+Lustig | W | Welcher Gegenstand in deiner Wohnung hat die beste Geschichte?
+Lustig | W | Was wäre dein Name als Wrestler?
+Lustig | W | Welches Essen würdest du heiraten, wenn du müsstest?
+Lustig | W | Welchen Werbespruch hast du nie vergessen?
+Lustig | W | Was war das Dümmste, das du jemals geglaubt hast?
+Lustig | W | Was würde dein Haustier über dich erzählen?
+Lustig | W | Welches Möbelstück wärst du?
+Lustig | W | Was wäre der Titel deiner Autobiografie?
+Lustig | W | Welche Sportart würdest du erfinden?
+Lustig | W | Welche Regel würdest du als König oder Königin einführen?
+Lustig | W | Welches Gemüse hat den besten Charakter?
+Lustig | W | Was würdest du tun, wenn du einen Tag lang dein eigener Chef wärst?
+Lustig | W | Welche Zeichentrickfigur wäre der schlechteste Mitbewohner?
+Lustig | W | Was ist die unnötigste Sache, die du je gekauft hast?
+Lustig | W | Welche Frage würdest du einem Alien stellen?
+Lustig | W | Was ist dein seltsamstes Talent?
+Lustig | W | Welche Pizza-Kombination würdest du verteidigen?
+Lustig | W | Was ist das Lustigste, das dir je beim Einkaufen passiert ist?
+Lustig | W | Welches Tier würde als Mensch am meisten nerven?
+Lustig | W | Was würdest du mit einem Elefanten im Wohnzimmer machen?
+Lustig | W | Was wäre dein Lieblingsschimpfwort, wenn es nicht beleidigen dürfte?
+Lustig | W | Welche Emoji-Kombination beschreibt dich?
+Lustig | W | Wenn du ein Gericht wärst, welches?
+Lustig | W | Welche Figur aus einem Märchen wärst du?
+Lustig | W | Was würdest du einem Toaster sagen, wenn er sprechen könnte?
+Lustig | W | Welchen Beruf würdest du für einen Tag ausprobieren?
+Lustig | W | Was ist der beste Witz, den du kennst?
+Lustig | W | Welchen Promi würdest du zu einem Grillabend einladen?
+Lustig | W | Was wäre dein Lied, wenn du einen Raum betrittst?
+Lustig | W | Was ist das Seltsamste, das du nachts schon gegessen hast?
+Lustig | W | Welche Schlagzeile würde über dich in der Zeitung stehen?
+Lustig | W | Welches Gerät in deinem Haushalt hasst dich?
+Lustig | W | Wie würde dein perfekter fauler Sonntag aussehen?
+Lustig | W | Was wäre dein Talent in einer Talentshow?
+Lustig | W | Wer hier würde als Erstes in einem Horrorfilm sterben?
+Lustig | W | Wer hier würde eine Zombie-Apokalypse überleben?
+Lustig | W | Welche Pflanze passt zu deinem Charakter?
+Lustig | W | Wie würdest du einen Bankraub mit Gummibärchen planen?
+Lustig | W | Welcher Wochentag wärst du und warum?
+Lustig | W | Welche Farbe hätte deine Aura?
+Lustig | W | Was würdest du tun, wenn alle Stühle der Welt verschwinden?
+Lustig | W | Welchen Spitznamen hättest du gern?
+Lustig | W | Welches Lied beschreibt dein Liebesleben?
+Lustig | P | Erzähle eine Geschichte nur mit Tiergeräuschen.
+Lustig | P | Spiele eine Katze, die gerade eine Gurke sieht.
+Lustig | P | Mach ein Interview mit dem Kühlschrank.
+Lustig | P | Bewirb dich mit einem 30-Sekunden-Pitch als Haustier der Gruppe.
+Lustig | P | Sprich wie ein Pirat bis zu deinem nächsten Zug.
+Lustig | P | Imitiere einen Navi, der die Runde zur Toilette lotst.
+Lustig | P | Mach eine Kochshow und bereite unsichtbares Essen zu.
+Lustig | P | Erfinde einen Rap über das Wetter.
+Lustig | P | Mach die Bewegungen eines T-Rex beim Zähneputzen.
+Lustig | P | Spiele einen Sportreporter, der einen Schneckenrennen kommentiert.
+Lustig | P | Sei 30 Sekunden ein Staubsauger, der Angst vor Krümeln hat.
+Lustig | P | Halte eine Trauerrede für einen verlorenen Socken.
+Lustig | P | Sing „Happy Birthday“ wie ein Heavy-Metal-Sänger.
+Lustig | P | Imitiere ein Flugzeug beim Start – mit Durchsage.
+Lustig | P | Mach Werbung für ein Produkt, das niemand braucht.
+Lustig | P | Erzähle einen Witz und lache selbst übertrieben laut.
+Lustig | P | Tanze wie eine Qualle im Wasser.
+Lustig | P | Verkaufe der Runde einen Kugelschreiber wie ein Teleshopping-Profi.
+Lustig | P | Spiele einen Dinosaurier, der Yoga macht.
+Lustig | P | Erzähle die Geschichte von Rotkäppchen in einer Minute als Krimi.
+Lustig | P | Mach eine Begrüßung wie ein Showmaster für jede Person in der Runde.
+Lustig | P | Lauf wie ein Pinguin einmal um den Tisch.
+Lustig | P | Mach drei Tierlaute, die Runde rät die Tiere.
+Lustig | P | Spiele einen Roboter, dessen Akku langsam leer wird.
+Lustig | P | Sei ein Fernsehkoch, der aus Versehen alles fallen lässt.
+Lustig | P | Erfinde ein neues Wort und erkläre seine Bedeutung.
+Lustig | P | Halte ein Motivationsseminar für ein Gummibärchen.
+Lustig | P | Spiele einen Superhelden mit einer völlig nutzlosen Superkraft.
+Lustig | P | Sprich eine Minute in einer erfundenen Sprache.
+Lustig | P | Mach einen Laufsteg-Walk als Huhn.
+Lustig | P | Erkläre die Erde aus der Sicht eines Aliens.
+Lustig | P | Sing ein Wiegenlied für den Kühlschrank.
+Lustig | P | Spiele eine Fliege, die nicht aus dem Fenster findet.
+Lustig | P | Imitiere einen Wecker, der nicht aufhören will.
+Lustig | P | Erzähle das Rezept für ein Butterbrot wie eine Liebesgeschichte.
+Lustig | P | Mach die Geräusche einer Waschmaschine im Schleudergang.
+Lustig | P | Begrüße die Runde wie ein Flugbegleiter vor dem Start.
+Lustig | P | Spiele einen Goldfisch, der etwas Wichtiges vergessen hat.
+Lustig | P | Erzähle einen Witz in Zeitlupe.
+Lustig | P | Mach eine Siegerpose, als hättest du gerade Gold gewonnen.
+Lustig | P | Sprich wie ein Märchenerzähler bis zu deinem nächsten Zug.
+Lustig | P | Erfinde einen Werbejingle für Leitungswasser.
+Lustig | P | Stell dir vor, du bist ein Baum im Sturm – zeig es.
+Lustig | P | Spiel eine Wetterfee, die von einem Tornado überrascht wird.
+Lustig | P | Mach eine Minute lang Beatbox.
+Lustig | P | Spiele, wie ein Hund zum ersten Mal Schnee sieht.
+Lustig | P | Erzähle, was die Person links gestern gemacht hat – frei erfunden.
+Lustig | P | Mach drei Grimassen, die Gruppe wählt die beste.
+Lustig | P | Imitiere einen Fußballer, der eine Schwalbe macht.
+Lustig | P | Spiele einen Opa, der zum ersten Mal ein Smartphone benutzt.
+Lustig | P | Sing einen Song nur mit „Miau“.
+Lustig | P | Sei 30 Sekunden ein Ventilator auf höchster Stufe.
+Lustig | P | Erkläre das Internet einem Ritter aus dem Mittelalter.
+Lustig | P | Mach ein Gruppenfoto, bei dem alle wie Statuen posieren.
+Lustig | P | Verhandle mit der Person rechts über den Preis eines Bierdeckels.
+Lustig | P | Spiel einen Bauchredner mit deiner Hand als Puppe.
+Mutprobe | P | Trink einen Schluck Gurkenwasser.
+Mutprobe | P | Halte 45 Sekunden die Planke.
+Mutprobe | P | Lass die Gruppe für dich ein Lied auswählen und singe den Refrain.
+Mutprobe | P | Sprich eine Sprachnachricht an eine Person deiner Wahl: „Ich habe ein Lied für dich geschrieben“ – und sing kurz.
+Mutprobe | P | Iss einen Teelöffel Zucker mit Salz gemischt.
+Mutprobe | P | Mach 20 Kniebeugen ohne Pause.
+Mutprobe | P | Lass dir mit Kajal oder Stift einen Schnurrbart malen (abwaschbar).
+Mutprobe | P | Trink ein Glas Wasser in einem Zug.
+Mutprobe | P | Schreib einem alten Schulfreund „Na, alles klar bei dir?“.
+Mutprobe | P | Iss eine Chili-Chip oder etwas Scharfes, das die Gruppe aussucht.
+Mutprobe | P | Mach 30 Sekunden den Wandsitz.
+Mutprobe | P | Lass die Gruppe eine Frage an deine Mutter oder deinen Vater formulieren und schick sie ab.
+Mutprobe | P | Beiß in eine rohe Zwiebel oder Knoblauchzehe – nur ein kleines Stück.
+Mutprobe | P | Trage für drei Runden eine Socke auf dem Kopf.
+Mutprobe | P | Lass jemanden aus der Runde deine nächste Social-Media-Story gestalten (du darfst ablehnen).
+Mutprobe | P | Sing im Treppenhaus oder auf dem Balkon eine Strophe eines Liedes.
+Mutprobe | P | Iss einen Löffel Essig.
+Mutprobe | P | Mach 10 Liegestütze mit Klatschen – oder versuch es.
+Mutprobe | P | Steh eine Minute auf einem Bein mit geschlossenen Augen.
+Mutprobe | P | Ruf einen Pizzadienst an und frag, ob sie auch Pizza mit Banane machen.
+Mutprobe | P | Lass dir von der Person links die Haare stylen – eine Runde lang.
+Mutprobe | P | Iss etwas, das die Gruppe aus der Küche zusammenstellt (essbar und harmlos).
+Mutprobe | P | Sag einer Person in der Runde ehrlich, was dich an ihr nervt – nett formuliert.
+Mutprobe | P | Trink ein Glas Leitungswasser mit einem Schuss Zitronensaft ohne Pause.
+Mutprobe | P | Halte die Luft 30 Sekunden an.
+Mutprobe | P | Tanze 30 Sekunden auf dem Balkon oder vor dem Fenster.
+Mutprobe | P | Schick deinem Chat mit der Familie ein Selfie mit Grimasse.
+Mutprobe | P | Lass die Gruppe dir einen Satz geben, den du einem Fremden im Chat schicken würdest (nur vorlesen).
+Mutprobe | P | Iss einen Löffel Senf mit geschlossenen Augen.
+Mutprobe | P | Mach eine Kerze (Schulterstand) und halte sie 15 Sekunden.
+Mutprobe | P | Erzähle einer Person in der Runde ein echtes Geheimnis ins Ohr.
+Mutprobe | P | Probiere einen Bissen von einem Lebensmittel, das du nicht magst.
+Mutprobe | P | Lass dir die Augen verbinden und finde den Kühlschrank.
+Mutprobe | P | Halte ein Glas Wasser mit ausgestrecktem Arm eine Minute.
+Mutprobe | P | Spiel eine Runde mit Handschuhen oder Topflappen an den Händen.
+Mutprobe | P | Lass dir eine Frisur mit Haargummis machen, die bis zum Ende bleibt.
+Mutprobe | P | Iss eine Scheibe Brot ohne Trinken in 30 Sekunden.
+Mutprobe | P | Mach ein Video, wie du einen Gedichtvers dramatisch aufsagst, und zeig es der Runde.
+Mutprobe | P | Trink einen Schluck kalten Kaffee oder Tee vom Vortag – wenn vorhanden.
+Mutprobe | P | Mach 15 Burpees.
+Mutprobe | P | Schreibe einer Person, die du lange nicht gesprochen hast, ein ehrliches Kompliment.
+Mutprobe | P | Steck dir einen Eiswürfel in den Mund, bis er geschmolzen ist.
+Mutprobe | P | Sprich eine Runde lang mit zusammengepressten Lippen.
+Mutprobe | P | Nimm einen Schluck von einem Getränk, das die Gruppe mischt (alkoholfrei, essbar).
+Mutprobe | P | Balanciere eine Wasserflasche auf dem Kopf und geh einmal durch den Raum.
+Mutprobe | P | Sing laut die Nationalhymne – oder was du davon weißt.
+Mutprobe | P | Schreibe deinen Namen mit dem Fuß auf ein Blatt Papier.
+Mutprobe | P | Iss einen Keks, ohne die Hände zu benutzen, vom Tisch.
+Mutprobe | P | Lass die Person rechts dir ein Wort auf die Stirn malen (abwaschbar).
+Mutprobe | P | Mach 30 Sekunden Seilspringen ohne Seil – mit vollem Einsatz.
+Mutprobe | P | Erzähle der Runde deine größte Unsicherheit.
+Mutprobe | P | Zieh dir zwei Pullover übereinander an und behalte sie zwei Runden.
+Mutprobe | P | Mach ein Foto von deinen Füßen und schick es in einen Gruppenchat deiner Wahl.
+Mutprobe | P | Sprich 30 Sekunden lang, ohne zu blinzeln.
+Mutprobe | P | Lass dir eine Zehe von der Gruppe bemalen (abwaschbar).
+Mutprobe | P | Iss einen Löffel Erdnussbutter und sag danach „Fischers Fritz“.
+Mutprobe | P | Tausche für eine Runde einen Schuh mit der Person links.
+Mutprobe | P | Mach eine Bauchmuskel-Challenge: 20 Sit-ups.
+Mutprobe | P | Bitte die Person gegenüber, dir einen ehrlichen Rat zu geben – und bedank dich.
+Mutprobe | P | Trink ein Glas Wasser durch zwei Strohhalme gleichzeitig.
+Mutprobe | P | Kau einen Kaugummi und erzähle dabei einen Zungenbrecher.
+Mutprobe | P | Nimm eine Sprachnachricht auf, in der du ein Gedicht über die Runde vorträgst.
+Mutprobe | P | Lege dich eine Minute flach auf den Boden und sag nichts, egal was passiert.
+Mutprobe | P | Lass dir von der Gruppe drei Wörter sagen und baue sie in ein spontanes Lied ein.
+Mutprobe | P | Steh auf einen Stuhl und halte eine Wahlkampfrede.
+Mutprobe | P | Lass die Person links dein Handy entsperrt eine Minute halten (du schaust zu).
+Mutprobe | P | Probiere einen Löffel Brühe ohne Zutaten – pur aus dem Würfel aufgelöst.
+Mutprobe | P | Mach 10 Hampelmänner mit einem Glas Wasser auf dem Kopf – über einem Handtuch.
+Mutprobe | P | Erzähle eine Minute lang ohne Unterbrechung, was dich glücklich macht.
+Mutprobe | P | Bitte eine Person in der Runde um eine ehrliche Kritik an deinem Outfit.
+Mutprobe | P | Iss ein Stück Schokolade mit Senf.
+Mutprobe | P | Schließe die Augen und lass dir ein Lebensmittel in den Mund geben (vorher Allergien absprechen).
+Mutprobe | P | Mach eine Minute lang den Entengang.
+Mutprobe | P | Lass die Gruppe dir die nächste Pizza-Bestellung vorschreiben – sobald ihr bestellt.
+Mutprobe | P | Wirf einen Würfel: So viele Liegestütze machst du mal zwei.
+Mutprobe | P | Stell dich vor die Gruppe und erzähle, was du an dir selbst toll findest – 30 Sekunden.
+Mutprobe | W | Was ist das Riskanteste, das du je gemacht hast?
+Mutprobe | W | Wovor hast du dich als Kind am meisten gefürchtet?
+Mutprobe | W | Welche Mutprobe hast du schon mal abgelehnt?
+Mutprobe | W | Hast du schon mal etwas Verbotenes gemacht und bist nicht erwischt worden?
+Mutprobe | W | Was würdest du nie für Geld tun?
+Mutprobe | W | Würdest du einen Fallschirmsprung machen?
+Mutprobe | W | Was ist das Ekligste, das du je gegessen hast?
+Mutprobe | W | Wann hattest du zuletzt richtig Angst?
+Mutprobe | W | Welches Geheimnis hast du noch nie jemandem erzählt – nur die Kurzfassung?
+Mutprobe | W | Wem in dieser Runde würdest du dein Handy entsperrt geben?
+Mutprobe | W | Welche Wahrheit über dich würde hier niemand vermuten?
+Mutprobe | W | Was bereust du am meisten?
+Mutprobe | W | Wen hast du zuletzt angelogen?
+Mutprobe | W | Was war deine riskanteste Entscheidung?
+Mutprobe | W | Würdest du lieber eine Spinne halten oder eine Schlange?
+18+ | W | Was ist für dich das größte No-Go bei einem Date?
+18+ | W | Wie viele Personen hast du schon geküsst?
+18+ | W | Was war der beste Kuss deines Lebens?
+18+ | W | Hast du schon mal jemanden geküsst, den du kaum kanntest?
+18+ | W | Was findest du an anderen Menschen sofort attraktiv?
+18+ | W | Wer war dein peinlichster Schwarm?
+18+ | W | Hast du schon mal eine Nachricht an deinen Ex geschrieben und es bereut?
+18+ | W | Was ist dein heimlicher Typ, den niemand vermuten würde?
+18+ | W | Was war das romantischste Date, das du je hattest?
+18+ | W | Was ist der schlechteste Anmachspruch, der bei dir funktioniert hat?
+18+ | W | Was war das Peinlichste, das dir bei einem Date passiert ist?
+18+ | W | Hast du schon mal ein Date heimlich abgebrochen?
+18+ | W | Wen in dieser Runde findest du am charmantesten?
+18+ | W | Welcher Promi wäre dein Traum-Date?
+18+ | W | Wurdest du schon mal geghostet?
+18+ | W | Was ist dein bester Flirt-Trick?
+18+ | W | Hast du schon mal in einer Bar jemandem deine Nummer zugesteckt?
+18+ | W | Was war dein längster Single-Zeitraum?
+18+ | W | Was war dein schlimmster Liebeskummer?
+18+ | W | Was findest du an dir selbst am attraktivsten?
+18+ | W | Hast du schon mal mit zwei Personen gleichzeitig geflirtet?
+18+ | W | Was ist das Verrückteste, das du aus Liebe getan hast?
+18+ | W | Wo war der ungewöhnlichste Ort für einen Kuss?
+18+ | W | Was ist für dich der perfekte erste Kuss?
+18+ | W | Was war dein peinlichster Moment am Morgen danach?
+18+ | W | Hast du schon mal den Namen verwechselt – in einer romantischen Situation?
+18+ | W | Welche Dating-App-Geschichte hast du noch nie erzählt?
+18+ | W | Was war die kitschigste Liebesnachricht, die du je verschickt hast?
+18+ | W | Wie lange hat deine kürzeste Beziehung gehalten?
+18+ | W | Hattest du schon mal ein Blind Date?
+18+ | W | Hast du dich schon mal in jemanden aus deinem Freundeskreis verliebt?
+18+ | W | Was ist das Erste, worauf du bei einem Date achtest?
+18+ | W | Was ist dein unattraktivster Moment, den du je erlebt hast?
+18+ | W | Was war das schlechteste Geschenk von einem Date?
+18+ | W | Was trägst du am liebsten zum Schlafen?
+18+ | W | Hast du schon mal einen Liebesbrief geschrieben?
+18+ | W | Welche Person aus deiner Vergangenheit würdest du gern noch einmal treffen?
+18+ | W | Wann warst du zuletzt richtig verliebt?
+18+ | W | Was war dein peinlichster Flirtversuch?
+18+ | W | Was ist deine größte Unsicherheit beim Daten?
+18+ | W | Hast du schon mal jemanden beim Feiern nach Hause begleitet und es bereut?
+18+ | W | Hast du schon mal betrunken jemandem deine Liebe gestanden?
+18+ | W | Was war deine wildeste Partynacht – jugendfreie Fassung?
+18+ | W | Wie lange hast du schon mal am Stück geknutscht?
+18+ | W | Hast du schon mal einen Knutschfleck verstecken müssen?
+18+ | W | Was ist dein Lieblingskompliment, das du je bekommen hast?
+18+ | W | Welche Person in dieser Runde würde am ehesten heimlich heiraten?
+18+ | W | Was war dein ungewöhnlichstes erstes Date?
+18+ | W | Was würdest du nie bei einem ersten Date bestellen?
+18+ | W | Hast du schon mal deinen Ex in sozialen Netzwerken ausspioniert?
+18+ | W | Wie würde deine Ex-Person dich in drei Worten beschreiben?
+18+ | W | Was ist für dich romantischer: Candle-Light-Dinner oder Picknick unter Sternen?
+18+ | W | Was war dein peinlichster Tanz auf einer Party?
+18+ | W | Was ist der kühnste Flirt, den du je gewagt hast?
+18+ | W | Hast du schon mal im Urlaub geflirtet, ohne die gleiche Sprache zu sprechen?
+18+ | W | Was macht für dich einen perfekten Kuss aus?
+18+ | W | Was war das Mutigste, das du für ein Date getan hast?
+18+ | W | Hattest du schon mal einen heimlichen Schwarm auf eine verheiratete Person?
+18+ | W | Was ist die verrückteste Ausrede, mit der du ein Date abgesagt hast?
+18+ | P | Flirte 30 Sekunden mit der Person links von dir – nur mit Blicken.
+18+ | P | Mach einen Anmachspruch an die Person rechts.
+18+ | P | Gib der Person deiner Wahl einen Handkuss.
+18+ | P | Erzähl der Runde von deinem letzten Date – mit Bewertung von 1 bis 10.
+18+ | P | Tanze 30 Sekunden einen langsamen Tanz mit einem Kissen.
+18+ | P | Flüstere der Person rechts ein Kompliment ins Ohr.
+18+ | P | Lies deinen letzten Flirt-Chat vor – oder trink einen Schluck.
+18+ | P | Zeig den Emoji, den du beim Flirten am häufigsten benutzt.
+18+ | P | Spiele vor, wie du jemanden in einer Bar ansprichst.
+18+ | P | Mach die verführerischste Stimme und lies die Zutatenliste von etwas vor.
+18+ | P | Massiere der Person links 20 Sekunden die Schultern (wenn sie zustimmt).
+18+ | P | Halte eine Minute lang Augenkontakt mit der Person gegenüber.
+18+ | P | Schreibe einen kitschigen Liebesbrief an die Runde und lies ihn vor.
+18+ | P | Lass dir von der Gruppe einen Dating-Profiltext schreiben und lies ihn vor.
+18+ | P | Zeig deinen besten Schlafzimmerblick.
+18+ | P | Gib jemandem deiner Wahl einen Kuss auf die Wange (wenn die Person zustimmt).
+18+ | P | Spiele eine Heiratsantrag-Szene mit einer Person deiner Wahl.
+18+ | P | Erzähl, wie dein Traum-Date aussehen würde – in allen Details.
+18+ | P | Mach einen Strip – aber nur Socken oder Schmuck ablegen.
+18+ | P | Tanze 20 Sekunden lasziv um einen Stuhl.
+18+ | P | Lass die Person links ein Herz auf deine Hand malen.
+18+ | P | Erzähle deinen besten Flirtversuch und spiel ihn nach.
+18+ | P | Gib allen in der Runde eine Note für ihren Flirt-Blick.
+18+ | P | Flirte eine Minute mit der Person rechts, ohne zu lachen.
+18+ | P | Beschreibe deinen Schwarm in drei Worten, ohne den Namen zu sagen.
+18+ | P | Lies einen Liebesroman-Satz dramatisch vor – erfunden zählt.
+18+ | P | Sitz eine Runde lang auf dem Schoß einer Person deiner Wahl (wenn sie zustimmt).
+18+ | P | Spiele, wie du morgens nach einer Party nach Hause schleichst.
+18+ | P | Zeige der Runde deine beste Verführungspose.
+18+ | P | Schreibe deinem Schwarm oder Partner ein Herz-Emoji.
+18+ | P | Lass dir von der Gruppe einen Flirt-Satz geben und sag ihn jemandem in der Runde.
+18+ | P | Ahme den Kuss aus einem berühmten Film an deiner Hand nach.
+18+ | P | Verbinde dir die Augen und errate, wer dich an der Hand berührt.
+18+ | P | Spiel eine Szene aus einer Datingshow nach.
+18+ | P | Trink einen Schluck, wenn du schon mal jemanden aus dieser Runde attraktiv fandest.
+18+ | P | Erzähle deine wildeste Date-Geschichte in 30 Sekunden.
+18+ | P | Setz dich neben die Person, die du am charmantesten findest – bis zur nächsten Runde.
+18+ | P | Mach einen Paartanz mit der Person links.
+18+ | P | Spiel vor, wie du bei einem ersten Date nervös bist.
+18+ | P | Bewerte dein eigenes Dating-Profil laut – ehrlich.
+18+ | P | Lass die Person rechts dein Flirt-Outfit für das nächste Date beschreiben.
+18+ | P | Halte eine romantische Rede an die Person deiner Wahl.
+18+ | P | Ziehe ein Kleidungsstück der Person links an (Jacke, Mütze, Schal) – eine Runde lang.
+18+ | P | Gib der Person gegenüber einen Spitznamen wie für ein Liebespaar.
+18+ | P | Flüstere einer Person deiner Wahl, was du an ihr attraktiv findest.
+18+ | P | Spiele 30 Sekunden einen Liebesfilm nach – allein.
+18+ | P | Mach ein Duett-Selfie mit Kussmund mit der Person deiner Wahl.
+18+ | P | Lass die Gruppe dir einen Knutschfleck mit Lippenstift auf den Arm malen.
+18+ | P | Sag der Person rechts drei Dinge, die sie zu einem guten Date machen.
+18+ | P | Erzähle die Geschichte deines ersten Kusses als Sportreportage.
+18+ | P | Trinke einen Schluck für jede Person, die du dieses Jahr gedatet hast.
+18+ | P | Zeig, wie du jemandem einen Drink spendieren würdest.
+18+ | P | Tanze 30 Sekunden zu einem langsamen Lied mit geschlossenen Augen.
+18+ | P | Lies einen Satz aus deinen Chats vor, den die Gruppe mit „Liebe“ auswählt (du darfst ablehnen).
+18+ | P | Beschreibe deinen idealen Partner, nur mit Tiervergleichen.
+18+ | P | Nimm eine Sprachnachricht mit verführerischer Stimme auf: „Ich habe gerade Abwasch gemacht.“
+18+ | P | Spiele eine Seifenoper-Trennung mit der Person rechts.
+18+ | P | Gib der Gruppe einen Tipp für den perfekten ersten Kuss – mit Vorführung an der Hand.
+18+ | P | Halte 30 Sekunden Händchen mit der Person links.
+18+ | P | Erzähle deine schlimmste Kater-Geschichte.
+18+ | P | Zeig deinen besten Tanzmove für die Nacht im Club.
+18+ | P | Lass die Gruppe entscheiden, welchem Kontakt du ein „Hey 😉“ schickst (du darfst ablehnen).
+18+ | P | Verbinde dir die Augen und lass dich von der Person rechts durch den Raum führen.
+18+ | P | Sprich den Satz „Willst du mit mir gehen?“ zu der Person deiner Wahl – mit Ankreuzzettel.
+
+# --- Erweiterung v4: 18+ extrem (jede Karte darf mit einem Schluck oder einer neuen Karte übersprungen werden) ---
+18+ | W | Was war der verrückteste Ort, an dem du je Sex hattest?
+18+ | W | Was ist deine geheimste Fantasie, die du noch nie ausgesprochen hast?
+18+ | W | Wie alt warst du bei deinem ersten Mal – und wie war es wirklich?
+18+ | W | Hattest du schon mal einen One-Night-Stand, dessen Namen du nicht mehr weißt?
+18+ | W | Hast du schon mal Nacktfotos verschickt?
+18+ | W | Was ist das Peinlichste, das dir je im Bett passiert ist?
+18+ | W | Hast du schon mal ein Sexspielzeug benutzt – und welches?
+18+ | W | Wie lange war deine längste Durststrecke ohne Sex?
+18+ | W | Hattest du schon mal einen Dreier oder hättest du gern einen?
+18+ | W | Wer in dieser Runde würde im Bett wohl am meisten überraschen?
+18+ | W | Was ist für dich ein absolutes No-Go im Bett?
+18+ | W | Hast du schon mal einen Orgasmus vorgetäuscht?
+18+ | W | Welche Stellung magst du am liebsten?
+18+ | W | Wurdest du schon mal beim Sex erwischt – und von wem?
+18+ | W | Hast du schon mal mit einer Person aus deinem Freundeskreis geschlafen?
+18+ | W | Was ist das Gewagteste, das du je in einer Nachricht geschrieben hast?
+18+ | W | Hast du schon mal einen Pornofilm mit jemandem zusammen geschaut?
+18+ | W | Was war dein schlechtestes Mal im Bett?
+18+ | W | Mit welchem Promi würdest du sofort eine Nacht verbringen?
+18+ | W | Was trägst du, wenn du jemanden verführen willst?
+18+ | P | Beschreibe deinen letzten Sex in genau fünf Wörtern.
+18+ | P | Erkläre der Runde mit einer Banane, was du für den besten Trick hältst.
+18+ | P | Zeig deinen verführerischsten Hüftschwung für 20 Sekunden.
+18+ | P | Lies mit verruchter Stimme einen erfundenen Erotikroman-Absatz vor.
+18+ | P | Zieh ein Kleidungsstück deiner Wahl aus (Unterwäsche bleibt an).
+18+ | P | Gib der Person deiner Wahl einen Lapdance über 20 Sekunden (wenn sie zustimmt).
+18+ | P | Küss die Person deiner Wahl auf den Hals (wenn sie zustimmt).
+18+ | P | Flüstere der Person links deine heißeste Fantasie ins Ohr (wenn sie zustimmt).
+18+ | P | Ahme mit Geräuschen nach, wie du beim Sex klingst – 10 Sekunden.
+18+ | P | Lass die Runde einen Satz bestimmen, den du deinem Partner oder Schwarm schreibst (du darfst ablehnen).
+18+ | P | Leck langsam Sahne oder Schokolade von deinem eigenen Finger – mit Augenkontakt zur Runde.
+18+ | P | Massiere die Person deiner Wahl eine Minute lang am Nacken (wenn sie zustimmt).
+18+ | P | Tausche ein Kleidungsstück mit der Person rechts (wenn sie zustimmt).
+18+ | P | Spiel eine Minute lang einen Stripper auf einem Junggesellinnenabschied – Unterwäsche bleibt an.
+18+ | P | Zeig, wie du jemanden mit Blicken ins Schlafzimmer einlädst.
+18+ | P | Setz dich rittlings auf einen Stuhl und flirte 30 Sekunden mit der Person gegenüber.
+18+ | P | Lass dir von der Person deiner Wahl die Augen verbinden und errate durch Ertasten ihrer Hand, wer es ist (wenn alle zustimmen).
+18+ | P | Erzähle die schmutzigste Geschichte, die du erlebt hast – in 30 Sekunden.
+18+ | P | Zeig der Runde dein heißestes Foto auf dem Handy (du entscheidest, welches).
+18+ | P | Mach eine Minute lang Dirty Talk mit einem Kissen.

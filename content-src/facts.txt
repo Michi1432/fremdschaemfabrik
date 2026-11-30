@@ -1,0 +1,383 @@
+# Fakt oder Fake – Kategorie | Schwierigkeit | W (wahr) oder F (Fake) | Aussage | Erklärung
+# Nur gut belegte Fakten/verbreitete Mythen verwenden!
+
+# --- Bestand ---
+Tiere | 1 | W | Oktopusse haben drei Herzen. | Zwei Herzen pumpen Blut durch die Kiemen, eines durch den restlichen Körper.
+Essen | 1 | W | Bananen sind botanisch gesehen Beeren. | Botanisch zählen Bananen zu den Beeren – Erdbeeren dagegen nicht.
+Essen | 1 | F | Erdbeeren sind botanisch gesehen Beeren. | Die Erdbeere ist eine Sammelnussfrucht; die eigentlichen Früchte sind die kleinen Nüsschen außen.
+Weltall | 1 | W | Ein Tag auf der Venus dauert länger als ein Jahr auf der Venus. | Die Venus dreht sich so langsam, dass eine Drehung länger dauert als ein Umlauf um die Sonne.
+Geschichte & Technik | 1 | W | Der Eiffelturm ist im Sommer etwas höher als im Winter. | Das Metall dehnt sich bei Wärme aus – der Turm wächst um einige Zentimeter.
+Tiere | 1 | W | Haie gab es schon vor den ersten Bäumen. | Haie existieren seit über 400 Millionen Jahren, Bäume entstanden erst später.
+Tiere | 1 | W | Flamingos sind rosa, weil sie Krebstierchen und Algen fressen. | Farbstoffe aus der Nahrung färben ihr Gefieder; ohne sie werden sie blasser.
+Natur | 1 | W | Ein Blitz ist heißer als die Oberfläche der Sonne. | Ein Blitzkanal wird um ein Vielfaches heißer als die etwa 5.500 °C der Sonnenoberfläche.
+Tiere | 1 | W | Wombats machen würfelförmigen Kot. | Ihr Darm formt den Kot zu kleinen Würfeln – vermutlich, damit er nicht wegrollt.
+Tiere | 1 | W | Seesterne haben kein Gehirn. | Sie steuern sich über ein Nervennetz ohne zentrales Gehirn.
+Tiere | 1 | W | Ein Strauß hat größere Augen als sein Gehirn. | Jedes Auge ist größer als das Gehirn des Vogels.
+Tiere | 1 | W | Koalas schlafen bis zu 20 Stunden am Tag. | Ihre Eukalyptus-Nahrung liefert wenig Energie – also wird viel geschlafen.
+Tiere | 1 | W | Delfine schlafen mit nur einer Gehirnhälfte. | Eine Hälfte ruht, die andere bleibt wach, damit sie atmen und auf Gefahren achten können.
+Geografie | 1 | W | Australien ist breiter als der Mond. | Australien misst von Ost nach West rund 4.000 km, der Monddurchmesser etwa 3.500 km.
+Weltall | 1 | W | Ein Jahr auf dem Merkur dauert 88 Erdtage. | Merkur ist der sonnennächste Planet und umrundet sie am schnellsten.
+Weltall | 1 | W | Die Erde ist der Sonne im Januar näher als im Juli. | Der sonnennächste Punkt der Erdbahn liegt Anfang Januar – Jahreszeiten entstehen durch die Neigung der Erdachse.
+Tiere | 1 | W | Schokolade ist für Hunde giftig. | Der Kakao-Inhaltsstoff Theobromin kann für Hunde gefährlich werden.
+Natur | 1 | W | Es gibt mehr Bäume auf der Erde als Sterne in der Milchstraße. | Schätzungen: rund drei Billionen Bäume, aber nur einige hundert Milliarden Sterne in der Milchstraße.
+Essen | 1 | W | Honig kann bei richtiger Lagerung extrem lange haltbar bleiben. | Wenig Wasser und viel Zucker machen es Keimen schwer – Honig verdirbt kaum.
+Geografie | 1 | W | Der Mount Everest wird jedes Jahr ein kleines Stück höher. | Die Plattenbewegung hebt das Himalaya-Gebirge um wenige Millimeter pro Jahr.
+Geografie | 1 | F | Die Chinesische Mauer kann man mit bloßem Auge vom Mond aus sehen. | Dafür ist sie viel zu schmal – selbst aus der Erdumlaufbahn ist sie kaum zu erkennen.
+Tiere | 1 | F | Goldfische haben ein Gedächtnis von nur drei Sekunden. | Goldfische können sich Dinge über Wochen und Monate merken.
+Tiere | 1 | F | Fledermäuse sind blind. | Fledermäuse können sehen; viele orientieren sich zusätzlich per Echoortung.
+Natur | 1 | F | Ein Blitz schlägt nie zweimal an derselben Stelle ein. | Hohe Gebäude wie Türme werden oft viele Male pro Jahr getroffen.
+Körper | 1 | F | Wir nutzen nur zehn Prozent unseres Gehirns. | Bildgebende Verfahren zeigen, dass praktisch alle Bereiche aktiv genutzt werden.
+Tiere | 1 | F | Strauße stecken bei Gefahr den Kopf in den Sand. | Ein Mythos – Strauße legen sich bei Gefahr eher flach hin oder rennen weg.
+Tiere | 1 | F | Stiere werden durch die Farbe Rot wütend. | Rinder sehen Rot kaum; das Tuch provoziert durch seine Bewegung.
+Essen | 1 | F | Tomaten sind botanisch gesehen Gemüse. | Botanisch sind Tomaten Früchte, genauer Beeren – in der Küche zählen sie trotzdem zum Gemüse.
+Geschichte & Technik | 1 | F | Napoleon war außergewöhnlich klein. | Er war für seine Zeit etwa durchschnittlich groß; der Mythos stammt u. a. aus Umrechnungsfehlern und Karikaturen.
+Körper | 1 | F | Verschluckter Kaugummi bleibt sieben Jahre im Magen. | Kaugummi wird zwar nicht verdaut, verlässt den Körper aber nach wenigen Tagen.
+Geschichte & Technik | 1 | F | Wikinger trugen Hörner an ihren Helmen. | Dafür gibt es keine Belege – das Bild stammt vor allem aus Kostümen des 19. Jahrhunderts.
+Tiere | 1 | F | Pinguine leben am Nordpol. | Pinguine leben fast nur auf der Südhalbkugel; am Nordpol gibt es keine.
+Tiere | 1 | F | Hummeln dürften laut Physik eigentlich gar nicht fliegen können. | Ein alter Mythos – ihr Flug ist mit der Strömungslehre gut erklärbar.
+Natur | 1 | F | Ganz reines Wasser leitet Strom besonders gut. | Reines Wasser leitet sehr schlecht; erst gelöste Salze und Mineralien machen es leitfähig.
+Geschichte & Technik | 1 | F | Alte Fensterscheiben sind unten dicker, weil Glas langsam fließt. | Glas fließt bei Raumtemperatur nicht messbar – die Scheiben wurden früher ungleichmäßig hergestellt.
+Essen | 1 | F | Spinat enthält außergewöhnlich viel Eisen. | Spinat enthält nicht mehr Eisen als viele andere Gemüse – der Ruf beruht auf einem alten Irrtum.
+Tiere | 1 | W | Kakerlaken können eine Weile ohne Kopf überleben. | Sie atmen über Öffnungen am Körper und können so noch einige Tage weiterleben.
+Tiere | 1 | F | Chamäleons wechseln ihre Farbe vor allem zur Tarnung. | Der Farbwechsel dient vor allem der Kommunikation und der Temperaturregelung.
+Tiere | 1 | W | Schnecken können Tausende winzige Zähne haben. | Ihre Raspelzunge (Radula) ist mit sehr vielen kleinen Zähnchen besetzt.
+Körper | 1 | F | Der Mensch hat genau fünf Sinne. | Neben den klassischen fünf gibt es z. B. den Gleichgewichtssinn und das Temperaturempfinden.
+Weltall | 1 | W | Die Sonne ist ein Stern. | Die Sonne ist ein ganz normaler Stern – nur sehr nah an uns.
+Tiere | 1 | W | Ein Kolibri kann rückwärts fliegen. | Kolibris sind die einzigen Vögel, die gezielt rückwärts fliegen können.
+
+# --- Erweiterung ---
+Tiere | 2 | W | Der Magen einer Kuh hat vier Kammern. | Pansen, Netzmagen, Blättermagen und Labmagen – oft spricht man deshalb von „vier Mägen“.
+Tiere | 1 | W | Wale sind Säugetiere. | Wale atmen Luft und säugen ihre Jungen.
+Tiere | 1 | F | Spinnen sind Insekten. | Spinnen sind Spinnentiere mit acht Beinen, Insekten haben sechs.
+Tiere | 2 | W | Ausgewachsene Elefanten können nicht springen. | Ihr Körperbau erlaubt es nicht, mit allen vier Beinen gleichzeitig abzuheben.
+Tiere | 2 | W | Bei Seepferdchen trägt das Männchen den Nachwuchs aus. | Das Weibchen legt die Eier in die Bruttasche des Männchens.
+Tiere | 2 | F | Der Strauß ist der schnellste Vogel der Welt. | Am Boden ist er der schnellste Vogel – aber der Wanderfalke ist im Sturzflug weit schneller.
+Tiere | 2 | W | Der Wanderfalke erreicht im Sturzflug über 300 km/h. | Damit ist er das schnellste bekannte Tier überhaupt.
+Tiere | 1 | W | Pinguine können nicht fliegen. | Ihre Flügel sind zu Flossen umgebildet – unter Wasser sind sie dafür sehr schnell.
+Tiere | 2 | F | Dass Elefanten Angst vor Mäusen haben, ist wissenschaftlich belegt. | Dafür gibt es keinen Beleg – Elefanten reagieren eher auf plötzliche Überraschungen.
+Tiere | 2 | W | Hummeln können stechen. | Weibliche Hummeln haben einen Stachel, stechen aber nur selten.
+Tiere | 2 | F | Teilt man einen Regenwurm, entstehen zwei Würmer. | Meist überlebt höchstens der vordere Teil – zwei vollständige Würmer entstehen nicht.
+Tiere | 3 | W | Faultiere können länger die Luft anhalten als Delfine. | Faultiere schaffen bis zu etwa 40 Minuten, Delfine tauchen meist deutlich kürzer.
+Tiere | 2 | W | Krokodile können ihre Zunge nicht herausstrecken. | Die Zunge ist durch eine Haut am Mundboden festgewachsen.
+Tiere | 3 | W | Schmetterlinge schmecken mit ihren Füßen. | An den Füßen sitzen Sinneszellen, mit denen sie Nahrung prüfen.
+Tiere | 2 | W | Kraken haben blaues Blut. | Ihr Blutfarbstoff Hämocyanin enthält Kupfer und färbt das Blut blau.
+Tiere | 1 | F | Kamele speichern Wasser in ihren Höckern. | Im Höcker ist Fett gespeichert, kein Wasser.
+Tiere | 3 | W | Giraffen haben genauso viele Halswirbel wie Menschen. | Beide haben sieben – bei der Giraffe sind sie nur sehr lang.
+Tiere | 2 | F | Igel tragen Äpfel auf ihren Stacheln in ihr Versteck. | Ein beliebtes Bilderbuchmotiv, aber Igel fressen kaum Obst und tragen nichts auf den Stacheln.
+Tiere | 2 | W | Eisbären haben unter ihrem hellen Fell schwarze Haut. | Die dunkle Haut nimmt Wärme auf.
+Tiere | 2 | F | Hunde sehen nur schwarz-weiß. | Hunde sehen Farben, nur weniger als Menschen – vor allem Blau- und Gelbtöne.
+Tiere | 3 | W | Der Blauwal ist das größte bekannte Tier, das je gelebt hat. | Er ist größer als jeder bekannte Dinosaurier.
+Tiere | 2 | F | Haie sind Säugetiere. | Haie sind Fische und atmen mit Kiemen.
+Tiere | 3 | W | Delfine haben eigene Pfiffe, die wie Namen funktionieren. | Forscher nennen sie Signaturpfiffe – andere Delfine können sie nachahmen, um ein Tier zu rufen.
+Tiere | 1 | W | Bienen zeigen anderen Bienen mit einem Tanz den Weg zu Futter. | Der sogenannte Schwänzeltanz verrät Richtung und Entfernung.
+Tiere | 2 | W | Eichhörnchen finden nicht alle ihre vergrabenen Nüsse wieder. | Aus den vergessenen Vorräten wachsen oft neue Bäume.
+Körper | 1 | W | Ein erwachsener Mensch hat normalerweise 206 Knochen. | Bei Babys sind es mehr, weil viele Knochen erst später zusammenwachsen.
+Körper | 2 | W | Babys haben mehr Knochen als Erwachsene. | Bei der Geburt sind es rund 300, später verwachsen viele miteinander.
+Körper | 2 | F | Haare und Nägel wachsen nach dem Tod weiter. | Die Haut zieht sich zurück, dadurch wirken sie nur länger.
+Körper | 2 | W | Der Steigbügel im Ohr ist der kleinste Knochen des Menschen. | Er ist nur wenige Millimeter groß.
+Körper | 1 | F | Nach dem Essen muss man 30 Minuten warten, sonst ertrinkt man beim Schwimmen. | Dafür gibt es keinen Beleg – man fühlt sich höchstens träge.
+Körper | 2 | W | Die Haut ist das größte Organ des Menschen. | Bei Erwachsenen bedeckt sie fast zwei Quadratmeter.
+Körper | 2 | F | Fingerknacken verursacht Arthrose. | Studien finden keinen Zusammenhang – das Geräusch kommt von Gasbläschen im Gelenk.
+Körper | 2 | F | Wir verlieren den Großteil unserer Körperwärme über den Kopf. | Der Kopf gibt nicht mehr Wärme ab als andere unbedeckte Körperteile.
+Körper | 2 | W | Auch eineiige Zwillinge haben unterschiedliche Fingerabdrücke. | Fingerabdrücke entstehen im Mutterleib zum Teil zufällig.
+Körper | 2 | F | Zucker macht Kinder hyperaktiv. | In Studien zeigte sich kein solcher Effekt – oft ist es die aufgeregte Situation, etwa auf Partys.
+Körper | 1 | F | Wer viele Karotten isst, kann im Dunkeln besonders gut sehen. | Vitamin A ist wichtig fürs Sehen, aber Supersicht gibt es nicht – der Mythos stammt aus britischer Kriegspropaganda.
+Körper | 2 | F | Die Zunge hat feste Zonen: süß vorne, bitter hinten. | Alle Geschmacksrichtungen werden auf der ganzen Zunge wahrgenommen.
+Körper | 3 | W | Menschen und Schimpansen teilen rund 98 Prozent ihres Erbguts. | Schimpansen gehören zu unseren nächsten Verwandten.
+Körper | 3 | W | Der Magen schützt sich mit einer Schleimschicht davor, sich selbst zu verdauen. | Die Schleimschicht wird ständig erneuert.
+Weltall | 1 | W | Der Mond leuchtet nicht selbst, sondern spiegelt das Sonnenlicht. | Ohne Sonne wäre der Mond dunkel.
+Weltall | 2 | F | Auf der Rückseite des Mondes ist es immer dunkel. | Auch die Rückseite bekommt Sonnenlicht – wir sehen sie nur nie von der Erde aus.
+Weltall | 1 | W | Jupiter ist der größte Planet unseres Sonnensystems. | Mehr als 1.300 Erden würden hineinpassen.
+Weltall | 2 | W | Fußspuren auf dem Mond können sehr lange erhalten bleiben. | Auf dem Mond gibt es keinen Wind und kein Wetter, das sie verwischt.
+Weltall | 2 | W | Ein Tag auf dem Mars ist nur etwas länger als ein Tag auf der Erde. | Ein Marstag dauert etwa 24 Stunden und 37 Minuten.
+Weltall | 2 | F | Im Weltall kann man Explosionen hören. | Schall braucht ein Medium wie Luft – im Vakuum ist es still.
+Weltall | 3 | W | Saturn hat eine geringere Dichte als Wasser. | Theoretisch würde er in einer riesigen Badewanne schwimmen.
+Weltall | 2 | F | Pluto zählt heute als neunter Planet. | Seit 2006 gilt Pluto als Zwergplanet.
+Weltall | 2 | W | Sonnenlicht braucht etwa acht Minuten bis zur Erde. | Wir sehen die Sonne also immer so, wie sie vor rund acht Minuten war.
+Weltall | 2 | F | Merkur ist der heißeste Planet, weil er der Sonne am nächsten ist. | Die Venus ist heißer – ihre dichte Atmosphäre hält die Wärme fest.
+Weltall | 3 | W | Neptun wurde zuerst berechnet und erst danach im Teleskop entdeckt. | Abweichungen in der Bahn des Uranus verrieten ihn 1846.
+Weltall | 2 | W | Die Internationale Raumstation umrundet die Erde etwa alle 90 Minuten. | Die Besatzung sieht deshalb rund 16 Sonnenaufgänge am Tag.
+Weltall | 2 | F | Sterne funkeln, weil sie sich schnell bewegen. | Das Funkeln entsteht durch Luftbewegungen in unserer Atmosphäre.
+Weltall | 1 | W | Die Erde dreht sich einmal am Tag um ihre eigene Achse. | Daraus ergeben sich Tag und Nacht.
+Weltall | 3 | W | Ein Neutronenstern ist so dicht, dass ein Teelöffel davon Milliarden Tonnen wiegen würde. | Die Materie ist dort extrem zusammengepresst.
+Geschichte & Technik | 2 | W | Die ersten Olympischen Spiele der Neuzeit fanden 1896 in Athen statt. | Sie wurden von Pierre de Coubertin wiederbelebt.
+Geschichte & Technik | 2 | F | Thomas Edison hat die Glühbirne als Erster ganz allein erfunden. | Es gab viele Vorgänger – Edison machte sie vor allem langlebig und massentauglich.
+Geschichte & Technik | 2 | W | Johannes Gutenberg entwickelte in Europa den Buchdruck mit beweglichen Lettern. | Um 1450 in Mainz – eine der wichtigsten Erfindungen der Geschichte.
+Geschichte & Technik | 2 | F | Im Mittelalter hielten die meisten Gelehrten die Erde für eine Scheibe. | Gebildete Menschen wussten seit der Antike, dass die Erde eine Kugel ist.
+Geschichte & Technik | 1 | W | Die Berliner Mauer fiel im Jahr 1989. | Am 9. November 1989 wurden die Grenzen geöffnet.
+Geschichte & Technik | 3 | W | Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Cheops-Pyramide. | Die Pyramide war zu Kleopatras Zeit schon über 2.000 Jahre alt.
+Geschichte & Technik | 2 | F | Albert Einstein ist in Mathe durchgefallen. | Einstein war in Mathematik schon früh sehr gut.
+Geschichte & Technik | 2 | W | Carl Benz meldete 1886 ein Automobil mit Verbrennungsmotor zum Patent an. | Der Benz Patent-Motorwagen gilt als erstes modernes Auto.
+Geschichte & Technik | 2 | W | Die Chinesische Mauer wurde über viele Jahrhunderte in Abschnitten gebaut. | Viele Dynastien bauten an ihr weiter und erneuerten sie.
+Geschichte & Technik | 2 | F | Kolumbus wollte beweisen, dass die Erde rund ist. | Das war längst bekannt – er suchte einen Seeweg nach Asien.
+Geschichte & Technik | 2 | W | Schon die alten Römer verwendeten Beton. | Ihr „opus caementicium“ hält in manchen Bauwerken bis heute.
+Geschichte & Technik | 2 | W | Das Internet und das World Wide Web sind nicht dasselbe. | Das Web mit seinen Webseiten ist nur ein Dienst, der über das Internet läuft.
+Geschichte & Technik | 1 | F | Schon das erste Handy hatte einen Touchscreen. | Die ersten Mobiltelefone hatten Tasten – Touchscreens kamen viel später.
+Geschichte & Technik | 3 | F | Der Eiffelturm war von Anfang an als dauerhaftes Bauwerk geplant. | Er war für die Weltausstellung 1889 gebaut und sollte nach 20 Jahren wieder abgerissen werden.
+Essen | 2 | W | Erdnüsse sind botanisch gesehen Hülsenfrüchte. | Sie sind näher mit Erbsen und Bohnen verwandt als mit Nüssen.
+Essen | 2 | F | Weiße Schokolade enthält Kakaomasse. | Sie enthält nur Kakaobutter, Zucker und Milch – keine Kakaomasse.
+Essen | 2 | W | Frische Ananas enthält ein Enzym, das Eiweiß aufspaltet. | Deshalb kribbelt sie manchmal im Mund und lässt Gelatine nicht fest werden.
+Essen | 1 | F | Braune Eier sind gesünder als weiße. | Die Schalenfarbe hängt von der Hühnerrasse ab, nicht vom Nährwert.
+Essen | 2 | W | Paprika enthält mehr Vitamin C als Zitronen. | Pro 100 Gramm hat rote Paprika deutlich mehr Vitamin C.
+Essen | 2 | F | Chili-Schärfe ist ein Geschmack wie süß oder salzig. | Schärfe ist ein Schmerz- und Hitzereiz, kein Geschmack.
+Essen | 2 | F | Beim Kochen verdampft Alkohol immer vollständig. | Je nach Garzeit bleibt oft ein Teil des Alkohols im Essen.
+Essen | 3 | W | Cashewkerne wachsen an einer Frucht, dem Cashewapfel. | Der Kern hängt außen unten an der Frucht.
+Essen | 2 | F | Spaghetti Bolognese ist ein traditionelles Gericht aus Bologna. | In Bologna isst man das Ragù traditionell mit Tagliatelle, nicht mit Spaghetti.
+Essen | 1 | W | Kartoffeln stammen ursprünglich aus Südamerika. | Sie wurden in den Anden angebaut und kamen erst später nach Europa.
+Essen | 1 | F | Mikrowellen machen Essen radioaktiv. | Mikrowellen erwärmen Wasser im Essen – radioaktiv wird dabei nichts.
+Essen | 3 | W | Vanille stammt aus den Schoten einer Orchidee. | Echte Vanille ist deshalb so aufwendig und teuer.
+Essen | 3 | W | Avocados sind botanisch gesehen Beeren. | Sie haben eine fleischige Frucht mit einem einzigen Samen.
+Geografie | 1 | W | Russland ist flächenmäßig das größte Land der Erde. | Es ist fast doppelt so groß wie Kanada.
+Geografie | 2 | W | Kanada hat die längste Küstenlinie aller Länder. | Durch unzählige Inseln ist sie viele Hunderttausend Kilometer lang.
+Geografie | 1 | F | Die Hauptstadt von Australien ist Sydney. | Hauptstadt ist Canberra.
+Geografie | 2 | F | Die Hauptstadt der Türkei ist Istanbul. | Hauptstadt ist Ankara.
+Geografie | 2 | W | Der Bodensee grenzt an Deutschland, Österreich und die Schweiz. | Er liegt im Dreiländereck.
+Geografie | 2 | W | Der tiefste Punkt der Ozeane liegt im Marianengraben. | Er ist fast 11.000 Meter tief.
+Geografie | 3 | F | Die Sahara ist die größte Wüste der Welt. | Sie ist die größte heiße Wüste – die Antarktis gilt als größte Wüste überhaupt.
+Geografie | 1 | W | Die Zugspitze ist Deutschlands höchster Berg. | Sie ist knapp 2.962 Meter hoch.
+Geografie | 3 | W | Island liegt auf der Grenze zweier Erdplatten. | Die Nordamerikanische und die Eurasische Platte driften dort auseinander.
+Geografie | 2 | W | Die Vatikanstadt ist der kleinste Staat der Welt. | Sie ist kleiner als ein halber Quadratkilometer.
+Geografie | 2 | F | Grönland gehört zu Kanada. | Grönland gehört zum Königreich Dänemark.
+Geografie | 3 | W | Russland erstreckt sich über elf Zeitzonen. | Von Kaliningrad bis Kamtschatka.
+Geografie | 3 | W | Der Nil fließt von Süden nach Norden. | Er mündet im Norden Ägyptens ins Mittelmeer.
+Geografie | 2 | F | Am Äquator ist es überall heiß. | Auf hohen Bergen am Äquator, etwa in Ecuador, liegt sogar Schnee.
+Natur | 2 | W | Bambus gehört zu den am schnellsten wachsenden Pflanzen der Welt. | Manche Arten wachsen an einem Tag fast einen Meter.
+Natur | 2 | F | Blitze schlagen nie in Wasser ein. | Blitze schlagen sehr wohl in Wasser ein – Schwimmen bei Gewitter ist gefährlich.
+Natur | 3 | W | Ein Regenbogen ist eigentlich ein ganzer Kreis. | Vom Boden aus sieht man meist nur den oberen Bogen, aus dem Flugzeug manchmal den Kreis.
+Natur | 2 | F | Ausgewachsene Sonnenblumen drehen sich den ganzen Tag mit der Sonne. | Das machen nur junge Pflanzen – blühende Sonnenblumen bleiben meist nach Osten ausgerichtet.
+Natur | 3 | W | Pilze sind enger mit Tieren verwandt als mit Pflanzen. | Pilze bilden ein eigenes Reich, das den Tieren näher steht.
+Natur | 2 | W | Diamanten bestehen aus Kohlenstoff. | Wie Grafit in Bleistiften – nur anders angeordnet.
+Natur | 2 | W | Schneeflocken haben meist eine sechseckige Grundform. | Das liegt am Aufbau der Wassermoleküle im Eis.
+Natur | 1 | F | Wasser kocht überall auf der Welt bei genau 100 °C. | In großer Höhe ist der Luftdruck niedriger – dort kocht Wasser schon früher.
+Natur | 3 | W | Die Erde ist an den Polen leicht abgeflacht. | Durch die Drehung ist sie am Äquator etwas dicker.
+Natur | 2 | W | Ein Wind wird nach der Richtung benannt, aus der er kommt. | Ein Westwind weht also von Westen nach Osten.
+Natur | 2 | F | Kakteen speichern Wasser in ihren Stacheln. | Das Wasser steckt im dicken Stamm, die Stacheln sind umgewandelte Blätter.
+Natur | 2 | F | Bäume geben nachts besonders viel Sauerstoff ab. | Ohne Licht findet keine Fotosynthese statt – nachts verbrauchen Pflanzen sogar Sauerstoff.
+Sprache & Kultur | 2 | W | Das Wort „Kindergarten“ wird auch im Englischen verwendet. | Es ist eines der bekanntesten deutschen Lehnwörter.
+Sprache & Kultur | 2 | F | Deutschland wurde 2014 zum ersten Mal Fußball-Weltmeister. | Der erste WM-Titel war 1954 in Bern.
+Sprache & Kultur | 1 | W | Die Mona Lisa hängt im Louvre in Paris. | Sie ist eines der meistbesuchten Kunstwerke der Welt.
+Sprache & Kultur | 2 | F | Beethoven war von Geburt an taub. | Er verlor sein Gehör erst im Laufe seines Lebens.
+Sprache & Kultur | 2 | W | Mozart wurde in Salzburg geboren. | Er kam 1756 dort zur Welt.
+Sprache & Kultur | 3 | W | Das hawaiische Alphabet kommt mit nur rund einem Dutzend Buchstaben aus. | Fünf Vokale und acht Konsonanten reichen der Sprache.
+Sprache & Kultur | 2 | F | Schach wurde in Russland erfunden. | Schach hat seine Wurzeln vermutlich in Indien.
+Sprache & Kultur | 2 | W | Die fünf olympischen Ringe stehen für die Kontinente. | Sie symbolisieren die Verbindung der Erdteile.
+Sprache & Kultur | 2 | W | Die Brüder Grimm haben viele ihrer Märchen gesammelt und nicht selbst erfunden. | Sie schrieben Geschichten auf, die man sich erzählte.
+Sprache & Kultur | 3 | W | Die Mona Lisa hat keine sichtbaren Augenbrauen. | Ob sie nie gemalt oder später verblasst sind, ist umstritten.
+Sprache & Kultur | 1 | W | Der Kölner Dom ist eine Kirche. | Er ist eine gotische Kathedrale und Weltkulturerbe.
+Sprache & Kultur | 3 | F | „Moin“ sagt man in Norddeutschland nur am Morgen. | „Moin“ ist ein Gruß für jede Tageszeit.
+
+# --- Erweiterung v3 ---
+Tiere | 2 | F | Eulen können ihren Kopf einmal komplett um 360 Grad drehen. | Sie schaffen etwa 270 Grad – beeindruckend, aber keine volle Umdrehung.
+Tiere | 2 | W | Pferde können im Stehen dösen. | Ein spezieller Mechanismus in den Beinen hält sie aufrecht; für Tiefschlaf legen sie sich aber hin.
+Tiere | 2 | F | Quallen bestehen etwa zur Hälfte aus Wasser. | Es sind sogar rund 95 Prozent und mehr.
+Tiere | 1 | W | Das Haus einer Schnecke wächst mit der Schnecke mit. | Die Schnecke baut ihr Haus am Rand ständig weiter aus.
+Essen | 1 | W | Gurken bestehen zu rund 95 Prozent aus Wasser. | Deshalb sind sie so erfrischend und kalorienarm.
+Essen | 2 | F | Grüne und rote Paprika sind verschiedene Pflanzenarten. | Grüne Paprika ist meist einfach unreif geerntete Paprika.
+Essen | 3 | W | Ketchup wurde im 19. Jahrhundert in den USA zeitweise als Medizin verkauft. | In den 1830ern gab es sogar „Tomatenpillen“ gegen allerlei Beschwerden.
+Essen | 2 | F | Karotten waren schon immer orange. | Früher waren sie vor allem lila oder gelb; orange Sorten setzten sich später durch.
+Essen | 2 | W | Mais gehört botanisch zu den Gräsern. | Mais ist ein Süßgras – wie Weizen, Reis und Bambus.
+Essen | 2 | W | Die kleinen Körnchen auf der Erdbeere sind die eigentlichen Früchte. | Botanisch sind es Nüsschen; das Rote ist die vergrößerte Blütenachse.
+Essen | 2 | F | Brot bleibt im Kühlschrank länger frisch. | Es schimmelt zwar langsamer, wird aber deutlich schneller altbacken.
+Essen | 1 | W | Äpfel schwimmen im Wasser. | Ein Apfel enthält viel Luft und ist daher leichter als Wasser.
+Essen | 2 | F | Die Muskatnuss ist eine Nuss. | Sie ist der Samen des Muskatnussbaums.
+Essen | 2 | W | Rhabarber gilt botanisch als Gemüse. | Gegessen werden die Blattstiele – deshalb zählt er zum Gemüse.
+Essen | 2 | W | Schwarzer und weißer Pfeffer stammen von derselben Pflanze. | Sie unterscheiden sich nur in Reife und Verarbeitung.
+Essen | 1 | W | Popcorn platzt, weil das Wasser im Korn zu Dampf wird. | Der Druck sprengt die harte Schale.
+Essen | 2 | F | Bienen stellen Honig aus Blütenpollen her. | Honig entsteht vor allem aus Nektar und Honigtau; Pollen dient als Eiweißfutter.
+Essen | 3 | W | Kiwis stammen ursprünglich aus China. | Erst in Neuseeland wurden sie unter dem Namen Kiwi berühmt.
+Essen | 2 | F | „Sushi“ bedeutet „roher Fisch“. | Der Name bezieht sich auf den gesäuerten Reis.
+Essen | 2 | W | Ein gekochtes Ei dreht sich auf dem Tisch gleichmäßiger als ein rohes. | Im rohen Ei schwappt die Flüssigkeit und bremst die Drehung.
+Essen | 2 | F | Schokolade wurde in der Schweiz erfunden. | Kakao wurde schon von Völkern in Mittelamerika als Getränk genutzt.
+Essen | 3 | W | Die Gurke ist botanisch gesehen eine Beere. | Sie ist eine sogenannte Panzerbeere – wie Kürbis und Melone.
+Essen | 1 | F | Alkohol wärmt den Körper. | Er weitet die Blutgefäße – man fühlt sich warm, verliert aber Wärme.
+Essen | 1 | W | Ananas wachsen nicht auf Bäumen, sondern dicht über dem Boden. | Die Frucht wächst aus der Mitte einer niedrigen Pflanze.
+Essen | 1 | F | Erdnüsse wachsen an Bäumen. | Sie reifen unter der Erde – daher der Name.
+Essen | 2 | W | Safran gehört nach Gewicht zu den teuersten Gewürzen der Welt. | Die Fäden werden mühsam per Hand aus Krokusblüten gezupft.
+Essen | 2 | W | Die Schärfe von Chilis wird in Scoville gemessen. | Die Skala ist nach dem Chemiker Wilbur Scoville benannt.
+Essen | 2 | F | Pilzgerichte darf man niemals aufwärmen. | Gut gekühlt aufbewahrt kann man sie problemlos einmal aufwärmen.
+Essen | 1 | W | Marzipan besteht vor allem aus Mandeln und Zucker. | Lübeck und Königsberg sind berühmt dafür.
+Essen | 2 | F | Brauner Zucker ist deutlich gesünder als weißer. | Er enthält nur minimale Mengen Melasse – ernährungsphysiologisch kaum ein Unterschied.
+Weltall | 2 | W | Die Sonne macht über 99 Prozent der Masse des Sonnensystems aus. | Alle Planeten zusammen sind dagegen winzig.
+Weltall | 2 | W | Die Venus ist der heißeste Planet des Sonnensystems. | Ihre dichte Atmosphäre wirkt wie ein extremer Treibhauseffekt.
+Weltall | 3 | W | Der höchste bekannte Vulkan des Sonnensystems steht auf dem Mars. | Olympus Mons ist rund dreimal so hoch wie der Mount Everest.
+Weltall | 1 | F | Auf dem Mond gibt es keine Schwerkraft. | Sie beträgt etwa ein Sechstel der Erdanziehung.
+Weltall | 1 | W | Auf dem Mond wiegt man etwa ein Sechstel so viel wie auf der Erde. | Die Masse bleibt gleich, die Anziehungskraft ist schwächer.
+Weltall | 2 | W | Ein Lichtjahr ist eine Entfernung, keine Zeitangabe. | Es ist die Strecke, die Licht in einem Jahr zurücklegt.
+Weltall | 2 | F | Die Sonne ist einer der größten Sterne des Universums. | Sie ist ein eher durchschnittlicher Stern, ein Gelber Zwerg.
+Weltall | 3 | W | Uranus rollt gewissermaßen auf seiner Bahn um die Sonne. | Seine Rotationsachse ist um fast 98 Grad geneigt.
+Weltall | 2 | W | Saturn ist nicht der einzige Planet mit Ringen. | Auch Jupiter, Uranus und Neptun haben Ringe, nur viel schwächere.
+Weltall | 3 | F | Astronauten auf der ISS schweben, weil dort keine Schwerkraft herrscht. | Die Schwerkraft ist dort noch fast so stark wie am Boden – die ISS ist ständig im freien Fall.
+Weltall | 3 | W | Der Mond entfernt sich jedes Jahr ein paar Zentimeter von der Erde. | Es sind etwa 3,8 Zentimeter pro Jahr.
+Weltall | 2 | W | Die Milchstraße ist eine Spiralgalaxie. | Genauer: eine Balkenspiralgalaxie.
+Weltall | 1 | F | Ein Komet und ein Meteor sind dasselbe. | Ein Komet ist ein Eisbrocken im All, ein Meteor die Leuchterscheinung in unserer Atmosphäre.
+Weltall | 1 | W | Sternschnuppen sind meist winzige Staubteilchen, die in der Atmosphäre verglühen. | Viele sind nicht größer als ein Sandkorn.
+Weltall | 2 | F | Der Mars ist rot, weil er mit Lava bedeckt ist. | Die Farbe kommt von Eisenoxid – also Rost im Staub.
+Weltall | 1 | W | Neil Armstrong betrat 1969 als erster Mensch den Mond. | Apollo 11 landete am 20. Juli 1969.
+Weltall | 1 | F | Juri Gagarin war der erste Mensch auf dem Mond. | Gagarin war 1961 der erste Mensch im Weltall – auf dem Mond war er nie.
+Weltall | 3 | W | Die Erde ist der dichteste Planet des Sonnensystems. | Ihr Eisenkern macht sie besonders dicht.
+Weltall | 2 | F | Schwarze Löcher saugen alles im Universum ein wie ein Staubsauger. | Nur was ihnen sehr nahe kommt, wird eingefangen.
+Weltall | 2 | W | Merkur und Venus haben keine Monde. | Alle anderen Planeten haben mindestens einen Mond.
+Weltall | 2 | F | Der Polarstern ist der hellste Stern am Nachthimmel. | Der hellste Stern ist Sirius; der Polarstern ist vor allem wegen seiner Lage berühmt.
+Weltall | 3 | W | Ein Tag auf dem Jupiter dauert weniger als zehn Stunden. | Jupiter dreht sich schneller als jeder andere Planet.
+Weltall | 1 | F | Von der Erde aus sehen wir mal die eine, mal die andere Seite des Mondes. | Der Mond zeigt uns immer dieselbe Seite.
+Weltall | 2 | W | Der Asteroidengürtel liegt zwischen Mars und Jupiter. | Dort kreisen unzählige Gesteinsbrocken um die Sonne.
+Weltall | 3 | F | Auf der Venus geht die Sonne im Osten auf. | Die Venus dreht sich rückwärts – dort geht die Sonne im Westen auf.
+Weltall | 2 | W | Polarlichter entstehen durch geladene Teilchen von der Sonne. | Sie bringen Gase in der hohen Atmosphäre zum Leuchten.
+Weltall | 2 | W | Die ISS ist das größte von Menschen gebaute Objekt im Weltall. | Sie ist etwa so groß wie ein Fußballfeld.
+Geschichte & Technik | 1 | W | Das erste iPhone kam 2007 auf den Markt. | Es wurde im Januar 2007 vorgestellt.
+Geschichte & Technik | 1 | F | Die Titanic sank auf ihrer dritten Fahrt. | Sie sank 1912 auf ihrer Jungfernfahrt.
+Geschichte & Technik | 3 | W | Konrad Zuse baute 1941 mit der Z3 einen der ersten funktionsfähigen programmgesteuerten Computer. | Die Z3 gilt als erster funktionsfähiger Digitalrechner dieser Art.
+Geschichte & Technik | 2 | F | Das Fahrrad wurde erst im 20. Jahrhundert erfunden. | Karl Drais stellte schon 1817 seine Laufmaschine vor.
+Geschichte & Technik | 2 | W | Die Pyramiden von Gizeh sind älter als das Römische Reich. | Sie entstanden vor rund 4.500 Jahren.
+Geschichte & Technik | 3 | F | Die Pyramiden wurden hauptsächlich von Sklaven gebaut. | Nach heutigem Forschungsstand arbeiteten dort vor allem versorgte und bezahlte Arbeiter.
+Geschichte & Technik | 1 | W | Die deutsche Wiedervereinigung fand am 3. Oktober 1990 statt. | Seitdem ist der 3. Oktober Feiertag.
+Geschichte & Technik | 1 | F | Der Zweite Weltkrieg endete in Europa im Jahr 1946. | Er endete im Mai 1945.
+Geschichte & Technik | 2 | W | Die erste Mondlandung wurde live im Fernsehen übertragen. | Hunderte Millionen Menschen sahen zu.
+Geschichte & Technik | 3 | F | Marie Antoinette sagte nachweislich „Sollen sie doch Kuchen essen“. | Für dieses Zitat gibt es keinen Beleg.
+Geschichte & Technik | 2 | W | Im alten Rom gab es schon Fußbodenheizungen. | Sie hießen Hypokausten und leiteten warme Luft unter den Boden.
+Geschichte & Technik | 2 | F | Das Telefon wurde von Thomas Edison erfunden. | Als Erfinder gelten vor allem Philipp Reis und Alexander Graham Bell.
+Geschichte & Technik | 3 | W | Das Zeichen @ wurde schon lange vor der E-Mail benutzt. | Kaufleute nutzten es zum Beispiel für Preisangaben.
+Geschichte & Technik | 2 | F | Die erste Eisenbahn in Deutschland fuhr zwischen Berlin und Potsdam. | Die erste fuhr 1835 von Nürnberg nach Fürth.
+Geschichte & Technik | 1 | W | Der Euro wurde 2002 als Bargeld eingeführt. | Als Buchgeld gab es ihn schon seit 1999.
+Geschichte & Technik | 2 | F | Leonardo da Vinci malte die Decke der Sixtinischen Kapelle. | Das war Michelangelo.
+Geschichte & Technik | 3 | W | Das Wort „Roboter“ stammt aus einem tschechischen Theaterstück. | Karel Čapek machte es 1920 mit „R.U.R.“ bekannt.
+Geschichte & Technik | 3 | F | Ritter im Mittelalter mussten mit Kränen aufs Pferd gehoben werden. | Eine Rüstung war beweglicher, als viele denken – Ritter konnten selbst aufsteigen.
+Geschichte & Technik | 2 | W | Schon die alten Ägypter benutzten eine Art Zahnpasta. | Sie mischten unter anderem Salz, Minze und Asche.
+Geschichte & Technik | 2 | F | Die ersten Computer passten auf einen Schreibtisch. | Frühe Rechner wie der ENIAC füllten ganze Räume.
+Geschichte & Technik | 3 | W | Schon in der Steinzeit kauten Menschen auf Birkenpech. | Archäologen fanden Klumpen mit Zahnabdrücken.
+Geschichte & Technik | 2 | F | Die Freiheitsstatue war schon immer grün. | Sie ist aus Kupfer und war anfangs kupferbraun; die grüne Patina kam später.
+Geschichte & Technik | 3 | W | Die erste SMS wurde 1992 verschickt. | Ihr Text lautete „Merry Christmas“.
+Geschichte & Technik | 1 | F | Das Internet wurde erst in den 2000er-Jahren erfunden. | Seine Vorläufer entstanden ab 1969, das World Wide Web Anfang der 1990er.
+Geschichte & Technik | 2 | W | Der erste Nobelpreis wurde 1901 verliehen. | Gestiftet hat ihn Alfred Nobel, der Erfinder des Dynamits.
+Geschichte & Technik | 3 | W | Der Reißverschluss setzte sich erst im 20. Jahrhundert durch. | Erst in den 1920er- und 1930er-Jahren wurde er alltäglich.
+Geschichte & Technik | 2 | F | Die Chinesische Mauer ist ein einziger durchgehender Wall. | Sie besteht aus vielen Abschnitten aus verschiedenen Epochen.
+Geschichte & Technik | 1 | W | Die Titanic stieß mit einem Eisberg zusammen. | Das Unglück geschah im Nordatlantik im April 1912.
+Natur | 2 | W | Bananenpflanzen sind keine Bäume, sondern riesige Stauden. | Ihr „Stamm“ besteht aus eingerollten Blattscheiden.
+Natur | 2 | F | Blitze gibt es nur, wenn es auch regnet. | Es gibt auch trockene Gewitter ohne Regen am Boden.
+Natur | 1 | W | Teilt man die Sekunden zwischen Blitz und Donner durch drei, erhält man grob die Entfernung in Kilometern. | Schall braucht etwa drei Sekunden pro Kilometer.
+Natur | 2 | F | Laub wird im Herbst bunt, weil es friert. | Der Baum baut das grüne Chlorophyll ab, dadurch werden andere Farben sichtbar.
+Natur | 3 | W | Die gelben Farbstoffe im Herbstlaub sind schon im Sommer im Blatt. | Sie werden im Sommer nur vom Grün überdeckt.
+Natur | 1 | W | An den Jahresringen kann man das Alter eines Baumes ablesen. | Jedes Jahr kommt ein heller und ein dunkler Ring dazu.
+Natur | 2 | F | Moos wächst immer an der Nordseite von Bäumen. | Es wächst dort, wo es feucht ist – als Kompass taugt es nicht.
+Natur | 1 | W | Eis schwimmt, weil es leichter ist als flüssiges Wasser. | Wasser dehnt sich beim Gefrieren aus.
+Natur | 2 | F | In Deutschland gibt es keine Erdbeben. | Es gibt regelmäßig kleinere Beben, etwa am Oberrhein.
+Natur | 3 | W | Die meisten Vulkane der Erde liegen rund um den Pazifik. | Dieser Bereich heißt Pazifischer Feuerring.
+Natur | 2 | W | Wind entsteht durch Unterschiede im Luftdruck. | Luft strömt vom hohen zum niedrigen Druck.
+Natur | 2 | F | Regentropfen haben die Form einer Träne. | Kleine Tropfen sind rund, größere eher unten abgeflacht.
+Natur | 3 | W | Sand an vielen Stränden besteht vor allem aus Quarz. | Quarz ist besonders hart und verwittert kaum.
+Natur | 1 | W | Venusfliegenfallen fangen und verdauen Insekten. | Sie leben auf nährstoffarmen Böden und holen sich so Stickstoff.
+Natur | 2 | W | Brennnesseln brennen, weil winzige Haare beim Berühren abbrechen. | Die Härchen spritzen dabei Reizstoffe in die Haut.
+Natur | 3 | F | Rosen haben Dornen. | Botanisch sind es Stacheln – Auswüchse der Rinde, keine umgewandelten Pflanzenteile.
+Natur | 3 | W | Manche Kakteen blühen nur eine einzige Nacht. | Die „Königin der Nacht“ ist ein berühmtes Beispiel.
+Natur | 2 | F | Tropische Regenwälder bedecken über die Hälfte der Landfläche der Erde. | Es sind nur wenige Prozent – trotzdem leben dort sehr viele Arten.
+Natur | 3 | W | Der größte Teil des Süßwassers der Erde ist als Eis gebunden. | Vor allem in den Eisschilden der Antarktis und Grönlands.
+Natur | 1 | W | Ozeane bedecken rund 70 Prozent der Erdoberfläche. | Deshalb wird die Erde auch „blauer Planet“ genannt.
+Natur | 1 | W | Nebel ist im Grunde eine Wolke am Boden. | Er besteht aus winzigen Wassertröpfchen.
+Natur | 3 | W | Die ältesten bekannten Einzelbäume sind fast 5.000 Jahre alt. | Es sind Grannenkiefern in den Bergen Kaliforniens.
+Natur | 2 | W | Ebbe und Flut werden vor allem vom Mond verursacht. | Seine Anziehungskraft zieht an den Ozeanen.
+Natur | 2 | F | Schnee ist weiß, weil er weiße Farbstoffe enthält. | Eiskristalle streuen das Licht in alle Richtungen – das wirkt weiß.
+Natur | 2 | W | Kokosnüsse können übers Meer treiben und an fernen Stränden keimen. | So haben sie sich über viele Inseln verbreitet.
+Natur | 3 | W | Tulpen stammen ursprünglich aus Zentral- und Westasien. | In die Niederlande kamen sie erst im 16. Jahrhundert.
+Natur | 1 | W | Für einen Regenbogen muss die Sonne hinter dir stehen und vor dir Regen fallen. | Das Licht wird in den Tropfen gebrochen und zurückgeworfen.
+Natur | 2 | F | Gräser bilden keine Blüten. | Gräser blühen – ihr Pollen löst bei vielen Heuschnupfen aus.
+Natur | 2 | W | Bambus gehört zu den Gräsern. | Er ist ein Süßgras – wie Weizen und Mais.
+Natur | 2 | W | Glühwürmchen erzeugen ihr Licht durch eine chemische Reaktion. | Dabei entsteht kaum Wärme – man spricht von kaltem Licht.
+Natur | 3 | F | Blitze entstehen nur zwischen Wolke und Boden. | Die meisten Blitze bleiben innerhalb der Wolken oder zwischen Wolken.
+Geografie | 3 | W | Die Donau fließt durch zehn Länder. | Kein anderer Fluss der Welt durchfließt so viele Staaten.
+Geografie | 3 | W | Berlin hat mehr Brücken als Venedig. | Berlin hat deutlich mehr als 900 Brücken.
+Geografie | 1 | F | Die Hauptstadt von Kanada ist Toronto. | Die Hauptstadt ist Ottawa.
+Geografie | 2 | F | Die Hauptstadt der Schweiz ist Zürich. | Sitz von Regierung und Parlament ist Bern.
+Geografie | 2 | W | Afrika hat mehr Länder als jeder andere Kontinent. | Es sind 54 Staaten.
+Geografie | 2 | W | Der Amazonas führt mehr Wasser als jeder andere Fluss der Welt. | Er bringt mehr Wasser ins Meer als die nächsten Flüsse zusammen.
+Geografie | 3 | W | Monaco ist kleiner als der Central Park in New York. | Monaco hat rund 2 km², der Central Park etwa 3,4 km².
+Geografie | 1 | W | Deutschland hat 16 Bundesländer. | Darunter drei Stadtstaaten: Berlin, Hamburg und Bremen.
+Geografie | 2 | F | Bayern ist das bevölkerungsreichste Bundesland. | Das ist Nordrhein-Westfalen.
+Geografie | 2 | W | Bayern ist flächenmäßig das größte Bundesland. | Es ist größer als manche europäische Länder.
+Geografie | 2 | F | Die Ostsee ist salziger als die Nordsee. | Die Ostsee ist ein Brackmeer und deutlich weniger salzig.
+Geografie | 2 | W | Das Tote Meer liegt unter dem Meeresspiegel. | Sein Ufer gehört zu den tiefsten Landstellen der Erde.
+Geografie | 3 | W | Japan besteht aus mehr als 6.000 Inseln. | Die meisten sind sehr klein, bewohnt sind nur einige Hundert.
+Geografie | 3 | F | Island ist fast komplett mit Eis bedeckt, Grönland dagegen grün. | Es ist eher umgekehrt: Grönland ist zum Großteil von Eis bedeckt.
+Geografie | 2 | W | Istanbul liegt auf zwei Kontinenten. | Der Bosporus trennt den europäischen vom asiatischen Teil.
+Geografie | 2 | F | Die Hauptstadt von Brasilien ist Rio de Janeiro. | Seit 1960 ist es Brasília.
+Geografie | 2 | W | Der Äquator verläuft durch Brasilien. | Er führt unter anderem durch das Amazonasgebiet.
+Geografie | 3 | F | Australien ist flächenmäßig das zweitgrößte Land der Welt. | Es liegt etwa auf Platz sechs.
+Geografie | 2 | W | Die Schweiz hat vier Landessprachen. | Deutsch, Französisch, Italienisch und Rätoromanisch.
+Geografie | 2 | F | Belgien hat nur eine Amtssprache. | Es sind drei: Niederländisch, Französisch und Deutsch.
+Geografie | 3 | W | Der Baikalsee ist der tiefste See der Welt. | Er ist über 1.600 Meter tief.
+Geografie | 2 | F | Hamburg liegt direkt an der Nordsee. | Hamburg liegt an der Elbe, rund 100 Kilometer von der Nordsee entfernt.
+Geografie | 2 | W | Die Elbe mündet in die Nordsee. | Sie mündet bei Cuxhaven.
+Geografie | 1 | F | Spanien grenzt an Italien. | Zwischen den beiden liegt Frankreich und das Mittelmeer.
+Geografie | 3 | W | Russland grenzt an Norwegen. | Ganz im Norden, in Lappland.
+Geografie | 2 | F | Die Niederlande und Holland sind genau dasselbe. | Holland sind eigentlich nur zwei der zwölf Provinzen.
+Geografie | 3 | W | Kasachstan ist das größte Binnenland der Welt. | Es hat keinen Zugang zum offenen Meer.
+Geografie | 3 | W | Teile von Mexiko-Stadt sinken jedes Jahr ab. | Grund ist das Abpumpen von Grundwasser.
+Geografie | 1 | W | Die Hauptstadt von Dänemark ist Kopenhagen. | Sie liegt auf der Insel Seeland.
+Geografie | 2 | F | Der Rhein mündet ins Schwarze Meer. | Der Rhein mündet in die Nordsee – ins Schwarze Meer fließt die Donau.
+Körper | 2 | W | Das Herz eines Erwachsenen schlägt etwa 100.000 Mal am Tag. | Im Leben sind das rund drei Milliarden Schläge.
+Körper | 1 | F | Blut in den Venen ist blau. | Blut ist immer rot; Venen wirken durch die Haut nur bläulich.
+Körper | 2 | W | Der Oberschenkelknochen ist der längste Knochen des Menschen. | Er macht etwa ein Viertel der Körpergröße aus.
+Körper | 1 | F | Wer beim Niesen die Augen offen lässt, dem springen sie heraus. | Das ist ein Mythos – die Augen schließen sich nur reflexartig.
+Körper | 1 | W | Gähnen ist ansteckend. | Schon Lesen über Gähnen kann es auslösen.
+Körper | 1 | F | Haare wachsen dicker nach, wenn man sie rasiert. | Die abgeschnittene Spitze fühlt sich nur stumpfer an.
+Körper | 2 | W | Ein vollständiges Erwachsenengebiss hat 32 Zähne. | Inklusive der vier Weisheitszähne.
+Körper | 2 | F | Kinder haben 32 Milchzähne. | Ein Milchgebiss hat 20 Zähne.
+Körper | 2 | W | Die Leber kann sich teilweise selbst regenerieren. | Nach einer Teilentfernung kann sie wieder nachwachsen.
+Körper | 2 | F | Das Herz liegt ganz links in der Brust. | Es liegt fast mittig, nur leicht nach links versetzt.
+Körper | 1 | W | Fingernägel wachsen schneller als Fußnägel. | Etwa zwei- bis dreimal so schnell.
+Körper | 1 | F | Mit nassen Haaren rauszugehen löst direkt eine Erkältung aus. | Erkältungen werden durch Viren verursacht.
+Körper | 2 | W | Der Mensch blinzelt mehr als zehntausend Mal am Tag. | Etwa 10- bis 20-mal pro Minute.
+Körper | 2 | W | Der größte Muskel des Menschen ist der große Gesäßmuskel. | Er hält uns aufrecht und hilft beim Gehen und Treppensteigen.
+Körper | 2 | F | Ohrenschmalz ist einfach nur Schmutz. | Es schützt und reinigt den Gehörgang.
+Körper | 3 | F | Der Blinddarm hat überhaupt keine Funktion. | Der Wurmfortsatz spielt vermutlich eine Rolle für Immunsystem und Darmflora.
+Körper | 2 | W | Das Steißbein ist der Rest eines Schwanzes. | Bei Embryonen ist anfangs noch ein Schwanzansatz zu sehen.
+Körper | 1 | F | Man verschluckt im Schlaf jedes Jahr mehrere Spinnen. | Dafür gibt es keinen Beleg – ein Internet-Mythos.
+Körper | 3 | W | Reife rote Blutkörperchen haben keinen Zellkern. | So haben sie mehr Platz für Sauerstoff.
+Körper | 2 | W | Im Dunkeln werden die Pupillen größer. | So fällt mehr Licht ins Auge.
+Körper | 2 | W | Morgens ist man ein bis zwei Zentimeter größer als abends. | Tagsüber werden die Bandscheiben etwas zusammengedrückt.
+Körper | 2 | W | Der Mensch bildet etwa einen Liter Speichel pro Tag. | Je nach Mensch etwa 0,5 bis 1,5 Liter.
+Körper | 2 | F | Muskelkater entsteht durch Milchsäure in den Muskeln. | Ursache sind winzige Verletzungen in den Muskelfasern.
+Körper | 3 | W | Die Hornhaut des Auges hat keine Blutgefäße. | Sie wird über Tränenflüssigkeit und Kammerwasser versorgt.
+Körper | 2 | W | Etwa jeder zehnte Mensch ist Linkshänder. | Der Anteil ist weltweit recht stabil.
+Körper | 2 | F | Lesen bei schlechtem Licht schadet den Augen dauerhaft. | Es ermüdet die Augen, verursacht aber keine bleibenden Schäden.
+Körper | 3 | W | Fingerabdrücke bilden sich schon vor der Geburt. | Sie entstehen etwa im dritten bis vierten Schwangerschaftsmonat.
+Körper | 2 | W | Die meisten Menschen haben zwölf Rippenpaare. | Selten gibt es eine Halsrippe oder ein Paar weniger.
+Körper | 2 | F | Das Gehirn kann Schmerzen spüren, wenn man hineinsticht. | Das Gehirngewebe selbst hat keine Schmerzrezeptoren.
+Sprache & Kultur | 2 | W | Das ß gibt es seit 2017 offiziell auch als Großbuchstaben. | Das große ẞ wurde vom Rat für deutsche Rechtschreibung aufgenommen.
+Sprache & Kultur | 2 | W | In den USA sagen viele nach dem Niesen „Gesundheit“ – auf Deutsch. | Das Wort kam mit deutschen Auswanderern ins Englische.
+Sprache & Kultur | 2 | W | Das deutsche Wort „Angst“ wird auch im Englischen verwendet. | Ebenso „Zeitgeist“ oder „Kindergarten“.
+Sprache & Kultur | 2 | F | Spanisch ist die Sprache mit den meisten Muttersprachlern der Welt. | Das ist Mandarin-Chinesisch.
+Sprache & Kultur | 2 | F | Goethe schrieb „Die Räuber“. | Das Drama stammt von Friedrich Schiller.
+Sprache & Kultur | 2 | W | Schiller schrieb das Drama „Wilhelm Tell“. | Es wurde 1804 uraufgeführt.
+Sprache & Kultur | 3 | W | Offiziell ist nur die dritte Strophe des Deutschlandlieds die Nationalhymne. | Sie beginnt mit „Einigkeit und Recht und Freiheit“.
+Sprache & Kultur | 2 | W | Der Brauch des geschmückten Weihnachtsbaums stammt aus dem deutschsprachigen Raum. | Von dort verbreitete er sich in die Welt.
+Sprache & Kultur | 2 | F | Der Weihnachtsmann im roten Mantel wurde von Coca-Cola erfunden. | Rot gekleidete Weihnachtsmänner gab es schon vorher; Coca-Cola machte das Bild nur sehr bekannt.
+Sprache & Kultur | 1 | W | Das Münchner Oktoberfest beginnt meistens schon im September. | Es endet in der Regel am ersten Oktoberwochenende.
+Sprache & Kultur | 3 | W | Schon vor Martin Luther gab es deutsche Bibelübersetzungen. | Luthers Übersetzung wurde aber besonders einflussreich.
+Sprache & Kultur | 1 | F | Pablo Picasso war Italiener. | Er war Spanier.
+Sprache & Kultur | 2 | W | Vincent van Gogh verkaufte zu Lebzeiten nur sehr wenige Bilder. | Berühmt wurde er erst nach seinem Tod.
+Sprache & Kultur | 2 | F | Japanisch wird mit nur einem Schriftsystem geschrieben. | Es nutzt Kanji, Hiragana und Katakana – oft gemischt.
+Sprache & Kultur | 2 | W | Das Wort „Rucksack“ wird auch im Englischen benutzt. | Viele deutsche Wörter sind dort heimisch geworden.
+Sprache & Kultur | 2 | F | Die Mona Lisa ist ein riesiges Gemälde. | Sie misst nur etwa 77 mal 53 Zentimeter.
+Sprache & Kultur | 3 | W | Den Eurovision Song Contest gibt es seit 1956. | Er gehört zu den ältesten Fernsehwettbewerben.
+Sprache & Kultur | 1 | F | Die Beatles kamen aus London. | Sie stammen aus Liverpool.
+Sprache & Kultur | 3 | W | Johann Sebastian Bach hatte 20 Kinder. | Aus zwei Ehen – nicht alle erreichten das Erwachsenenalter.
+Sprache & Kultur | 3 | W | „Tschüss“ ist mit dem französischen „adieu“ verwandt. | Über das niederdeutsche „atschüs“ wurde daraus „tschüss“.
+Sprache & Kultur | 2 | W | In Japan gilt die Zahl 4 vielerorts als Unglückszahl. | Sie klingt ähnlich wie das Wort für „Tod“.
+Sprache & Kultur | 1 | F | Die Freiheitsstatue war ein Geschenk aus England. | Sie war ein Geschenk aus Frankreich.
+Sprache & Kultur | 2 | F | Die Olympischen Spiele der Antike fanden in Rom statt. | Sie fanden in Olympia in Griechenland statt.
+Sprache & Kultur | 3 | W | Deutsch ist die meistgesprochene Muttersprache in der EU. | Vor Französisch und Italienisch.
+Sprache & Kultur | 1 | F | Der Kölner Karneval findet im Sommer statt. | Die Session beginnt am 11.11., ihr Höhepunkt liegt im Februar oder März.
+Sprache & Kultur | 1 | W | Ein „Dreikäsehoch“ ist ein kleines Kind. | Gemeint ist: kaum höher als drei Käselaibe.
+Sprache & Kultur | 3 | F | „Fisimatenten“ ist ein französisches Gericht. | Es bedeutet Ausflüchte oder Unsinn.
+Sprache & Kultur | 1 | W | „Schwein haben“ bedeutet Glück haben. | Das Schwein gilt seit Langem als Glückssymbol.
+Sprache & Kultur | 1 | F | Ein Schachbrett hat 32 Felder. | Es hat 64 Felder – und 32 Figuren.
+Sprache & Kultur | 1 | W | Beim Schach hat jede Seite zu Beginn 16 Figuren. | Acht Bauern und acht weitere Figuren.
+Sprache & Kultur | 2 | F | Ein Haiku besteht aus drei Strophen. | Ein Haiku hat drei Zeilen – mit 5, 7 und 5 Silben.
+Sprache & Kultur | 2 | W | Die Asterix-Comics stammen aus Frankreich. | Erfunden von René Goscinny und Albert Uderzo.
+Sprache & Kultur | 2 | F | Das Lied „Stille Nacht“ stammt aus Amerika. | Es wurde 1818 in Oberndorf bei Salzburg uraufgeführt.
+Sprache & Kultur | 2 | W | Das Wort „Hamburger“ geht auf die Stadt Hamburg zurück. | Der Name verweist auf Hamburger Auswanderer bzw. das „Hamburg Steak“.
+Sprache & Kultur | 3 | W | Der Struwwelpeter wurde von einem Frankfurter Arzt geschrieben. | Heinrich Hoffmann schrieb ihn 1844 für seinen Sohn.
+Sprache & Kultur | 2 | F | Rotkäppchen wurde von Hans Christian Andersen geschrieben. | Bekannt ist es vor allem durch Perrault und die Brüder Grimm.
+Sprache & Kultur | 2 | W | Esperanto ist eine erfundene Sprache. | Sie wurde 1887 von Ludwik Zamenhof vorgestellt.
+Essen | 1 | F | Zitronen enthalten mehr Zucker als Erdbeeren. | Erdbeeren haben etwa doppelt so viel Zucker – die Säure der Zitrone überdeckt nur den Geschmack.
+Essen | 2 | W | Vollkornmehl enthält mehr Ballaststoffe als Weißmehl. | Beim Vollkorn wird das ganze Korn samt Schale vermahlen.

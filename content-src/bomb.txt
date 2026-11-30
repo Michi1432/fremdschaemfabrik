@@ -1,0 +1,318 @@
+# Bombe – Kategorie | Schwierigkeit | Aufgabe
+
+# --- Bestand ---
+Buchstaben | 2 | Tier mit B
+Buchstaben | 2 | Tier mit K
+Buchstaben | 2 | Tier mit S
+Buchstaben | 2 | Obst oder Gemüse mit A
+Buchstaben | 2 | Obst oder Gemüse mit B
+Buchstaben | 2 | Essen mit P
+Buchstaben | 2 | Stadt mit M
+Buchstaben | 2 | Stadt mit H
+Buchstaben | 2 | Land mit S
+Buchstaben | 2 | Land mit I
+Buchstaben | 2 | Vorname mit L
+Buchstaben | 2 | Vorname mit T
+Buchstaben | 2 | Beruf mit B
+Buchstaben | 2 | Beruf mit F
+Buchstaben | 2 | Sportart mit F
+Buchstaben | 2 | Sportart mit T
+Kategorien | 1 | Etwas im Badezimmer
+Kategorien | 1 | Etwas in der Küche
+Kategorien | 1 | Etwas, das fliegt
+Kategorien | 1 | Etwas, das rund ist
+Kategorien | 1 | Etwas, das man im Urlaub einpackt
+Kategorien | 1 | Etwas, das piept
+Kategorien | 1 | Etwas, das klebt
+Kategorien | 1 | Etwas, das stinkt
+Kategorien | 1 | Etwas Blaues
+Kategorien | 1 | Etwas Rotes
+Kategorien | 1 | Etwas Gelbes
+Kategorien | 1 | Ein Wort, das auf -ung endet
+Kategorien | 1 | Ein Wort, das auf -heit endet
+Kategorien | 2 | Ein Wort mit doppeltem O
+Buchstaben | 2 | Ein Wort mit Z
+Buchstaben | 2 | Ein Wort mit Q
+Kategorien | 1 | Ein Musikinstrument
+Kategorien | 1 | Eine Automarke
+Kategorien | 1 | Ein Märchen
+Kategorien | 1 | Eine Comic- oder Filmfigur
+Kategorien | 1 | Ein Möbelstück
+Kategorien | 1 | Ein Kleidungsstück
+Kategorien | 1 | Ein Werkzeug
+Kategorien | 1 | Ein Spiel
+Kategorien | 1 | Ein Getränk ohne Alkohol
+Kategorien | 1 | Ein Fluss
+Kategorien | 1 | Eine Süßigkeit
+Kategorien | 1 | Ein Gewürz
+Kategorien | 1 | Etwas im Supermarkt
+Kategorien | 1 | Etwas auf dem Spielplatz
+Kategorien | 1 | Etwas in der Schule
+Kategorien | 1 | Etwas, das man auf einer Party findet
+Kategorien | 2 | Ein Wort mit drei Silben
+Kategorien | 1 | Ein Tier, das im Wasser lebt
+Kategorien | 1 | Ein Vogel
+Kategorien | 1 | Eine Blume
+Kategorien | 1 | Ein Wetterwort
+Kategorien | 1 | Ein Gefühl
+Kategorien | 2 | Etwas mit Rädern
+Kategorien | 1 | Etwas aus Holz
+Kategorien | 1 | Ein Hobby
+Kategorien | 2 | Ein Wort, das mit Sch beginnt
+Kategorien | 2 | Ein Wort, das mit Sp beginnt
+Kategorien | 1 | Eine Farbe
+
+# --- Erweiterung: Buchstaben ---
+Buchstaben | 1 | Beruf mit A
+Buchstaben | 1 | Beruf mit H
+Buchstaben | 1 | Beruf mit L
+Buchstaben | 1 | Beruf mit M
+Buchstaben | 1 | Beruf mit P
+Buchstaben | 1 | Beruf mit R
+Buchstaben | 1 | Beruf mit S
+Buchstaben | 1 | Essen mit B
+Buchstaben | 1 | Essen mit E
+Buchstaben | 1 | Essen mit G
+Buchstaben | 1 | Essen mit H
+Buchstaben | 1 | Essen mit K
+Buchstaben | 1 | Essen mit S
+Buchstaben | 1 | Stadt mit A
+Buchstaben | 1 | Stadt mit E
+Buchstaben | 1 | Stadt mit F
+Buchstaben | 1 | Stadt mit K
+Buchstaben | 1 | Stadt mit P
+Buchstaben | 1 | Stadt mit S
+Buchstaben | 1 | Tier mit A
+Buchstaben | 1 | Tier mit D
+Buchstaben | 1 | Tier mit E
+Buchstaben | 1 | Tier mit F
+Buchstaben | 1 | Tier mit G
+Buchstaben | 1 | Tier mit L
+Buchstaben | 1 | Tier mit M
+Buchstaben | 1 | Tier mit T
+Buchstaben | 1 | Vorname mit S
+Buchstaben | 2 | Getränk ohne Alkohol mit A
+Buchstaben | 2 | Getränk ohne Alkohol mit B
+Buchstaben | 2 | Getränk ohne Alkohol mit F
+Buchstaben | 2 | Getränk ohne Alkohol mit L
+Buchstaben | 2 | Getränk ohne Alkohol mit M
+Buchstaben | 2 | Getränk ohne Alkohol mit P
+Buchstaben | 2 | Getränk ohne Alkohol mit S
+Buchstaben | 2 | Getränk ohne Alkohol mit T
+Buchstaben | 2 | Kleidungsstück mit E
+Buchstaben | 2 | Kleidungsstück mit G
+Buchstaben | 2 | Kleidungsstück mit H
+Buchstaben | 2 | Kleidungsstück mit K
+Buchstaben | 2 | Kleidungsstück mit L
+Buchstaben | 2 | Kleidungsstück mit P
+Buchstaben | 2 | Kleidungsstück mit R
+Buchstaben | 2 | Kleidungsstück mit T
+Buchstaben | 2 | Land mit A
+Buchstaben | 2 | Land mit F
+Buchstaben | 2 | Land mit H
+Buchstaben | 2 | Land mit L
+Buchstaben | 2 | Land mit M
+Buchstaben | 2 | Land mit R
+Buchstaben | 2 | Pflanze mit A
+Buchstaben | 2 | Pflanze mit H
+Buchstaben | 2 | Pflanze mit S
+Buchstaben | 2 | Pflanze mit T
+Buchstaben | 2 | Sportart mit A
+Buchstaben | 2 | Sportart mit B
+Buchstaben | 2 | Sportart mit G
+Buchstaben | 2 | Sportart mit K
+Buchstaben | 2 | Sportart mit M
+Buchstaben | 2 | Sportart mit S
+Buchstaben | 3 | Automarke mit A
+Buchstaben | 3 | Automarke mit B
+Buchstaben | 3 | Automarke mit D
+Buchstaben | 3 | Automarke mit E
+Buchstaben | 3 | Automarke mit F
+Buchstaben | 3 | Automarke mit H
+Buchstaben | 3 | Automarke mit I
+Buchstaben | 3 | Automarke mit K
+Buchstaben | 3 | Beruf mit C
+Buchstaben | 3 | Essen mit J
+Buchstaben | 3 | Fluss mit B
+Buchstaben | 3 | Fluss mit D
+Buchstaben | 3 | Fluss mit H
+Buchstaben | 3 | Fluss mit I
+Buchstaben | 3 | Fluss mit K
+Buchstaben | 3 | Getränk ohne Alkohol mit I
+Buchstaben | 3 | Getränk ohne Alkohol mit J
+Buchstaben | 3 | Kleidungsstück mit C
+Buchstaben | 3 | Kleidungsstück mit J
+Buchstaben | 3 | Krankheit mit A
+Buchstaben | 3 | Krankheit mit G
+Buchstaben | 3 | Krankheit mit I
+Buchstaben | 3 | Krankheit mit J
+Buchstaben | 3 | Krankheit mit K
+Buchstaben | 3 | Land mit J
+Buchstaben | 3 | Musikinstrument mit B
+Buchstaben | 3 | Musikinstrument mit C
+Buchstaben | 3 | Musikinstrument mit D
+Buchstaben | 3 | Musikinstrument mit G
+Buchstaben | 3 | Pflanze mit J
+Buchstaben | 3 | Stadt mit C
+Buchstaben | 3 | Stadt mit I
+Buchstaben | 3 | Tier mit J
+Buchstaben | 3 | Vorname mit I
+Buchstaben | 3 | Vorname mit J
+
+# --- Erweiterung: handgeschrieben ---
+Kategorien | 1 | Etwas in einem Kinderzimmer
+Kategorien | 1 | Etwas, das man im Zoo sieht
+Kategorien | 1 | Etwas Weiches
+Kategorien | 1 | Etwas, das man trinken kann
+Kategorien | 1 | Etwas, das Geräusche macht
+Kategorien | 1 | Etwas im Wald
+Kategorien | 1 | Etwas, das man im Winter braucht
+Kategorien | 1 | Etwas Rundes in der Küche
+Kategorien | 1 | Ein Haustier
+Kategorien | 1 | Etwas Grünes
+Kategorien | 1 | Ein Körperteil
+Kategorien | 1 | Etwas am Strand
+Kategorien | 2 | Etwas, das man in einer Handtasche findet
+Kategorien | 2 | Ein Werkzeug im Keller
+Kategorien | 2 | Etwas, das kaputt gehen kann
+Kategorien | 2 | Etwas mit einem Schalter
+Kategorien | 2 | Etwas, das schnell ist
+Kategorien | 2 | Etwas, das man sammeln kann
+Kategorien | 2 | Etwas auf einem Bauernhof
+Kategorien | 2 | Etwas im Krankenhaus
+Kategorien | 2 | Ein Gegenstand aus Metall
+Kategorien | 2 | Etwas, das man verschenken kann
+Kategorien | 2 | Ein Wort mit vier Buchstaben
+Kategorien | 2 | Etwas, das man nicht anfassen sollte
+Kategorien | 3 | Ein Gegenstand, der älter ist als 100 Jahre
+Kategorien | 3 | Etwas, das man im Weltall findet
+Kategorien | 3 | Ein Gefühl, das man nicht zeigen will
+Kategorien | 3 | Etwas, das man nur einmal im Leben macht
+Kategorien | 3 | Etwas, das durchsichtig ist
+Kategorien | 3 | Ein Gerät mit Akku
+Wortspiele | 2 | Ein Wort, das mit -ei endet
+Wortspiele | 2 | Ein Wort, das mit -er endet
+Wortspiele | 2 | Ein Wort mit zwei gleichen Buchstaben hintereinander
+Wortspiele | 2 | Ein zusammengesetztes Wort mit „Haus“
+Wortspiele | 2 | Ein zusammengesetztes Wort mit „Wasser“
+Wortspiele | 2 | Ein Wort, das sich auf „Maus“ reimt
+Wortspiele | 2 | Ein Wort, das sich auf „Kuchen“ reimt
+Wortspiele | 2 | Ein Wort mit „ie“
+Wortspiele | 3 | Ein Wort, das mit -keit endet
+Wortspiele | 3 | Ein Wort, das mit -lich endet
+Wortspiele | 3 | Ein Wort mit drei e
+Wortspiele | 3 | Ein Wort mit ä, ö oder ü
+Wortspiele | 3 | Ein Wort, das rückwärts auch ein Wort ist
+Wortspiele | 3 | Ein englisches Wort, das jeder kennt
+Wortspiele | 3 | Ein Wort mit mehr als 12 Buchstaben
+Wortspiele | 3 | Ein Wort, das mit X anfängt oder X enthält
+Wortspiele | 3 | Ein zusammengesetztes Wort mit „Feuer“
+Wortspiele | 3 | Ein Wort, das sich auf „Liebe“ reimt
+Popkultur | 1 | Ein Zeichentrickheld
+Popkultur | 1 | Ein Weihnachtslied
+Popkultur | 2 | Ein Film mit Tieren
+Popkultur | 2 | Eine Band oder ein Sänger
+Popkultur | 2 | Ein Superheld
+Popkultur | 2 | Ein Videospiel
+Popkultur | 2 | Ein Brettspiel
+Popkultur | 2 | Eine Fernsehsendung
+Popkultur | 2 | Eine Figur aus Harry Potter
+Popkultur | 3 | Ein Filmbösewicht
+Popkultur | 3 | Ein Schauspieler oder eine Schauspielerin
+Popkultur | 3 | Ein Lied aus den 80ern
+Popkultur | 3 | Ein Fußballverein
+Popkultur | 3 | Eine Social-Media-App
+Popkultur | 3 | Eine berühmte Erfindung
+Alltag | 1 | Etwas im Kühlschrank
+Alltag | 1 | Etwas auf dem Schreibtisch
+Alltag | 1 | Etwas im Auto
+Alltag | 2 | Etwas, das man morgens macht
+Alltag | 2 | Ein Grund, zu spät zu kommen
+Alltag | 2 | Etwas, das man online bestellt
+Alltag | 2 | Etwas, das im Haushalt nervt
+Alltag | 2 | Etwas im Badezimmerschrank
+Alltag | 3 | Eine Ausrede für den Chef
+Alltag | 3 | Etwas, das man auf dem Flohmarkt findet
+Alltag | 3 | Ein Haushaltsgerät
+18+ | 1 | Ein Ort für ein erstes Date
+18+ | 1 | Ein Kosename
+18+ | 1 | Ein Partygetränk
+18+ | 2 | Etwas, das man nicht den Eltern erzählt
+18+ | 2 | Ein schlechter Anmachspruch
+18+ | 2 | Etwas, das man nach einer Party bereut
+18+ | 2 | Ein Grund für eine Trennung
+18+ | 2 | Ein romantisches Geschenk
+18+ | 2 | Etwas im Nachttisch
+18+ | 3 | Ein Ort, an dem man nicht knutschen sollte
+18+ | 3 | Ein Wort, das in einer Dating-App-Bio steht
+18+ | 3 | Etwas Peinliches beim Date
+18+ | 3 | Ein Körperteil, das man gern berührt bekommt
+18+ | 3 | Ein Grund, nicht zurückzuschreiben
+18+ | 3 | Ein Dessous-Teil
+
+# --- Erweiterung v3 ---
+Wortspiele | 2 | Ein Wort, das mit -ung endet
+Wortspiele | 2 | Ein zusammengesetztes Wort mit „Schnee“
+Wortspiele | 2 | Ein Wort, das sich auf „Hose“ reimt
+Wortspiele | 2 | Ein Wort, das sich auf „Tanne“ reimt
+Wortspiele | 2 | Ein zusammengesetztes Wort mit „Kopf“
+Wortspiele | 2 | Ein Wort mit „sch“
+Wortspiele | 2 | Ein zusammengesetztes Wort mit „Sonne“
+Wortspiele | 3 | Ein Wort, das mit -heit endet
+Wortspiele | 3 | Ein Wort mit „qu“
+Wortspiele | 3 | Ein Wort, das mit -nis endet
+Wortspiele | 3 | Ein Wort, das mit „Ver-“ beginnt
+Wortspiele | 1 | Ein Wort, das mit „Spiel“ beginnt
+Wortspiele | 2 | Ein Wort, das sich auf „Nacht“ reimt
+Wortspiele | 3 | Ein Wort mit genau vier Buchstaben
+Popkultur | 1 | Eine Disney-Figur
+Popkultur | 2 | Ein Kinderlied
+Popkultur | 2 | Eine Netflix-Serie
+Popkultur | 2 | Ein Musical
+Popkultur | 2 | Ein Comic oder eine Comicfigur
+Popkultur | 2 | Ein Schlagerstar
+Popkultur | 3 | Ein Bond-Darsteller oder Bond-Film
+Popkultur | 2 | Eine Figur aus einem Videospiel
+Popkultur | 2 | Ein Sportler oder eine Sportlerin
+Popkultur | 3 | Ein Pokémon
+Popkultur | 2 | Ein Kinofilm aus diesem Jahrhundert
+Popkultur | 3 | Ein Lied von ABBA, Queen oder den Beatles
+Popkultur | 2 | Eine Figur aus Star Wars
+Popkultur | 2 | Eine Spielshow im Fernsehen
+Alltag | 1 | Etwas, das man im Supermarkt kauft
+Alltag | 2 | Etwas in der Handtasche oder im Rucksack
+Alltag | 2 | Eine Aufgabe im Haushalt
+Alltag | 2 | Etwas, das im Wohnzimmer steht
+Alltag | 1 | Ein Getränk
+Alltag | 2 | Ein Laden in der Innenstadt
+Alltag | 2 | Etwas auf dem Frühstückstisch
+Alltag | 2 | Etwas, das man in der Bahn sieht
+Alltag | 3 | Etwas, das man im Baumarkt kauft
+Alltag | 2 | Etwas, das kaputtgehen kann
+Alltag | 3 | Ein Formular oder Dokument
+Alltag | 2 | Etwas, das man verlieren kann
+Alltag | 2 | Etwas, das man im Garten findet
+Alltag | 3 | Ein Grund, den Kundenservice anzurufen
+Alltag | 2 | Ein Gegenstand im Kinderzimmer
+Alltag | 3 | Ein Termin, den man ungern hat
+18+ | 2 | Ein Cocktail
+18+ | 2 | Etwas, das man bei einem Junggesellenabschied macht
+18+ | 2 | Ein Ort für einen romantischen Urlaub
+18+ | 2 | Ein Grund, warum ein Date schiefgeht
+18+ | 2 | Ein Liebesfilm
+18+ | 3 | Etwas, das man auf eine Hochzeit mitbringt
+18+ | 2 | Ein Wort für betrunken
+18+ | 2 | Ein Kleidungsstück, das sexy wirkt
+18+ | 2 | Ein Lied zum Kuscheln
+18+ | 3 | Etwas, das man nach einer Partynacht findet
+18+ | 2 | Ein Trinkspiel
+18+ | 2 | Ein Ort für einen heimlichen Kuss
+18+ | 3 | Ein Grund für Eifersucht
+18+ | 2 | Ein Kompliment fürs Aussehen
+18+ | 3 | Ein Promi, den man attraktiv findet
+Popkultur | 2 | Ein Werbeslogan
+Popkultur | 3 | Eine Zeichentrickserie aus deiner Kindheit
+Alltag | 2 | Etwas, das man in der Apotheke kauft
+Alltag | 2 | Etwas im Kleiderschrank
+Alltag | 3 | Ein Grund für Streit in der WG
+Alltag | 2 | Etwas, das man auf dem Weg zur Arbeit sieht

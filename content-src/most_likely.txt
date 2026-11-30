@@ -1,0 +1,299 @@
+# Wer würde eher – Kategorie | Aussage (beginnt mit …)
+
+# --- Bestand ---
+Lustig | … im Supermarkt etwas vergessen, obwohl es auf der Liste stand?
+Lustig | … beim Wandern als Erstes nach einer Pause fragen?
+Lustig | … ein Haustier nach einem Essen benennen?
+Lustig | … beim Brettspiel heimlich schummeln?
+Lustig | … den eigenen Geburtstag vergessen?
+Lustig | … mit Pflanzen reden?
+Lustig | … als Erstes auf der Tanzfläche sein?
+Lustig | … bei einem traurigen Film weinen?
+Lustig | … sich in einem Möbelhaus verlaufen?
+Lustig | … zehn Snooze-Runden beim Wecker drehen?
+Lustig | … ein Zelt falsch herum aufbauen?
+Lustig | … im Urlaub nur Fotos von Essen machen?
+Lustig | … freiwillig ein Gedicht vortragen?
+Lustig | … den letzten Keks essen, ohne zu fragen?
+Lustig | … beim Karaoke den ganzen Text vergessen?
+Lustig | … eine Spinne retten statt sie zu verjagen?
+Lustig | … berühmt werden?
+Lustig | … ein eigenes Café eröffnen?
+Lustig | … beim Versteckspielen nie gefunden werden?
+Lustig | … versehentlich in den falschen Zug steigen?
+Lustig | … morgens schon gute Laune haben?
+Lustig | … ein Weltrekord-Versuch starten?
+Lustig | … die Fernbedienung im Kühlschrank verlegen?
+Lustig | … beim Kochen den Rauchmelder auslösen?
+Lustig | … sich bei einem Escape Room als Erstes für den Ausgang interessieren?
+Lustig | … ein Musical über das eigene Leben schreiben?
+Lustig | … Socken in Sandalen tragen – mit Stolz?
+Lustig | … einem Fremden das ganze Leben erzählen?
+Lustig | … beim Monopoly das Spielbrett umwerfen?
+Lustig | … als Erstes ein Haustier-Kostüm kaufen?
+Lustig | … mitten in der Nacht Pfannkuchen backen?
+Lustig | … an einer Kochshow teilnehmen?
+Lustig | … beim Bungee-Sprung kurz vorher kneifen?
+Lustig | … eine Weltreise ohne Plan starten?
+Lustig | … beim Elternabend einschlafen?
+Peinlich | … die Nachricht an die falsche Person schicken?
+Peinlich | … beim Date über den Ex reden?
+Peinlich | … heimlich die Chats der Gruppe screenshotten?
+Peinlich | … am nächsten Tag die Party-Fotos löschen wollen?
+Peinlich | … den Partner mit dem Namen des Haustiers ansprechen?
+Peinlich | … beim Flirten über Steuern reden?
+Peinlich | … nach einer Party in fremder Jacke nach Hause gehen?
+Peinlich | … eine peinliche Sprachnachricht von fünf Minuten schicken?
+Peinlich | … bei einer Hochzeit eine zu ehrliche Rede halten?
+Peinlich | … das Passwort vom WLAN der Nachbarn kennen?
+Peinlich | … beim ersten Date im Restaurant einschlafen?
+Peinlich | … heimlich die eigenen Social-Media-Likes zählen?
+Peinlich | … dem Chef aus Versehen ein Herz-Emoji schicken?
+Peinlich | … sich beim Kennenlernen einen falschen Namen ausdenken?
+Peinlich | … beim Tanzen eine Vase umwerfen?
+
+# --- Erweiterung ---
+Lustig | … beim Lachen schnauben wie ein Schwein?
+Lustig | … in einem Ikea übernachten wollen?
+Lustig | … mit dem Navi streiten?
+Lustig | … einen Tanz aus einem Musikvideo perfekt nachtanzen?
+Lustig | … beim Pantomime-Spielen alles verraten?
+Lustig | … einen Hut für das eigene Haustier stricken?
+Lustig | … sich als Promi verkleiden und Autogramme geben?
+Lustig | … beim Stadt-Land-Fluss Wörter erfinden?
+Lustig | … laut mitsingen, obwohl der Text falsch ist?
+Lustig | … einen Wettkampf im Grimassenschneiden gewinnen?
+Lustig | … beim Kinofilm einschlafen und schnarchen?
+Lustig | … Ketchup auf alles kippen?
+Lustig | … auf einer Hochzeit den Dancefloor eröffnen?
+Lustig | … versehentlich in eine Fernsehkamera winken?
+Lustig | … eine Glatze für einen Tag ausprobieren?
+Lustig | … das ganze Wochenende im Schlafanzug verbringen?
+Lustig | … bei einer Talentshow mit Löffeln auftreten?
+Lustig | … beim Kochen den Topf anbrennen lassen?
+Lustig | … ein Selfie mit einem Polizeipferd machen?
+Lustig | … einen Brief an den Weihnachtsmann schreiben – heute noch?
+Lustig | … einen Hund bei der Weltherrschaft unterstützen?
+Lustig | … ihr Auto einen Namen geben?
+Lustig | … sich als Erstes für eine Zombie-Apokalypse vorbereiten?
+Lustig | … versehentlich jemandem auf Facebook einen Antrag machen?
+Lustig | … einen Dialekt imitieren und dabei scheitern?
+Alltag | … den Schlüssel im Kühlschrank verlegen?
+Alltag | … dreimal zurückgehen, um zu prüfen, ob der Herd aus ist?
+Alltag | … beim Einkaufen mehr kaufen als auf der Liste stand?
+Alltag | … als Letztes aus dem Bett kommen?
+Alltag | … den Handy-Akku immer auf 1 % fahren?
+Alltag | … beim Umzug die meisten Kartons tragen?
+Alltag | … den Müll erst rausbringen, wenn er überläuft?
+Alltag | … beim Restaurant am längsten für die Bestellung brauchen?
+Alltag | … die Waschmaschine mit einer roten Socke ruinieren?
+Alltag | … den Kalender auf Papier führen?
+Alltag | … zur falschen Zeit am richtigen Ort sein?
+Alltag | … die Pflanzen vertrocknen lassen?
+Alltag | … beim Arzt Google-Diagnosen vorlesen?
+Alltag | … ständig das Passwort vergessen?
+Alltag | … das Essen fotografieren, bevor jemand essen darf?
+Alltag | … die längste Sprachnachricht schicken?
+Alltag | … sich im eigenen Wohnort verlaufen?
+Alltag | … an der Supermarktkasse die langsamste Schlange wählen?
+Alltag | … die Kopfhörer in die Waschmaschine stecken?
+Alltag | … jeden Tag dasselbe zum Mittag essen?
+Alltag | … sich beim Paketboten persönlich bedanken?
+Alltag | … beim Möbelaufbau Schrauben übrig haben?
+Alltag | … immer einen Regenschirm dabeihaben – auch bei Sonne?
+Alltag | … die meisten Tabs im Browser offen haben?
+Alltag | … am Bahnsteig auf den falschen Zug warten?
+Zukunft | … einmal Millionär werden?
+Zukunft | … als Erstes heiraten?
+Zukunft | … die meisten Kinder haben?
+Zukunft | … ins Ausland auswandern?
+Zukunft | … ein eigenes Unternehmen gründen?
+Zukunft | … einen Bestseller schreiben?
+Zukunft | … Bürgermeister werden?
+Zukunft | … mit 80 noch auf Partys gehen?
+Zukunft | … in einer Fernsehshow auftreten?
+Zukunft | … auf einem Bauernhof leben?
+Zukunft | … einen Weltrekord aufstellen?
+Zukunft | … als Erstes Großeltern werden?
+Zukunft | … ins Weltall fliegen?
+Zukunft | … ein Restaurant eröffnen?
+Zukunft | … ein Tiny House bauen?
+Zukunft | … einen Marathon laufen?
+Zukunft | … einen Nobelpreis gewinnen?
+Zukunft | … im Lotto gewinnen und alles verlieren?
+Zukunft | … berühmt werden – aus einem peinlichen Grund?
+Zukunft | … das erste Klassentreffen organisieren?
+Abenteuer | … einen Fallschirmsprung wagen?
+Abenteuer | … allein durch den Dschungel reisen?
+Abenteuer | … eine Nacht in einem Spukhaus verbringen?
+Abenteuer | … mit Haien tauchen?
+Abenteuer | … per Anhalter durch Europa fahren?
+Abenteuer | … in der Wildnis überleben?
+Abenteuer | … ohne Plan auf den nächsten Flug steigen?
+Abenteuer | … einen Vulkan besteigen?
+Abenteuer | … ein Wildtier als Haustier wollen?
+Abenteuer | … die schärfste Chili der Welt essen?
+Abenteuer | … bei einer Schnitzeljagd schummeln?
+Abenteuer | … einen Escape Room als Letztes verlassen?
+Abenteuer | … sich beim Wandern verlaufen?
+Abenteuer | … bei einem Gewitter draußen tanzen?
+Abenteuer | … ein Jahr ohne Handy leben?
+Abenteuer | … auf einem Kreuzfahrtschiff die Kapitänsmütze klauen?
+Abenteuer | … sich ein Tattoo im Urlaub stechen lassen?
+Abenteuer | … eine Bergtour in Flip-Flops machen?
+Abenteuer | … mit einem Wohnmobil die Welt umrunden?
+Abenteuer | … bei einer Expedition die Karte verlieren?
+Peinlich | … beim Vorstellungsgespräch den Namen der Firma vergessen?
+Peinlich | … im Bus laut telefonieren?
+Peinlich | … stolpern, während alle zuschauen?
+Peinlich | … den falschen Namen in einer Rede nennen?
+Peinlich | … versehentlich „Ich liebe dich“ am Telefon zum Chef sagen?
+Peinlich | … in der Umkleide den Vorhang vergessen?
+Peinlich | … bei einer Beerdigung lachen müssen?
+Peinlich | … im Kino laut weinen?
+Peinlich | … beim Date mit Spinat zwischen den Zähnen lachen?
+Peinlich | … einem Fremden zuwinken, der gar nicht gemeint war?
+Peinlich | … die Hose falsch herum anziehen?
+Peinlich | … sich bei einer Präsentation verhaspeln?
+Peinlich | … in eine Glastür laufen?
+Peinlich | … mit offenem Hosenstall auf der Bühne stehen?
+Peinlich | … beim Karaoke den Text vergessen?
+Peinlich | … aus Versehen einen Screenshot an die betroffene Person schicken?
+Peinlich | … die Mutter beim Lehrer „Mama“ nennen?
+Peinlich | … laut pupsen – in einem stillen Raum?
+Peinlich | … die eigene Sprachnachricht nie anhören können?
+18+ | … zuerst auf einer Dating-App ein Match haben?
+18+ | … nach einer Party mit fremder Jacke nach Hause gehen?
+18+ | … beim ersten Date über den Ex reden?
+18+ | … einen Kater mit Pommes heilen?
+18+ | … heimlich mit dem Schwarm schreiben?
+18+ | … die Nacht durchfeiern und morgens zur Arbeit gehen?
+18+ | … einen Knutschfleck mit Make-up verstecken?
+18+ | … in Vegas spontan heiraten?
+18+ | … beim Flaschendrehen schummeln?
+18+ | … den peinlichsten Anmachspruch bringen?
+18+ | … sich in den besten Freund oder die beste Freundin verlieben?
+18+ | … die meisten Dates in einem Jahr haben?
+18+ | … beim Junggesellenabschied verloren gehen?
+18+ | … nackt baden gehen?
+18+ | … eine Nachricht an den Ex nach Mitternacht schicken?
+18+ | … den Partner beim Flirten erwischen?
+18+ | … ein Tattoo mit dem Namen des Partners bereuen?
+18+ | … beim Strip-Poker als Erstes in Unterwäsche dasitzen?
+18+ | … auf einer Party in der Badewanne einschlafen?
+18+ | … den Namen des Dates vergessen?
+18+ | … nach dem ersten Date einen Heiratsantrag machen?
+18+ | … eine Fernbeziehung führen?
+18+ | … beim Knutschen von den Eltern erwischt werden?
+18+ | … ein Liebesgedicht auf Instagram posten?
+18+ | … am nächsten Morgen nichts mehr wissen?
+18+ | … am Valentinstag vergessen, was zu schenken?
+18+ | … einen Flirt mit dem Barkeeper anfangen?
+18+ | … sich beim Speed-Dating dreimal verlieben?
+18+ | … das peinlichste Foto in der Dating-App haben?
+18+ | … Liebesbriefe heimlich aufbewahren?
+Alltag | … ein Gespräch mit dem Kühlschrank anfangen?
+Alltag | … beim Gruppenfoto die Augen zu haben?
+Alltag | … die Brille suchen, während sie auf dem Kopf sitzt?
+Alltag | … beim Online-Shopping mitten in der Nacht zuschlagen?
+Zukunft | … ein Buch über diese Freundesgruppe schreiben?
+Zukunft | … als Erstes eine Midlife-Crisis haben?
+Abenteuer | … bei einer Tierdoku als Statist mitmachen?
+Abenteuer | … einen Bären mit einem Hund verwechseln?
+Lustig | … bei einem Geburtstag die Torte fallen lassen?
+Lustig | … eine Rede auf der eigenen Party halten?
+Peinlich | … vor dem Spiegel Dankesreden üben?
+Peinlich | … in der Bahn mit dem Kopf auf der Schulter eines Fremden einschlafen?
+
+# --- Erweiterung v3 ---
+Peinlich | … im Fitnessstudio vom Laufband fallen?
+Peinlich | … beim Vorstellen den eigenen Namen vergessen?
+Peinlich | … die Lehrerin auf einer Party wiedererkennen und sich verstecken?
+Peinlich | … beim Singen in der Dusche vom Nachbarn gehört werden?
+Peinlich | … im Restaurant das Glas umwerfen?
+Peinlich | … einen Liebesbrief an die falsche Adresse schicken?
+Peinlich | … im Meeting das Mikro anlassen und lästern?
+Peinlich | … vor dem Schwarm stolpern?
+Peinlich | … beim Videocall ohne Hose erwischt werden?
+Alltag | … den Wecker fünfmal auf Schlummern drücken?
+Alltag | … die Spülmaschine falsch einräumen?
+Alltag | … den Einkaufszettel zu Hause vergessen?
+Alltag | … die Heizung im Sommer anlassen?
+Alltag | … im Supermarkt mit dem Einkaufswagen jemanden anfahren?
+Alltag | … jeden Abend Pizza bestellen?
+Alltag | … die Wohnung putzen, wenn Besuch kommt – aber nur dann?
+Alltag | … mit dem Fahrrad bei Regen fahren?
+Alltag | … den Kaffee kalt werden lassen?
+Alltag | … morgens den Schlüssel suchen?
+Alltag | … die Wäsche drei Tage in der Maschine vergessen?
+Alltag | … Pakete für alle Nachbarn annehmen?
+Alltag | … vergessen, wo das Auto geparkt ist?
+Alltag | … mit Hausschuhen zum Briefkasten gehen?
+Alltag | … als Erstes den Kühlschrank öffnen, wenn man nach Hause kommt?
+Alltag | … die Mülltrennung ernster nehmen als alle anderen?
+Alltag | … beim Kochen die Rauchmelder auslösen?
+Alltag | … im Treppenhaus mit den Nachbarn quatschen?
+Zukunft | … ein Buch veröffentlichen?
+Zukunft | … ein Haus am Meer kaufen?
+Zukunft | … mit 50 noch einmal studieren?
+Zukunft | … eine Weltreise machen?
+Zukunft | … in einer WG im Altersheim leben?
+Zukunft | … einen Podcast starten?
+Zukunft | … als Influencer berühmt werden?
+Zukunft | … auf dem Mars leben wollen?
+Zukunft | … Bürgermeister des eigenen Dorfes werden?
+Zukunft | … einen Oscar gewinnen?
+Zukunft | … als Erstes in Rente gehen?
+Zukunft | … mit 70 noch Skateboard fahren?
+Zukunft | … ein Kinderbuch schreiben?
+Zukunft | … einen Bauernhof übernehmen?
+Zukunft | … eine eigene Modelinie gründen?
+Zukunft | … einen Fußballverein trainieren?
+Zukunft | … in einer Talkshow sitzen?
+Zukunft | … in eine Villa ziehen?
+Zukunft | … in einem Wohnwagen alt werden?
+Zukunft | … eine Erfindung patentieren?
+Zukunft | … zehn Sprachen sprechen?
+Zukunft | … ein Tattoo bereuen?
+Zukunft | … ein Comeback als Sänger planen?
+Zukunft | … für den Bundestag kandidieren?
+Abenteuer | … im Winter in einem Iglu übernachten?
+Abenteuer | … mit einem Heißluftballon fahren?
+Abenteuer | … eine Wüste durchqueren?
+Abenteuer | … auf einem Segelboot den Atlantik überqueren?
+Abenteuer | … einen Bungee-Sprung wagen?
+Abenteuer | … bei einer Safari aus dem Jeep steigen?
+Abenteuer | … im Dschungel Insekten essen?
+Abenteuer | … eine Nacht im Wald ohne Zelt verbringen?
+Abenteuer | … auf einem Kamel reiten?
+Abenteuer | … in einer Höhle tauchen?
+Abenteuer | … die Nordlichter suchen?
+Abenteuer | … einen Gletscher besteigen?
+Abenteuer | … im Eiswasser baden?
+Abenteuer | … allein eine Radtour durch Europa machen?
+Abenteuer | … eine Schatzsuche mit Metalldetektor starten?
+Abenteuer | … auf eine einsame Insel ziehen?
+Abenteuer | … ein Rodeo reiten?
+Abenteuer | … mit Wölfen spazieren gehen?
+Abenteuer | … bei Sturm segeln gehen?
+Abenteuer | … mit dem Zug durch Sibirien fahren?
+Abenteuer | … als Erstes im Escape Room die Lösung finden?
+Abenteuer | … ein verlassenes Gebäude erkunden?
+Abenteuer | … auf einem Vulkan grillen wollen?
+Abenteuer | … nachts zum Gipfel wandern, um den Sonnenaufgang zu sehen?
+18+ | … beim Date die Rechnung „vergessen“?
+18+ | … einen Kuss für eine Wette geben?
+18+ | … auf der Hochzeit mit dem Trauzeugen flirten?
+18+ | … nach dem dritten Cocktail auf dem Tisch tanzen?
+18+ | … die Dating-App im Urlaub benutzen?
+18+ | … heimlich den Ex stalken?
+18+ | … beim Strip-Poker schummeln?
+18+ | … eine Nacht in einer fremden Stadt verschwinden?
+18+ | … den Partner mit dem Ex vergleichen?
+18+ | … einen Schwarm auf der Arbeit haben?
+18+ | … sich auf einer Hochzeit verlieben?
+18+ | … am Valentinstag allein feiern – und es lieben?
+18+ | … mit dem Barkeeper flirten, um Freigetränke zu bekommen?
+18+ | … einen romantischen Abend komplett durchplanen?
+18+ | … einen Liebesbrief schreiben und nie abschicken?
+18+ | … als Erstes „Ich liebe dich“ sagen?
