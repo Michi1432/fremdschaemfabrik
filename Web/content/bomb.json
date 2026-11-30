@@ -1,0 +1,362 @@
+[
+ {
+  "id": "bomb-tier-mit-b",
+  "text": "Tier mit B",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-tier-mit-k",
+  "text": "Tier mit K",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-tier-mit-s",
+  "text": "Tier mit S",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-obst-oder-gemuse-mit-a",
+  "text": "Obst oder Gemüse mit A",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-obst-oder-gemuse-mit-b",
+  "text": "Obst oder Gemüse mit B",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-essen-mit-p",
+  "text": "Essen mit P",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-stadt-mit-m",
+  "text": "Stadt mit M",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-stadt-mit-h",
+  "text": "Stadt mit H",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-land-mit-s",
+  "text": "Land mit S",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-land-mit-i",
+  "text": "Land mit I",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-vorname-mit-l",
+  "text": "Vorname mit L",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-vorname-mit-t",
+  "text": "Vorname mit T",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-beruf-mit-b",
+  "text": "Beruf mit B",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-beruf-mit-f",
+  "text": "Beruf mit F",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-sportart-mit-f",
+  "text": "Sportart mit F",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-sportart-mit-t",
+  "text": "Sportart mit T",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-im-badezimmer",
+  "text": "Etwas im Badezimmer",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-in-der-kuche",
+  "text": "Etwas in der Küche",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-das-fliegt",
+  "text": "Etwas, das fliegt",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-das-rund-ist",
+  "text": "Etwas, das rund ist",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-das-man-im-urlaub-einpackt",
+  "text": "Etwas, das man im Urlaub einpackt",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-das-piept",
+  "text": "Etwas, das piept",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-das-klebt",
+  "text": "Etwas, das klebt",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-das-stinkt",
+  "text": "Etwas, das stinkt",
+  "category": null,
+  "level": "party"
+ },
+ {
+  "id": "bomb-etwas-blaues",
+  "text": "Etwas Blaues",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-rotes",
+  "text": "Etwas Rotes",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-gelbes",
+  "text": "Etwas Gelbes",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wort-das-auf-ung-endet",
+  "text": "Ein Wort, das auf -ung endet",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wort-das-auf-heit-endet",
+  "text": "Ein Wort, das auf -heit endet",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wort-mit-doppeltem-o",
+  "text": "Ein Wort mit doppeltem O",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wort-mit-z",
+  "text": "Ein Wort mit Z",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wort-mit-q",
+  "text": "Ein Wort mit Q",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-musikinstrument",
+  "text": "Ein Musikinstrument",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-eine-automarke",
+  "text": "Eine Automarke",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-marchen",
+  "text": "Ein Märchen",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-eine-comic-oder-filmfigur",
+  "text": "Eine Comic- oder Filmfigur",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-mobelstuck",
+  "text": "Ein Möbelstück",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-kleidungsstuck",
+  "text": "Ein Kleidungsstück",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-werkzeug",
+  "text": "Ein Werkzeug",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-spiel",
+  "text": "Ein Spiel",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-getrank-ohne-alkohol",
+  "text": "Ein Getränk ohne Alkohol",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-fluss",
+  "text": "Ein Fluss",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-eine-sussigkeit",
+  "text": "Eine Süßigkeit",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-gewurz",
+  "text": "Ein Gewürz",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-im-supermarkt",
+  "text": "Etwas im Supermarkt",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-auf-dem-spielplatz",
+  "text": "Etwas auf dem Spielplatz",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-in-der-schule",
+  "text": "Etwas in der Schule",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-das-man-auf-einer-party-findet",
+  "text": "Etwas, das man auf einer Party findet",
+  "category": null,
+  "level": "party"
+ },
+ {
+  "id": "bomb-ein-wort-mit-drei-silben",
+  "text": "Ein Wort mit drei Silben",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-tier-das-im-wasser-lebt",
+  "text": "Ein Tier, das im Wasser lebt",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-vogel",
+  "text": "Ein Vogel",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-eine-blume",
+  "text": "Eine Blume",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wetterwort",
+  "text": "Ein Wetterwort",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-gefuhl",
+  "text": "Ein Gefühl",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-mit-radern",
+  "text": "Etwas mit Rädern",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-etwas-aus-holz",
+  "text": "Etwas aus Holz",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-hobby",
+  "text": "Ein Hobby",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wort-das-mit-sch-beginnt",
+  "text": "Ein Wort, das mit Sch beginnt",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-ein-wort-das-mit-sp-beginnt",
+  "text": "Ein Wort, das mit Sp beginnt",
+  "category": null,
+  "level": "family"
+ },
+ {
+  "id": "bomb-eine-farbe",
+  "text": "Eine Farbe",
+  "category": null,
+  "level": "family"
+ }
+]

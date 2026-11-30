@@ -1,0 +1,242 @@
+[
+ {
+  "id": "wr-001",
+  "optionA": "nie wieder Musik hören",
+  "optionB": "nie wieder Filme schauen",
+  "level": "family"
+ },
+ {
+  "id": "wr-002",
+  "optionA": "fliegen können",
+  "optionB": "unsichtbar sein können",
+  "level": "family"
+ },
+ {
+  "id": "wr-003",
+  "optionA": "immer zu früh kommen",
+  "optionB": "immer zu spät kommen",
+  "level": "family"
+ },
+ {
+  "id": "wr-004",
+  "optionA": "mit Tieren sprechen können",
+  "optionB": "alle Sprachen der Welt sprechen",
+  "level": "family"
+ },
+ {
+  "id": "wr-005",
+  "optionA": "nur noch Pizza essen",
+  "optionB": "nie wieder Pizza essen",
+  "level": "family"
+ },
+ {
+  "id": "wr-006",
+  "optionA": "am Strand leben",
+  "optionB": "in den Bergen leben",
+  "level": "family"
+ },
+ {
+  "id": "wr-007",
+  "optionA": "einen Drachen als Haustier haben",
+  "optionB": "ein Einhorn als Haustier haben",
+  "level": "family"
+ },
+ {
+  "id": "wr-008",
+  "optionA": "in die Vergangenheit reisen",
+  "optionB": "in die Zukunft reisen",
+  "level": "family"
+ },
+ {
+  "id": "wr-009",
+  "optionA": "immer singen statt sprechen",
+  "optionB": "immer tanzen statt gehen",
+  "level": "family"
+ },
+ {
+  "id": "wr-010",
+  "optionA": "ein Jahr ohne Handy",
+  "optionB": "ein Jahr ohne Süßigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "wr-011",
+  "optionA": "Gedanken lesen können",
+  "optionB": "die Zukunft sehen können",
+  "level": "family"
+ },
+ {
+  "id": "wr-012",
+  "optionA": "ein Riese sein",
+  "optionB": "so klein wie eine Maus sein",
+  "level": "family"
+ },
+ {
+  "id": "wr-013",
+  "optionA": "im Sommer Schnee haben",
+  "optionB": "im Winter 30 Grad haben",
+  "level": "family"
+ },
+ {
+  "id": "wr-014",
+  "optionA": "einen eigenen Freizeitpark besitzen",
+  "optionB": "eine eigene Insel besitzen",
+  "level": "family"
+ },
+ {
+  "id": "wr-015",
+  "optionA": "jeden Tag dasselbe essen",
+  "optionB": "jeden Tag dasselbe anziehen",
+  "level": "family"
+ },
+ {
+  "id": "wr-016",
+  "optionA": "Superkraft: Teleportieren",
+  "optionB": "Superkraft: Zeit anhalten",
+  "level": "family"
+ },
+ {
+  "id": "wr-017",
+  "optionA": "ein Buch schreiben",
+  "optionB": "einen Film drehen",
+  "level": "family"
+ },
+ {
+  "id": "wr-018",
+  "optionA": "in einem Baumhaus wohnen",
+  "optionB": "in einem Hausboot wohnen",
+  "level": "family"
+ },
+ {
+  "id": "wr-019",
+  "optionA": "nie wieder frieren",
+  "optionB": "nie wieder schwitzen",
+  "level": "family"
+ },
+ {
+  "id": "wr-020",
+  "optionA": "Astronaut sein",
+  "optionB": "Tiefseetaucher sein",
+  "level": "family"
+ },
+ {
+  "id": "wr-021",
+  "optionA": "für immer 10 Jahre alt sein",
+  "optionB": "sofort 80 Jahre alt sein",
+  "level": "family"
+ },
+ {
+  "id": "wr-022",
+  "optionA": "nur flüstern können",
+  "optionB": "nur schreien können",
+  "level": "family"
+ },
+ {
+  "id": "wr-023",
+  "optionA": "Nase wie ein Hund",
+  "optionB": "Augen wie ein Adler",
+  "level": "family"
+ },
+ {
+  "id": "wr-024",
+  "optionA": "Hausaufgaben für immer",
+  "optionB": "Zähneputzen für immer vergessen",
+  "level": "family"
+ },
+ {
+  "id": "wr-025",
+  "optionA": "ein Konzert geben",
+  "optionB": "ein Fußballspiel entscheiden",
+  "level": "family"
+ },
+ {
+  "id": "wr-026",
+  "optionA": "Schokolade ohne Geschmack",
+  "optionB": "Eis, das nie kalt ist",
+  "level": "family"
+ },
+ {
+  "id": "wr-027",
+  "optionA": "mit dem Lieblingsstar essen gehen",
+  "optionB": "mit dem Lieblingsstar auf Tour gehen",
+  "level": "family"
+ },
+ {
+  "id": "wr-028",
+  "optionA": "ohne Internet in der Stadt",
+  "optionB": "mit Internet im Wald",
+  "level": "family"
+ },
+ {
+  "id": "wr-029",
+  "optionA": "jeden Morgen um 5 Uhr aufstehen",
+  "optionB": "jeden Abend um 20 Uhr schlafen",
+  "level": "family"
+ },
+ {
+  "id": "wr-030",
+  "optionA": "einen Roboter als Mitbewohner",
+  "optionB": "einen Geist als Mitbewohner",
+  "level": "family"
+ },
+ {
+  "id": "wr-031",
+  "optionA": "deinen Browserverlauf vorlesen",
+  "optionB": "deine letzte Sprachnachricht vorspielen",
+  "level": "party"
+ },
+ {
+  "id": "wr-032",
+  "optionA": "beim ersten Date stolpern",
+  "optionB": "beim ersten Date den Namen vergessen",
+  "level": "party"
+ },
+ {
+  "id": "wr-033",
+  "optionA": "dein Tagebuch veröffentlichen",
+  "optionB": "deinen Fotoordner zeigen",
+  "level": "party"
+ },
+ {
+  "id": "wr-034",
+  "optionA": "dein Ex als Nachbar",
+  "optionB": "deine Eltern als Mitbewohner",
+  "level": "party"
+ },
+ {
+  "id": "wr-035",
+  "optionA": "im Gruppenchat alles mitlesen lassen",
+  "optionB": "deine Suchanfragen zeigen",
+  "level": "party"
+ },
+ {
+  "id": "wr-036",
+  "optionA": "eine peinliche Rede halten",
+  "optionB": "einen peinlichen Tanz aufführen",
+  "level": "party"
+ },
+ {
+  "id": "wr-037",
+  "optionA": "ein Jahr lang Single",
+  "optionB": "ein Jahr lang keine Freunde treffen",
+  "level": "party"
+ },
+ {
+  "id": "wr-038",
+  "optionA": "beim Chef-Meeting schluckaufen",
+  "optionB": "beim Chef-Meeting einschlafen",
+  "level": "party"
+ },
+ {
+  "id": "wr-039",
+  "optionA": "dass alle deine Gedanken hören",
+  "optionB": "dass alle deine Träume sehen",
+  "level": "party"
+ },
+ {
+  "id": "wr-040",
+  "optionA": "versehentlich 'Ich liebe dich' sagen",
+  "optionB": "versehentlich 'Mama' zum Lehrer sagen",
+  "level": "party"
+ }
+]

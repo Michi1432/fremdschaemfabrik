@@ -1,0 +1,716 @@
+[
+ {
+  "id": "imp-pizza",
+  "word": "Pizza",
+  "category": "Essen",
+  "hint": "rund",
+  "level": "family"
+ },
+ {
+  "id": "imp-spaghetti",
+  "word": "Spaghetti",
+  "category": "Essen",
+  "hint": "lang",
+  "level": "family"
+ },
+ {
+  "id": "imp-brezel",
+  "word": "Brezel",
+  "category": "Essen",
+  "hint": "verknotet",
+  "level": "family"
+ },
+ {
+  "id": "imp-pommes",
+  "word": "Pommes",
+  "category": "Essen",
+  "hint": "frittiert",
+  "level": "family"
+ },
+ {
+  "id": "imp-doner",
+  "word": "Döner",
+  "category": "Essen",
+  "hint": "Spieß",
+  "level": "family"
+ },
+ {
+  "id": "imp-sushi",
+  "word": "Sushi",
+  "category": "Essen",
+  "hint": "Reis",
+  "level": "family"
+ },
+ {
+  "id": "imp-pfannkuchen",
+  "word": "Pfannkuchen",
+  "category": "Essen",
+  "hint": "flach",
+  "level": "family"
+ },
+ {
+  "id": "imp-bratwurst",
+  "word": "Bratwurst",
+  "category": "Essen",
+  "hint": "Grill",
+  "level": "family"
+ },
+ {
+  "id": "imp-popcorn",
+  "word": "Popcorn",
+  "category": "Essen",
+  "hint": "platzt",
+  "level": "family"
+ },
+ {
+  "id": "imp-eis-am-stiel",
+  "word": "Eis am Stiel",
+  "category": "Essen",
+  "hint": "kalt",
+  "level": "family"
+ },
+ {
+  "id": "imp-schokolade",
+  "word": "Schokolade",
+  "category": "Essen",
+  "hint": "schmilzt",
+  "level": "family"
+ },
+ {
+  "id": "imp-apfelstrudel",
+  "word": "Apfelstrudel",
+  "category": "Essen",
+  "hint": "Teig",
+  "level": "family"
+ },
+ {
+  "id": "imp-gurke",
+  "word": "Gurke",
+  "category": "Essen",
+  "hint": "grün",
+  "level": "family"
+ },
+ {
+  "id": "imp-knoblauch",
+  "word": "Knoblauch",
+  "category": "Essen",
+  "hint": "Geruch",
+  "level": "family"
+ },
+ {
+  "id": "imp-banane",
+  "word": "Banane",
+  "category": "Essen",
+  "hint": "krumm",
+  "level": "family"
+ },
+ {
+  "id": "imp-honig",
+  "word": "Honig",
+  "category": "Essen",
+  "hint": "klebrig",
+  "level": "family"
+ },
+ {
+  "id": "imp-pinguin",
+  "word": "Pinguin",
+  "category": "Tiere",
+  "hint": "watschelt",
+  "level": "family"
+ },
+ {
+  "id": "imp-giraffe",
+  "word": "Giraffe",
+  "category": "Tiere",
+  "hint": "hoch",
+  "level": "family"
+ },
+ {
+  "id": "imp-faultier",
+  "word": "Faultier",
+  "category": "Tiere",
+  "hint": "langsam",
+  "level": "family"
+ },
+ {
+  "id": "imp-krake",
+  "word": "Krake",
+  "category": "Tiere",
+  "hint": "Arme",
+  "level": "family"
+ },
+ {
+  "id": "imp-igel",
+  "word": "Igel",
+  "category": "Tiere",
+  "hint": "Stacheln",
+  "level": "family"
+ },
+ {
+  "id": "imp-papagei",
+  "word": "Papagei",
+  "category": "Tiere",
+  "hint": "bunt",
+  "level": "family"
+ },
+ {
+  "id": "imp-elefant",
+  "word": "Elefant",
+  "category": "Tiere",
+  "hint": "Gedächtnis",
+  "level": "family"
+ },
+ {
+  "id": "imp-kuh",
+  "word": "Kuh",
+  "category": "Tiere",
+  "hint": "Wiese",
+  "level": "family"
+ },
+ {
+  "id": "imp-hai",
+  "word": "Hai",
+  "category": "Tiere",
+  "hint": "Zähne",
+  "level": "family"
+ },
+ {
+  "id": "imp-eule",
+  "word": "Eule",
+  "category": "Tiere",
+  "hint": "Nacht",
+  "level": "family"
+ },
+ {
+  "id": "imp-kanguru",
+  "word": "Känguru",
+  "category": "Tiere",
+  "hint": "Beutel",
+  "level": "family"
+ },
+ {
+  "id": "imp-schnecke",
+  "word": "Schnecke",
+  "category": "Tiere",
+  "hint": "Haus",
+  "level": "family"
+ },
+ {
+  "id": "imp-flamingo",
+  "word": "Flamingo",
+  "category": "Tiere",
+  "hint": "ein Bein",
+  "level": "family"
+ },
+ {
+  "id": "imp-waschbar",
+  "word": "Waschbär",
+  "category": "Tiere",
+  "hint": "Maske",
+  "level": "family"
+ },
+ {
+  "id": "imp-flughafen",
+  "word": "Flughafen",
+  "category": "Orte",
+  "hint": "Koffer",
+  "level": "family"
+ },
+ {
+  "id": "imp-zahnarzt",
+  "word": "Zahnarzt",
+  "category": "Orte",
+  "hint": "Stuhl",
+  "level": "family"
+ },
+ {
+  "id": "imp-schwimmbad",
+  "word": "Schwimmbad",
+  "category": "Orte",
+  "hint": "nass",
+  "level": "family"
+ },
+ {
+  "id": "imp-kino",
+  "word": "Kino",
+  "category": "Orte",
+  "hint": "dunkel",
+  "level": "family"
+ },
+ {
+  "id": "imp-bibliothek",
+  "word": "Bibliothek",
+  "category": "Orte",
+  "hint": "leise",
+  "level": "family"
+ },
+ {
+  "id": "imp-supermarkt",
+  "word": "Supermarkt",
+  "category": "Orte",
+  "hint": "Kasse",
+  "level": "family"
+ },
+ {
+  "id": "imp-campingplatz",
+  "word": "Campingplatz",
+  "category": "Orte",
+  "hint": "Zelt",
+  "level": "family"
+ },
+ {
+  "id": "imp-bahnhof",
+  "word": "Bahnhof",
+  "category": "Orte",
+  "hint": "Gleis",
+  "level": "family"
+ },
+ {
+  "id": "imp-zoo",
+  "word": "Zoo",
+  "category": "Orte",
+  "hint": "Gehege",
+  "level": "family"
+ },
+ {
+  "id": "imp-friseur",
+  "word": "Friseur",
+  "category": "Orte",
+  "hint": "Schere",
+  "level": "family"
+ },
+ {
+  "id": "imp-spielplatz",
+  "word": "Spielplatz",
+  "category": "Orte",
+  "hint": "Rutsche",
+  "level": "family"
+ },
+ {
+  "id": "imp-weihnachtsmarkt",
+  "word": "Weihnachtsmarkt",
+  "category": "Orte",
+  "hint": "Bude",
+  "level": "family"
+ },
+ {
+  "id": "imp-backerei",
+  "word": "Bäckerei",
+  "category": "Orte",
+  "hint": "früh",
+  "level": "family"
+ },
+ {
+  "id": "imp-freizeitpark",
+  "word": "Freizeitpark",
+  "category": "Orte",
+  "hint": "Schlange",
+  "level": "family"
+ },
+ {
+  "id": "imp-regenschirm",
+  "word": "Regenschirm",
+  "category": "Gegenstände",
+  "hint": "aufklappen",
+  "level": "family"
+ },
+ {
+  "id": "imp-zahnburste",
+  "word": "Zahnbürste",
+  "category": "Gegenstände",
+  "hint": "morgens",
+  "level": "family"
+ },
+ {
+  "id": "imp-fernbedienung",
+  "word": "Fernbedienung",
+  "category": "Gegenstände",
+  "hint": "Sofa",
+  "level": "family"
+ },
+ {
+  "id": "imp-taschenlampe",
+  "word": "Taschenlampe",
+  "category": "Gegenstände",
+  "hint": "Licht",
+  "level": "family"
+ },
+ {
+  "id": "imp-wecker",
+  "word": "Wecker",
+  "category": "Gegenstände",
+  "hint": "nervig",
+  "level": "family"
+ },
+ {
+  "id": "imp-kopfhorer",
+  "word": "Kopfhörer",
+  "category": "Gegenstände",
+  "hint": "Ohren",
+  "level": "family"
+ },
+ {
+  "id": "imp-schlussel",
+  "word": "Schlüssel",
+  "category": "Gegenstände",
+  "hint": "Tür",
+  "level": "family"
+ },
+ {
+  "id": "imp-staubsauger",
+  "word": "Staubsauger",
+  "category": "Gegenstände",
+  "hint": "laut",
+  "level": "family"
+ },
+ {
+  "id": "imp-kerze",
+  "word": "Kerze",
+  "category": "Gegenstände",
+  "hint": "Flamme",
+  "level": "family"
+ },
+ {
+  "id": "imp-spiegel",
+  "word": "Spiegel",
+  "category": "Gegenstände",
+  "hint": "Gesicht",
+  "level": "family"
+ },
+ {
+  "id": "imp-socke",
+  "word": "Socke",
+  "category": "Gegenstände",
+  "hint": "Paar",
+  "level": "family"
+ },
+ {
+  "id": "imp-toaster",
+  "word": "Toaster",
+  "category": "Gegenstände",
+  "hint": "springt",
+  "level": "family"
+ },
+ {
+  "id": "imp-luftballon",
+  "word": "Luftballon",
+  "category": "Gegenstände",
+  "hint": "Luft",
+  "level": "family"
+ },
+ {
+  "id": "imp-kuhlschrank",
+  "word": "Kühlschrank",
+  "category": "Gegenstände",
+  "hint": "Licht",
+  "level": "family"
+ },
+ {
+  "id": "imp-feuerwehr",
+  "word": "Feuerwehr",
+  "category": "Berufe",
+  "hint": "Leiter",
+  "level": "family"
+ },
+ {
+  "id": "imp-pilot",
+  "word": "Pilot",
+  "category": "Berufe",
+  "hint": "Wolken",
+  "level": "family"
+ },
+ {
+  "id": "imp-koch",
+  "word": "Koch",
+  "category": "Berufe",
+  "hint": "Mütze",
+  "level": "family"
+ },
+ {
+  "id": "imp-lehrer",
+  "word": "Lehrer",
+  "category": "Berufe",
+  "hint": "Tafel",
+  "level": "family"
+ },
+ {
+  "id": "imp-gartner",
+  "word": "Gärtner",
+  "category": "Berufe",
+  "hint": "Erde",
+  "level": "family"
+ },
+ {
+  "id": "imp-astronaut",
+  "word": "Astronaut",
+  "category": "Berufe",
+  "hint": "schwerelos",
+  "level": "family"
+ },
+ {
+  "id": "imp-postbote",
+  "word": "Postbote",
+  "category": "Berufe",
+  "hint": "Briefe",
+  "level": "family"
+ },
+ {
+  "id": "imp-zauberer",
+  "word": "Zauberer",
+  "category": "Berufe",
+  "hint": "Hut",
+  "level": "family"
+ },
+ {
+  "id": "imp-bauarbeiter",
+  "word": "Bauarbeiter",
+  "category": "Berufe",
+  "hint": "Helm",
+  "level": "family"
+ },
+ {
+  "id": "imp-tierarzt",
+  "word": "Tierarzt",
+  "category": "Berufe",
+  "hint": "Pfote",
+  "level": "family"
+ },
+ {
+  "id": "imp-dj",
+  "word": "DJ",
+  "category": "Berufe",
+  "hint": "Musik",
+  "level": "family"
+ },
+ {
+  "id": "imp-detektiv",
+  "word": "Detektiv",
+  "category": "Berufe",
+  "hint": "Lupe",
+  "level": "family"
+ },
+ {
+  "id": "imp-fussball",
+  "word": "Fußball",
+  "category": "Freizeit",
+  "hint": "Tor",
+  "level": "family"
+ },
+ {
+  "id": "imp-schach",
+  "word": "Schach",
+  "category": "Freizeit",
+  "hint": "König",
+  "level": "family"
+ },
+ {
+  "id": "imp-karaoke",
+  "word": "Karaoke",
+  "category": "Freizeit",
+  "hint": "Mikrofon",
+  "level": "family"
+ },
+ {
+  "id": "imp-zelten",
+  "word": "Zelten",
+  "category": "Freizeit",
+  "hint": "Schlafsack",
+  "level": "family"
+ },
+ {
+  "id": "imp-skifahren",
+  "word": "Skifahren",
+  "category": "Freizeit",
+  "hint": "Piste",
+  "level": "family"
+ },
+ {
+  "id": "imp-bowling",
+  "word": "Bowling",
+  "category": "Freizeit",
+  "hint": "Kegel",
+  "level": "family"
+ },
+ {
+  "id": "imp-angeln",
+  "word": "Angeln",
+  "category": "Freizeit",
+  "hint": "Geduld",
+  "level": "family"
+ },
+ {
+  "id": "imp-puzzle",
+  "word": "Puzzle",
+  "category": "Freizeit",
+  "hint": "Teile",
+  "level": "family"
+ },
+ {
+  "id": "imp-trampolin",
+  "word": "Trampolin",
+  "category": "Freizeit",
+  "hint": "hüpfen",
+  "level": "family"
+ },
+ {
+  "id": "imp-minigolf",
+  "word": "Minigolf",
+  "category": "Freizeit",
+  "hint": "Schläger",
+  "level": "family"
+ },
+ {
+  "id": "imp-achterbahn",
+  "word": "Achterbahn",
+  "category": "Freizeit",
+  "hint": "Looping",
+  "level": "family"
+ },
+ {
+  "id": "imp-yoga",
+  "word": "Yoga",
+  "category": "Freizeit",
+  "hint": "Matte",
+  "level": "family"
+ },
+ {
+  "id": "imp-montagmorgen",
+  "word": "Montagmorgen",
+  "category": "Alltag",
+  "hint": "müde",
+  "level": "party"
+ },
+ {
+  "id": "imp-stau",
+  "word": "Stau",
+  "category": "Alltag",
+  "hint": "warten",
+  "level": "family"
+ },
+ {
+  "id": "imp-geburtstag",
+  "word": "Geburtstag",
+  "category": "Alltag",
+  "hint": "Kerzen",
+  "level": "family"
+ },
+ {
+  "id": "imp-umzug",
+  "word": "Umzug",
+  "category": "Alltag",
+  "hint": "Kartons",
+  "level": "family"
+ },
+ {
+  "id": "imp-hausaufgaben",
+  "word": "Hausaufgaben",
+  "category": "Alltag",
+  "hint": "Heft",
+  "level": "family"
+ },
+ {
+  "id": "imp-wasche-waschen",
+  "word": "Wäsche waschen",
+  "category": "Alltag",
+  "hint": "Trommel",
+  "level": "family"
+ },
+ {
+  "id": "imp-zahneputzen",
+  "word": "Zähneputzen",
+  "category": "Alltag",
+  "hint": "Schaum",
+  "level": "family"
+ },
+ {
+  "id": "imp-einkaufsliste",
+  "word": "Einkaufsliste",
+  "category": "Alltag",
+  "hint": "Zettel",
+  "level": "family"
+ },
+ {
+  "id": "imp-gruppenchat",
+  "word": "Gruppenchat",
+  "category": "Alltag",
+  "hint": "Benachrichtigung",
+  "level": "family"
+ },
+ {
+  "id": "imp-mittagsschlaf",
+  "word": "Mittagsschlaf",
+  "category": "Alltag",
+  "hint": "Sofa",
+  "level": "family"
+ },
+ {
+  "id": "imp-akku-leer",
+  "word": "Akku leer",
+  "category": "Alltag",
+  "hint": "Prozent",
+  "level": "family"
+ },
+ {
+  "id": "imp-verschlafen",
+  "word": "Verschlafen",
+  "category": "Alltag",
+  "hint": "Wecker",
+  "level": "family"
+ },
+ {
+  "id": "imp-peinliche-rede",
+  "word": "Peinliche Rede",
+  "category": "Party",
+  "hint": "Mikrofon",
+  "level": "party"
+ },
+ {
+  "id": "imp-tanzflache",
+  "word": "Tanzfläche",
+  "category": "Party",
+  "hint": "Licht",
+  "level": "family"
+ },
+ {
+  "id": "imp-polonaise",
+  "word": "Polonaise",
+  "category": "Party",
+  "hint": "Schlange",
+  "level": "family"
+ },
+ {
+  "id": "imp-verkleidung",
+  "word": "Verkleidung",
+  "category": "Party",
+  "hint": "Kostüm",
+  "level": "family"
+ },
+ {
+  "id": "imp-konfetti",
+  "word": "Konfetti",
+  "category": "Party",
+  "hint": "überall",
+  "level": "family"
+ },
+ {
+  "id": "imp-luftschlange",
+  "word": "Luftschlange",
+  "category": "Party",
+  "hint": "Papier",
+  "level": "family"
+ },
+ {
+  "id": "imp-playlist-streit",
+  "word": "Playlist-Streit",
+  "category": "Party",
+  "hint": "Musik",
+  "level": "party"
+ },
+ {
+  "id": "imp-aufraumen-danach",
+  "word": "Aufräumen danach",
+  "category": "Party",
+  "hint": "Müll",
+  "level": "party"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "q100-kennenlernen-01",
+  "text": "Was war dein erster Berufswunsch?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-02",
+  "text": "Welches Essen erinnert dich an deine Kindheit?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-03",
+  "text": "Welche drei Dinge würdest du auf eine einsame Insel mitnehmen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-04",
+  "text": "Was ist dein liebstes Reiseziel bisher?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-05",
+  "text": "Welches Hobby würdest du gern anfangen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-06",
+  "text": "Was machst du an einem perfekten Sonntag?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-07",
+  "text": "Welches Buch oder welchen Film würdest du allen empfehlen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-08",
+  "text": "Was ist dein Lieblingsgeräusch?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-09",
+  "text": "Bist du eher Frühaufsteher oder Nachteule?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-10",
+  "text": "Welches Talent hättest du gern?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-11",
+  "text": "Was war das beste Geschenk, das du je bekommen hast?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-12",
+  "text": "Welche Jahreszeit passt am besten zu dir?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-13",
+  "text": "Was ist deine liebste Kindheitserinnerung?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-14",
+  "text": "Welche Sprache würdest du gern sprechen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-15",
+  "text": "Was war dein Lieblingsfach in der Schule?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-16",
+  "text": "Welches Tier passt am besten zu dir?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-17",
+  "text": "Was ist dein Lieblingsessen zum Selbermachen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-18",
+  "text": "Welchen Ort möchtest du unbedingt noch sehen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-19",
+  "text": "Welche App benutzt du am meisten?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-20",
+  "text": "Wofür gibst du gern Geld aus?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-21",
+  "text": "Was bringt dich zuverlässig zum Lachen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-22",
+  "text": "Welches Lied läuft bei dir gerade rauf und runter?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-23",
+  "text": "Was ist deine liebste Tradition?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-24",
+  "text": "Welche Serie hast du zuletzt durchgeschaut?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-25",
+  "text": "Was würdest du mit einem freien Tag pro Woche mehr anfangen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-26",
+  "text": "Kaffee, Tee oder keins von beidem?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-27",
+  "text": "Was ist dein Lieblingsspiel?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-28",
+  "text": "Welche berühmte Person würdest du gern treffen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-29",
+  "text": "Was kannst du richtig gut kochen?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-30",
+  "text": "Stadt oder Land – wo würdest du lieber leben?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-31",
+  "text": "Was war dein erstes Haustier oder Wunsch-Haustier?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-32",
+  "text": "Welches Wort benutzt du viel zu oft?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-33",
+  "text": "Was sammelst du oder hast du mal gesammelt?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-kennenlernen-34",
+  "text": "Wie sieht dein Traumhaus aus?",
+  "category": "Kennenlernen",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-01",
+  "text": "Was ist das Seltsamste, das du je gegessen hast?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-02",
+  "text": "Welche peinliche Angewohnheit hast du?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-03",
+  "text": "Was war dein schlimmster Modefehler?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-04",
+  "text": "Welche Ausrede hast du zuletzt benutzt?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-05",
+  "text": "Was würdest du tun, wenn du einen Tag unsichtbar wärst?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-06",
+  "text": "Welches Tier wäre der schlimmste Mitbewohner?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-07",
+  "text": "Was ist dein absurdester Lieblingssnack?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-08",
+  "text": "Welchen Film kannst du mitsprechen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-09",
+  "text": "Was war das Lustigste, das dir im Urlaub passiert ist?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-10",
+  "text": "Welche Superkraft wäre völlig nutzlos?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-11",
+  "text": "Mit welchem Gegenstand würdest du dich vergleichen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-12",
+  "text": "Was würde in deinem Leben-als-Film der Titel sein?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-13",
+  "text": "Welchen Song würdest du beim Karaoke nie singen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-14",
+  "text": "Was ist dein bester schlechter Witz?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-15",
+  "text": "Welche Regel würdest du als Bürgermeister sofort einführen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-16",
+  "text": "Was ist die verrückteste Sache auf deiner To-do-Liste?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-17",
+  "text": "Wie würde deine Familie dich in drei Worten beschreiben?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-18",
+  "text": "Was hast du als Kind Seltsames gesammelt?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-19",
+  "text": "Welches Geräusch kannst du am besten nachmachen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-20",
+  "text": "Welcher Gegenstand bei dir zu Hause hat einen Namen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-21",
+  "text": "Was war dein peinlichster Versprecher?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-22",
+  "text": "Was würdest du in einem Kostümladen zuerst anprobieren?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-23",
+  "text": "Welche Zeichentrickfigur wärst du?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-24",
+  "text": "Welches Gericht kannst du überhaupt nicht kochen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-25",
+  "text": "Was ist die seltsamste Frage, die dir je gestellt wurde?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-26",
+  "text": "Welches Tier würdest du gern für einen Tag sein?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-27",
+  "text": "Was ist dein Partytrick?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-28",
+  "text": "Welche Sportart wäre lustiger mit Tieren?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-29",
+  "text": "Was ist das Dümmste, worüber du dich je gestritten hast?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-30",
+  "text": "Welchen Spitznamen hattest du mal?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-31",
+  "text": "Was würdest du auf ein T-Shirt drucken lassen?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-32",
+  "text": "Welche Erfindung fehlt der Welt noch?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-lustig-33",
+  "text": "Was ist das Erste, was du mit einem Lottogewinn kaufen würdest?",
+  "category": "Lustig",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-01",
+  "text": "Worauf bist du in deinem Leben besonders stolz?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-02",
+  "text": "Was hast du in letzter Zeit über dich gelernt?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-03",
+  "text": "Welcher Rat hat dir am meisten geholfen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-04",
+  "text": "Wofür bist du heute dankbar?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-05",
+  "text": "Was würdest du deinem jüngeren Ich sagen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-06",
+  "text": "Was bedeutet für dich ein guter Freund?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-07",
+  "text": "Wann hast du dich zuletzt richtig mutig gefühlt?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-08",
+  "text": "Was möchtest du in fünf Jahren erreicht haben?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-09",
+  "text": "Welche Eigenschaft schätzt du an anderen am meisten?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-10",
+  "text": "Was hat dich in letzter Zeit überrascht?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-11",
+  "text": "Welcher Moment hat dein Leben verändert?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-12",
+  "text": "Wobei vergisst du die Zeit?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-13",
+  "text": "Was möchtest du unbedingt noch lernen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-14",
+  "text": "Welche Entscheidung würdest du heute anders treffen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-15",
+  "text": "Was macht für dich ein Zuhause aus?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-16",
+  "text": "Wer hat dich am meisten geprägt?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-17",
+  "text": "Was gibt dir an schlechten Tagen Kraft?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-18",
+  "text": "Welche Gewohnheit hat dein Leben verbessert?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-19",
+  "text": "Worüber könntest du stundenlang reden?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-20",
+  "text": "Was würdest du tun, wenn Geld keine Rolle spielte?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-21",
+  "text": "Welche Erinnerung möchtest du nie vergessen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-22",
+  "text": "Was bedeutet Erfolg für dich?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-23",
+  "text": "Wann warst du zuletzt richtig stolz auf jemand anderen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-24",
+  "text": "Was möchtest du der Welt hinterlassen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-25",
+  "text": "Welches Kompliment hat dich besonders gefreut?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-26",
+  "text": "Was hat dich zuletzt zum Nachdenken gebracht?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-27",
+  "text": "Wovon träumst du heimlich?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-28",
+  "text": "Was ist dir in einer Freundschaft am wichtigsten?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-29",
+  "text": "Wie sieht für dich ein perfekter Tag aus?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-30",
+  "text": "Welche Frage würdest du dir selbst gern stellen?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-31",
+  "text": "Was möchtest du öfter tun?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-32",
+  "text": "Was war der schönste Moment dieses Jahres?",
+  "category": "Tiefgang",
+  "level": "family"
+ },
+ {
+  "id": "q100-tiefgang-33",
+  "text": "Wem möchtest du schon lange Danke sagen?",
+  "category": "Tiefgang",
+  "level": "family"
+ }
+]

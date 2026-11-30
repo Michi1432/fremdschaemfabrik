@@ -1,0 +1,290 @@
+[
+ {
+  "id": "truth-001",
+  "kind": "truth",
+  "text": "Was war dein peinlichster Moment in der Schule?",
+  "level": "family"
+ },
+ {
+  "id": "truth-002",
+  "kind": "truth",
+  "text": "Welches Essen magst du gar nicht, obwohl alle es lieben?",
+  "level": "family"
+ },
+ {
+  "id": "truth-003",
+  "kind": "truth",
+  "text": "Was war dein lustigster Traum?",
+  "level": "family"
+ },
+ {
+  "id": "truth-004",
+  "kind": "truth",
+  "text": "Wen hier würdest du auf eine einsame Insel mitnehmen?",
+  "level": "family"
+ },
+ {
+  "id": "truth-005",
+  "kind": "truth",
+  "text": "Was ist dein heimliches Talent?",
+  "level": "family"
+ },
+ {
+  "id": "truth-006",
+  "kind": "truth",
+  "text": "Welche Superkraft hättest du gern und warum?",
+  "level": "family"
+ },
+ {
+  "id": "truth-007",
+  "kind": "truth",
+  "text": "Was war das Dümmste, das du je gekauft hast?",
+  "level": "family"
+ },
+ {
+  "id": "truth-008",
+  "kind": "truth",
+  "text": "Welches Lied hörst du heimlich in Dauerschleife?",
+  "level": "family"
+ },
+ {
+  "id": "truth-009",
+  "kind": "truth",
+  "text": "Hast du schon mal so getan, als wärst du krank?",
+  "level": "family"
+ },
+ {
+  "id": "truth-010",
+  "kind": "truth",
+  "text": "Was hast du als Kind geglaubt, das völlig falsch war?",
+  "level": "family"
+ },
+ {
+  "id": "truth-011",
+  "kind": "truth",
+  "text": "Was ist die seltsamste Angewohnheit, die du hast?",
+  "level": "family"
+ },
+ {
+  "id": "truth-012",
+  "kind": "truth",
+  "text": "Wofür hast du dich zuletzt so richtig geschämt?",
+  "level": "family"
+ },
+ {
+  "id": "truth-013",
+  "kind": "truth",
+  "text": "Welche App würdest du nie löschen?",
+  "level": "family"
+ },
+ {
+  "id": "truth-014",
+  "kind": "truth",
+  "text": "Was war dein schlimmster Haarschnitt?",
+  "level": "family"
+ },
+ {
+  "id": "truth-015",
+  "kind": "truth",
+  "text": "Mit welcher Zeichentrickfigur kannst du dich identifizieren?",
+  "level": "family"
+ },
+ {
+  "id": "truth-016",
+  "kind": "truth",
+  "text": "Was war die beste Ausrede, die du je benutzt hast?",
+  "level": "family"
+ },
+ {
+  "id": "truth-017",
+  "kind": "truth",
+  "text": "Was ist das Peinlichste in deinem Fotoalbum?",
+  "level": "party"
+ },
+ {
+  "id": "truth-018",
+  "kind": "truth",
+  "text": "Wem hier hast du zuletzt eine Nachricht nicht beantwortet – und warum?",
+  "level": "party"
+ },
+ {
+  "id": "truth-019",
+  "kind": "truth",
+  "text": "Was war dein schlimmstes Date?",
+  "level": "party"
+ },
+ {
+  "id": "truth-020",
+  "kind": "truth",
+  "text": "Welche Lüge erzählst du am häufigsten?",
+  "level": "party"
+ },
+ {
+  "id": "truth-021",
+  "kind": "truth",
+  "text": "Wen hier würdest du um Rat bei Liebeskummer fragen?",
+  "level": "party"
+ },
+ {
+  "id": "truth-022",
+  "kind": "truth",
+  "text": "Was war dein peinlichster Moment auf einer Party?",
+  "level": "party"
+ },
+ {
+  "id": "truth-023",
+  "kind": "truth",
+  "text": "Welche Nachricht bereust du am meisten?",
+  "level": "party"
+ },
+ {
+  "id": "truth-024",
+  "kind": "truth",
+  "text": "Was googelst du heimlich?",
+  "level": "party"
+ },
+ {
+  "id": "dare-001",
+  "kind": "dare",
+  "text": "Mach 10 Hampelmänner und zähle dabei laut rückwärts.",
+  "level": "family"
+ },
+ {
+  "id": "dare-002",
+  "kind": "dare",
+  "text": "Sprich die nächsten zwei Runden nur mit Roboterstimme.",
+  "level": "family"
+ },
+ {
+  "id": "dare-003",
+  "kind": "dare",
+  "text": "Imitiere ein Tier deiner Wahl, bis jemand es errät.",
+  "level": "family"
+ },
+ {
+  "id": "dare-004",
+  "kind": "dare",
+  "text": "Erzähle einen Witz – wenn niemand lacht, gleich noch einen.",
+  "level": "family"
+ },
+ {
+  "id": "dare-005",
+  "kind": "dare",
+  "text": "Tanze 20 Sekunden ohne Musik.",
+  "level": "family"
+ },
+ {
+  "id": "dare-006",
+  "kind": "dare",
+  "text": "Sing den Refrain eines Kinderlieds wie ein Opernstar.",
+  "level": "family"
+ },
+ {
+  "id": "dare-007",
+  "kind": "dare",
+  "text": "Balanciere ein Buch auf dem Kopf für 30 Sekunden.",
+  "level": "family"
+ },
+ {
+  "id": "dare-008",
+  "kind": "dare",
+  "text": "Sag das Alphabet rückwärts – so weit du kommst.",
+  "level": "family"
+ },
+ {
+  "id": "dare-009",
+  "kind": "dare",
+  "text": "Mach ein Kompliment an jede Person in der Runde.",
+  "level": "family"
+ },
+ {
+  "id": "dare-010",
+  "kind": "dare",
+  "text": "Spiele eine Szene aus einem Film nach, die anderen raten.",
+  "level": "family"
+ },
+ {
+  "id": "dare-011",
+  "kind": "dare",
+  "text": "Sprich bis zu deinem nächsten Zug nur in Reimen.",
+  "level": "family"
+ },
+ {
+  "id": "dare-012",
+  "kind": "dare",
+  "text": "Mach eine Wettervorhersage für das Wohnzimmer.",
+  "level": "family"
+ },
+ {
+  "id": "dare-013",
+  "kind": "dare",
+  "text": "Zeichne mit geschlossenen Augen ein Porträt deiner linken Nachbarin bzw. deines linken Nachbarn.",
+  "level": "family"
+ },
+ {
+  "id": "dare-014",
+  "kind": "dare",
+  "text": "Erfinde einen Werbespot für das nächstbeste Objekt im Raum.",
+  "level": "family"
+ },
+ {
+  "id": "dare-015",
+  "kind": "dare",
+  "text": "Lass die Gruppe dir eine neue Frisur mit den Händen machen.",
+  "level": "family"
+ },
+ {
+  "id": "dare-016",
+  "kind": "dare",
+  "text": "Halte eine 30-Sekunden-Rede über Socken.",
+  "level": "family"
+ },
+ {
+  "id": "dare-017",
+  "kind": "dare",
+  "text": "Lies deine letzte gesendete Nachricht laut vor.",
+  "level": "party"
+ },
+ {
+  "id": "dare-018",
+  "kind": "dare",
+  "text": "Zeig das dritte Foto in deiner Galerie.",
+  "level": "party"
+ },
+ {
+  "id": "dare-019",
+  "kind": "dare",
+  "text": "Lass die Gruppe deinen nächsten Status schreiben (du darfst ablehnen).",
+  "level": "party"
+ },
+ {
+  "id": "dare-020",
+  "kind": "dare",
+  "text": "Mach deine beste Liebeserklärung an ein Kissen.",
+  "level": "party"
+ },
+ {
+  "id": "dare-021",
+  "kind": "dare",
+  "text": "Ruf eine Person deiner Wahl an und sing ihr ‚Happy Birthday‘.",
+  "level": "party"
+ },
+ {
+  "id": "dare-022",
+  "kind": "dare",
+  "text": "Imitiere eine Person aus der Runde, bis sie erraten wird.",
+  "level": "party"
+ },
+ {
+  "id": "dare-023",
+  "kind": "dare",
+  "text": "Erzähle eine peinliche Geschichte in nur drei Sätzen.",
+  "level": "party"
+ },
+ {
+  "id": "dare-024",
+  "kind": "dare",
+  "text": "Lass die Gruppe ein Emoji wählen, das du eine Runde lang als Gesichtsausdruck trägst.",
+  "level": "party"
+ }
+]

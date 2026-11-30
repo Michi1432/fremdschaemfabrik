@@ -1,0 +1,746 @@
+[
+ {
+  "id": "tab-pizza",
+  "term": "Pizza",
+  "forbidden": [
+   "Italien",
+   "Käse",
+   "Teig",
+   "Tomate",
+   "rund"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-fahrrad",
+  "term": "Fahrrad",
+  "forbidden": [
+   "Rad",
+   "treten",
+   "Pedal",
+   "Lenker",
+   "Helm"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-zahnarzt",
+  "term": "Zahnarzt",
+  "forbidden": [
+   "Zähne",
+   "Bohrer",
+   "Praxis",
+   "Loch",
+   "Schmerz"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-weihnachten",
+  "term": "Weihnachten",
+  "forbidden": [
+   "Dezember",
+   "Geschenke",
+   "Baum",
+   "Fest",
+   "Christkind"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-regenschirm",
+  "term": "Regenschirm",
+  "forbidden": [
+   "Regen",
+   "nass",
+   "aufspannen",
+   "Wetter",
+   "Schutz"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-fussball",
+  "term": "Fußball",
+  "forbidden": [
+   "Tor",
+   "Ball",
+   "Spiel",
+   "Mannschaft",
+   "kicken"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-kuhlschrank",
+  "term": "Kühlschrank",
+  "forbidden": [
+   "kalt",
+   "Küche",
+   "Lebensmittel",
+   "Tür",
+   "Strom"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-pinguin",
+  "term": "Pinguin",
+  "forbidden": [
+   "Vogel",
+   "Eis",
+   "schwarz",
+   "weiß",
+   "watscheln"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-flughafen",
+  "term": "Flughafen",
+  "forbidden": [
+   "Flugzeug",
+   "fliegen",
+   "Koffer",
+   "Urlaub",
+   "Start"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-geburtstag",
+  "term": "Geburtstag",
+  "forbidden": [
+   "Kuchen",
+   "Kerzen",
+   "Geschenk",
+   "Jahr",
+   "feiern"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-zahnburste",
+  "term": "Zahnbürste",
+  "forbidden": [
+   "Zähne",
+   "putzen",
+   "Paste",
+   "Bad",
+   "morgens"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-kino",
+  "term": "Kino",
+  "forbidden": [
+   "Film",
+   "Popcorn",
+   "Leinwand",
+   "Ticket",
+   "dunkel"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-schneemann",
+  "term": "Schneemann",
+  "forbidden": [
+   "Schnee",
+   "Karotte",
+   "Winter",
+   "bauen",
+   "Nase"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-handy",
+  "term": "Handy",
+  "forbidden": [
+   "Telefon",
+   "anrufen",
+   "Smartphone",
+   "Akku",
+   "Display"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-bibliothek",
+  "term": "Bibliothek",
+  "forbidden": [
+   "Bücher",
+   "leihen",
+   "leise",
+   "lesen",
+   "Regal"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-vampir",
+  "term": "Vampir",
+  "forbidden": [
+   "Blut",
+   "Zähne",
+   "Nacht",
+   "Dracula",
+   "beißen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-kaffee",
+  "term": "Kaffee",
+  "forbidden": [
+   "Bohne",
+   "Tasse",
+   "trinken",
+   "morgens",
+   "wach"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-schwimmbad",
+  "term": "Schwimmbad",
+  "forbidden": [
+   "Wasser",
+   "schwimmen",
+   "Becken",
+   "Bademeister",
+   "Rutsche"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-gitarre",
+  "term": "Gitarre",
+  "forbidden": [
+   "Saiten",
+   "Instrument",
+   "spielen",
+   "Musik",
+   "Akkord"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-feuerwehr",
+  "term": "Feuerwehr",
+  "forbidden": [
+   "Feuer",
+   "löschen",
+   "Brand",
+   "rot",
+   "Sirene"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-hochzeit",
+  "term": "Hochzeit",
+  "forbidden": [
+   "heiraten",
+   "Braut",
+   "Ring",
+   "Kirche",
+   "Kleid"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-astronaut",
+  "term": "Astronaut",
+  "forbidden": [
+   "Weltraum",
+   "Rakete",
+   "Mond",
+   "All",
+   "Anzug"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-brille",
+  "term": "Brille",
+  "forbidden": [
+   "Augen",
+   "sehen",
+   "Gläser",
+   "Nase",
+   "Optiker"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-zelt",
+  "term": "Zelt",
+  "forbidden": [
+   "Camping",
+   "schlafen",
+   "Hering",
+   "draußen",
+   "aufbauen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-backer",
+  "term": "Bäcker",
+  "forbidden": [
+   "Brot",
+   "Brötchen",
+   "backen",
+   "früh",
+   "Mehl"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-achterbahn",
+  "term": "Achterbahn",
+  "forbidden": [
+   "Freizeitpark",
+   "Looping",
+   "schnell",
+   "fahren",
+   "schreien"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-wecker",
+  "term": "Wecker",
+  "forbidden": [
+   "Uhr",
+   "klingeln",
+   "aufstehen",
+   "morgens",
+   "Zeit"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-elefant",
+  "term": "Elefant",
+  "forbidden": [
+   "Rüssel",
+   "groß",
+   "grau",
+   "Afrika",
+   "Stoßzahn"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-detektiv",
+  "term": "Detektiv",
+  "forbidden": [
+   "Fall",
+   "Lupe",
+   "ermitteln",
+   "Verbrecher",
+   "Sherlock"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-kissen",
+  "term": "Kissen",
+  "forbidden": [
+   "Bett",
+   "Kopf",
+   "schlafen",
+   "weich",
+   "Bezug"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-zauberer",
+  "term": "Zauberer",
+  "forbidden": [
+   "Zauberstab",
+   "Hut",
+   "Trick",
+   "Magie",
+   "Kaninchen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-supermarkt",
+  "term": "Supermarkt",
+  "forbidden": [
+   "einkaufen",
+   "Kasse",
+   "Einkaufswagen",
+   "Lebensmittel",
+   "Regal"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-leuchtturm",
+  "term": "Leuchtturm",
+  "forbidden": [
+   "Licht",
+   "Meer",
+   "Schiff",
+   "Küste",
+   "Turm"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-staubsauger",
+  "term": "Staubsauger",
+  "forbidden": [
+   "Staub",
+   "saugen",
+   "putzen",
+   "Boden",
+   "laut"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-pirat",
+  "term": "Pirat",
+  "forbidden": [
+   "Schiff",
+   "Schatz",
+   "Augenklappe",
+   "Meer",
+   "Kapitän"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-hangematte",
+  "term": "Hängematte",
+  "forbidden": [
+   "schaukeln",
+   "liegen",
+   "Garten",
+   "Netz",
+   "entspannen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-sonnenbrand",
+  "term": "Sonnenbrand",
+  "forbidden": [
+   "Sonne",
+   "Haut",
+   "rot",
+   "Creme",
+   "Strand"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-fernbedienung",
+  "term": "Fernbedienung",
+  "forbidden": [
+   "Fernseher",
+   "Knopf",
+   "Sofa",
+   "Programm",
+   "umschalten"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-kanguru",
+  "term": "Känguru",
+  "forbidden": [
+   "Australien",
+   "springen",
+   "Beutel",
+   "Tier",
+   "hüpfen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-karaoke",
+  "term": "Karaoke",
+  "forbidden": [
+   "singen",
+   "Mikrofon",
+   "Lied",
+   "Text",
+   "Bühne"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-dinosaurier",
+  "term": "Dinosaurier",
+  "forbidden": [
+   "ausgestorben",
+   "T-Rex",
+   "groß",
+   "Urzeit",
+   "Fossil"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-waschmaschine",
+  "term": "Waschmaschine",
+  "forbidden": [
+   "Wäsche",
+   "waschen",
+   "Trommel",
+   "schleudern",
+   "Kleidung"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-picknick",
+  "term": "Picknick",
+  "forbidden": [
+   "Decke",
+   "Korb",
+   "draußen",
+   "essen",
+   "Park"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-rakete",
+  "term": "Rakete",
+  "forbidden": [
+   "Weltraum",
+   "fliegen",
+   "Start",
+   "Countdown",
+   "Feuer"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-bergsteigen",
+  "term": "Bergsteigen",
+  "forbidden": [
+   "Berg",
+   "klettern",
+   "Gipfel",
+   "Seil",
+   "hoch"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-spiegel",
+  "term": "Spiegel",
+  "forbidden": [
+   "Glas",
+   "sehen",
+   "Bild",
+   "Bad",
+   "reflektieren"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-schnecke",
+  "term": "Schnecke",
+  "forbidden": [
+   "langsam",
+   "Haus",
+   "Schleim",
+   "Fühler",
+   "kriechen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-hausaufgaben",
+  "term": "Hausaufgaben",
+  "forbidden": [
+   "Schule",
+   "Lehrer",
+   "Heft",
+   "machen",
+   "nachmittags"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-toaster",
+  "term": "Toaster",
+  "forbidden": [
+   "Brot",
+   "Toast",
+   "Küche",
+   "heiß",
+   "springen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-gespenst",
+  "term": "Gespenst",
+  "forbidden": [
+   "Geist",
+   "Laken",
+   "spuken",
+   "Buh",
+   "Nacht"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-marathon",
+  "term": "Marathon",
+  "forbidden": [
+   "laufen",
+   "Kilometer",
+   "Rennen",
+   "lang",
+   "Ziel"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-schokolade",
+  "term": "Schokolade",
+  "forbidden": [
+   "süß",
+   "Kakao",
+   "braun",
+   "Tafel",
+   "naschen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-klassenfahrt",
+  "term": "Klassenfahrt",
+  "forbidden": [
+   "Schule",
+   "Reise",
+   "Lehrer",
+   "Jugendherberge",
+   "Klasse"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-seifenblase",
+  "term": "Seifenblase",
+  "forbidden": [
+   "Seife",
+   "pusten",
+   "platzen",
+   "rund",
+   "schillern"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-tiefsee",
+  "term": "Tiefsee",
+  "forbidden": [
+   "Meer",
+   "tief",
+   "dunkel",
+   "Fisch",
+   "Wasser"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-flohmarkt",
+  "term": "Flohmarkt",
+  "forbidden": [
+   "gebraucht",
+   "verkaufen",
+   "Stand",
+   "kaufen",
+   "Trödel"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-gewitter",
+  "term": "Gewitter",
+  "forbidden": [
+   "Blitz",
+   "Donner",
+   "Regen",
+   "Wetter",
+   "Sturm"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-kreuzwortratsel",
+  "term": "Kreuzworträtsel",
+  "forbidden": [
+   "Rätsel",
+   "Kästchen",
+   "Wort",
+   "senkrecht",
+   "waagerecht"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-liebesbrief",
+  "term": "Liebesbrief",
+  "forbidden": [
+   "Liebe",
+   "schreiben",
+   "Herz",
+   "verliebt",
+   "Brief"
+  ],
+  "level": "party"
+ },
+ {
+  "id": "tab-ausrede",
+  "term": "Ausrede",
+  "forbidden": [
+   "Lüge",
+   "Grund",
+   "Entschuldigung",
+   "erfinden",
+   "Schuld"
+  ],
+  "level": "party"
+ },
+ {
+  "id": "tab-gruppenchat",
+  "term": "Gruppenchat",
+  "forbidden": [
+   "Nachricht",
+   "Handy",
+   "Gruppe",
+   "schreiben",
+   "Emoji"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "tab-kater-am-morgen",
+  "term": "Kater am Morgen",
+  "forbidden": [
+   "Katze",
+   "Kopfschmerz",
+   "Party",
+   "müde",
+   "Nacht"
+  ],
+  "level": "party"
+ }
+]

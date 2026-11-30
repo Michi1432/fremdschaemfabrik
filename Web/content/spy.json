@@ -1,0 +1,422 @@
+[
+ {
+  "id": "spy-piratenschiff",
+  "name": "Piratenschiff",
+  "roles": [
+   "Kapitän",
+   "Smutje",
+   "Matrose",
+   "Papagei-Pfleger",
+   "Schatzkartenleser",
+   "Ausguck",
+   "Gefangener"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-raumstation",
+  "name": "Raumstation",
+  "roles": [
+   "Kommandantin",
+   "Techniker",
+   "Forscherin",
+   "Weltraumtourist",
+   "Koch",
+   "Ärztin",
+   "Roboter"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-krankenhaus",
+  "name": "Krankenhaus",
+  "roles": [
+   "Chirurgin",
+   "Pfleger",
+   "Patient",
+   "Besucherin",
+   "Hausmeister",
+   "Notärztin",
+   "Praktikant"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-schule",
+  "name": "Schule",
+  "roles": [
+   "Direktorin",
+   "Hausmeister",
+   "Schüler",
+   "Referendarin",
+   "Schulkoch",
+   "Sekretärin",
+   "Elternteil"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-kreuzfahrtschiff",
+  "name": "Kreuzfahrtschiff",
+  "roles": [
+   "Kapitänin",
+   "Animateur",
+   "Passagier",
+   "Kellner",
+   "Bordärztin",
+   "Musiker",
+   "Zimmermädchen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-zirkus",
+  "name": "Zirkus",
+  "roles": [
+   "Clown",
+   "Akrobatin",
+   "Dompteur",
+   "Zuschauer",
+   "Zauberin",
+   "Popcornverkäufer",
+   "Direktor"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-backerei",
+  "name": "Bäckerei",
+  "roles": [
+   "Bäckerin",
+   "Lehrling",
+   "Kunde",
+   "Lieferant",
+   "Verkäuferin",
+   "Konditor",
+   "Stammgast"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-fussballstadion",
+  "name": "Fußballstadion",
+  "roles": [
+   "Torwart",
+   "Schiedsrichterin",
+   "Fan",
+   "Trainer",
+   "Ordner",
+   "Reporterin",
+   "Maskottchen"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-kino",
+  "name": "Kino",
+  "roles": [
+   "Filmvorführer",
+   "Kassiererin",
+   "Pärchen",
+   "Popcornverkäufer",
+   "Kritikerin",
+   "Schläfer",
+   "Kind"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-zoo",
+  "name": "Zoo",
+  "roles": [
+   "Tierpflegerin",
+   "Besucher",
+   "Tierärztin",
+   "Kassierer",
+   "Fotografin",
+   "Schulklasse",
+   "Eisverkäufer"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-flughafen",
+  "name": "Flughafen",
+  "roles": [
+   "Pilotin",
+   "Sicherheitskontrolle",
+   "Reisender",
+   "Gepäckträger",
+   "Stewardess",
+   "Zollbeamter",
+   "Vielflieger"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-hotel",
+  "name": "Hotel",
+  "roles": [
+   "Rezeptionistin",
+   "Page",
+   "Gast",
+   "Zimmermädchen",
+   "Koch",
+   "Hoteldirektorin",
+   "Hochzeitspaar"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-bauernhof",
+  "name": "Bauernhof",
+  "roles": [
+   "Bäuerin",
+   "Traktorfahrer",
+   "Tierärztin",
+   "Feriengast",
+   "Melker",
+   "Kind",
+   "Erntehelfer"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-u-boot",
+  "name": "U-Boot",
+  "roles": [
+   "Kapitän",
+   "Funker",
+   "Köchin",
+   "Mechanikerin",
+   "Navigator",
+   "Taucher",
+   "Neuling"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-museum",
+  "name": "Museum",
+  "roles": [
+   "Wachmann",
+   "Führerin",
+   "Besucher",
+   "Restauratorin",
+   "Schulklasse",
+   "Kunstdieb",
+   "Kurator"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-supermarkt",
+  "name": "Supermarkt",
+  "roles": [
+   "Kassiererin",
+   "Filialleiter",
+   "Kunde",
+   "Regalauffüller",
+   "Sicherheitsmann",
+   "Probierstand",
+   "Kind"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-schwimmbad",
+  "name": "Schwimmbad",
+  "roles": [
+   "Bademeister",
+   "Schwimmerin",
+   "Kind",
+   "Kioskbesitzer",
+   "Rentner",
+   "Turmspringerin",
+   "Trainer"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-polarstation",
+  "name": "Polarstation",
+  "roles": [
+   "Forscherin",
+   "Koch",
+   "Hundeschlittenführer",
+   "Pilot",
+   "Ärztin",
+   "Fotograf",
+   "Techniker"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-weihnachtsmarkt",
+  "name": "Weihnachtsmarkt",
+  "roles": [
+   "Glühweinverkäufer",
+   "Besucherin",
+   "Weihnachtsmann",
+   "Kind",
+   "Kunsthandwerker",
+   "Musiker",
+   "Ordnerin"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-fernsehstudio",
+  "name": "Fernsehstudio",
+  "roles": [
+   "Moderatorin",
+   "Kameramann",
+   "Gast",
+   "Maskenbildnerin",
+   "Regisseur",
+   "Publikum",
+   "Praktikantin"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-ritterburg",
+  "name": "Ritterburg",
+  "roles": [
+   "König",
+   "Ritterin",
+   "Hofnarr",
+   "Koch",
+   "Wache",
+   "Prinzessin",
+   "Schmied"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-campingplatz",
+  "name": "Campingplatz",
+  "roles": [
+   "Platzwart",
+   "Camperin",
+   "Kind",
+   "Grillmeister",
+   "Wanderer",
+   "Hund",
+   "Nachbar"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-bank",
+  "name": "Bank",
+  "roles": [
+   "Kassiererin",
+   "Filialleiter",
+   "Kunde",
+   "Wachmann",
+   "Beraterin",
+   "Azubi",
+   "Reinigungskraft"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-freizeitpark",
+  "name": "Freizeitpark",
+  "roles": [
+   "Fahrgeschäftsbetreiberin",
+   "Besucher",
+   "Maskottchen",
+   "Kind",
+   "Imbissverkäufer",
+   "Sanitäterin",
+   "Fotograf"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-hochzeit",
+  "name": "Hochzeit",
+  "roles": [
+   "Braut",
+   "Bräutigam",
+   "Trauzeugin",
+   "Fotograf",
+   "DJ",
+   "Tante",
+   "Konditor"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-theater",
+  "name": "Theater",
+  "roles": [
+   "Schauspielerin",
+   "Souffleur",
+   "Zuschauer",
+   "Regisseurin",
+   "Bühnenbildner",
+   "Garderobiere",
+   "Kritiker"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-werkstatt",
+  "name": "Werkstatt",
+  "roles": [
+   "Mechanikerin",
+   "Kunde",
+   "Lehrling",
+   "Meister",
+   "Lackierer",
+   "Abschleppfahrerin",
+   "Hund"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-strand",
+  "name": "Strand",
+  "roles": [
+   "Rettungsschwimmerin",
+   "Surfer",
+   "Eisverkäufer",
+   "Tourist",
+   "Kind",
+   "Sandburgbauerin",
+   "Strandkorbvermieter"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-bibliothek",
+  "name": "Bibliothek",
+  "roles": [
+   "Bibliothekarin",
+   "Student",
+   "Rentner",
+   "Kind",
+   "Autorin",
+   "Hausmeister",
+   "Schläfer"
+  ],
+  "level": "family"
+ },
+ {
+  "id": "spy-gericht",
+  "name": "Gericht",
+  "roles": [
+   "Richterin",
+   "Anwalt",
+   "Zeuge",
+   "Angeklagter",
+   "Protokollantin",
+   "Wachtmeister",
+   "Zuschauerin"
+  ],
+  "level": "family"
+ }
+]

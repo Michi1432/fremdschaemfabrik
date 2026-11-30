@@ -1,0 +1,650 @@
+[
+ {
+  "id": "cha-pinguin",
+  "text": "Pinguin",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-kanguru",
+  "text": "Känguru",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-affe",
+  "text": "Affe",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-schlange",
+  "text": "Schlange",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-frosch",
+  "text": "Frosch",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-elefant",
+  "text": "Elefant",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-huhn",
+  "text": "Huhn",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-krabbe",
+  "text": "Krabbe",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-katze",
+  "text": "Katze",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-delfin",
+  "text": "Delfin",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-biene",
+  "text": "Biene",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-gorilla",
+  "text": "Gorilla",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-schmetterling",
+  "text": "Schmetterling",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-krokodil",
+  "text": "Krokodil",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-pferd",
+  "text": "Pferd",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-fledermaus",
+  "text": "Fledermaus",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-eichhornchen",
+  "text": "Eichhörnchen",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-robbe",
+  "text": "Robbe",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-hahn",
+  "text": "Hahn",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-spinne",
+  "text": "Spinne",
+  "category": "Tiere",
+  "level": "family"
+ },
+ {
+  "id": "cha-zahnarzt",
+  "text": "Zahnarzt",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-pilotin",
+  "text": "Pilotin",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-feuerwehrmann",
+  "text": "Feuerwehrmann",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-dirigentin",
+  "text": "Dirigentin",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-friseur",
+  "text": "Friseur",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-polizistin",
+  "text": "Polizistin",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-bauarbeiter",
+  "text": "Bauarbeiter",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-koch",
+  "text": "Koch",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-tanzerin",
+  "text": "Tänzerin",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-fotograf",
+  "text": "Fotograf",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-gartnerin",
+  "text": "Gärtnerin",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-taucher",
+  "text": "Taucher",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-schiedsrichter",
+  "text": "Schiedsrichter",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-kellnerin",
+  "text": "Kellnerin",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-bademeister",
+  "text": "Bademeister",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-zauberer",
+  "text": "Zauberer",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-astronautin",
+  "text": "Astronautin",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-postbote",
+  "text": "Postbote",
+  "category": "Berufe",
+  "level": "family"
+ },
+ {
+  "id": "cha-zahne-putzen",
+  "text": "Zähne putzen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-fahrrad-fahren",
+  "text": "Fahrrad fahren",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-kuchen-backen",
+  "text": "Kuchen backen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-zelt-aufbauen",
+  "text": "Zelt aufbauen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-fenster-putzen",
+  "text": "Fenster putzen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-schneemann-bauen",
+  "text": "Schneemann bauen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-angeln",
+  "text": "Angeln",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-staubsaugen",
+  "text": "Staubsaugen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-selfie-machen",
+  "text": "Selfie machen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-tanzen",
+  "text": "Tanzen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-gitarre-spielen",
+  "text": "Gitarre spielen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-bugeln",
+  "text": "Bügeln",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-seilspringen",
+  "text": "Seilspringen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-rasen-mahen",
+  "text": "Rasen mähen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-geschenk-einpacken",
+  "text": "Geschenk einpacken",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-pizza-belegen",
+  "text": "Pizza belegen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-haare-fohnen",
+  "text": "Haare föhnen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-eis-essen",
+  "text": "Eis essen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-klettern",
+  "text": "Klettern",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-surfen",
+  "text": "Surfen",
+  "category": "Tätigkeiten",
+  "level": "family"
+ },
+ {
+  "id": "cha-regenschirm",
+  "text": "Regenschirm",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-staubsauger",
+  "text": "Staubsauger",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-kuhlschrank",
+  "text": "Kühlschrank",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-trampolin",
+  "text": "Trampolin",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-luftballon",
+  "text": "Luftballon",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-zahnburste",
+  "text": "Zahnbürste",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-fernglas",
+  "text": "Fernglas",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-hangematte",
+  "text": "Hängematte",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-rasenmaher",
+  "text": "Rasenmäher",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-kaugummi",
+  "text": "Kaugummi",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-waschmaschine",
+  "text": "Waschmaschine",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-fahrstuhl",
+  "text": "Fahrstuhl",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-leiter",
+  "text": "Leiter",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-kompass",
+  "text": "Kompass",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-schaukel",
+  "text": "Schaukel",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-bugeleisen",
+  "text": "Bügeleisen",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-rollschuhe",
+  "text": "Rollschuhe",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-wecker",
+  "text": "Wecker",
+  "category": "Gegenstände",
+  "level": "family"
+ },
+ {
+  "id": "cha-im-stau-stehen",
+  "text": "Im Stau stehen",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-verschlafen",
+  "text": "Verschlafen",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-auf-glatteis-ausrutschen",
+  "text": "Auf Glatteis ausrutschen",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-den-bus-verpassen",
+  "text": "Den Bus verpassen",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-ein-insekt-im-zimmer",
+  "text": "Ein Insekt im Zimmer",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-im-fahrstuhl-stecken",
+  "text": "Im Fahrstuhl stecken",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-erster-schultag",
+  "text": "Erster Schultag",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-lottogewinn",
+  "text": "Lottogewinn",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-zwiebeln-schneiden",
+  "text": "Zwiebeln schneiden",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-barfuss-auf-einen-legostein-treten",
+  "text": "Barfuß auf einen Legostein treten",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-handy-fallt-ins-wasser",
+  "text": "Handy fällt ins Wasser",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-schluckauf",
+  "text": "Schluckauf",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-kalte-dusche",
+  "text": "Kalte Dusche",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-achterbahnfahrt",
+  "text": "Achterbahnfahrt",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-beim-zahnarzt",
+  "text": "Beim Zahnarzt",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-zu-scharf-gegessen",
+  "text": "Zu scharf gegessen",
+  "category": "Situationen",
+  "level": "family"
+ },
+ {
+  "id": "cha-drache",
+  "text": "Drache",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-einhorn",
+  "text": "Einhorn",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-vampir",
+  "text": "Vampir",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-roboter",
+  "text": "Roboter",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-meerjungfrau",
+  "text": "Meerjungfrau",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-zombie",
+  "text": "Zombie",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-hexe",
+  "text": "Hexe",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-riese",
+  "text": "Riese",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-gespenst",
+  "text": "Gespenst",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-superheldin",
+  "text": "Superheldin",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-alien",
+  "text": "Alien",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-ritter",
+  "text": "Ritter",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-pirat",
+  "text": "Pirat",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-zwerg",
+  "text": "Zwerg",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-fee",
+  "text": "Fee",
+  "category": "Fantasie",
+  "level": "family"
+ },
+ {
+  "id": "cha-werwolf",
+  "text": "Werwolf",
+  "category": "Fantasie",
+  "level": "family"
+ }
+]

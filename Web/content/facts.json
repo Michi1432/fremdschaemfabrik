@@ -1,0 +1,296 @@
+[
+ {
+  "id": "fact-001",
+  "statement": "Oktopusse haben drei Herzen.",
+  "isTrue": true,
+  "explanation": "Zwei Herzen pumpen Blut durch die Kiemen, eines durch den restlichen Körper.",
+  "level": "family"
+ },
+ {
+  "id": "fact-002",
+  "statement": "Bananen sind botanisch gesehen Beeren.",
+  "isTrue": true,
+  "explanation": "Botanisch zählen Bananen zu den Beeren – Erdbeeren dagegen nicht.",
+  "level": "family"
+ },
+ {
+  "id": "fact-003",
+  "statement": "Erdbeeren sind botanisch gesehen Beeren.",
+  "isTrue": false,
+  "explanation": "Die Erdbeere ist eine Sammelnussfrucht; die eigentlichen Früchte sind die kleinen Nüsschen außen.",
+  "level": "family"
+ },
+ {
+  "id": "fact-004",
+  "statement": "Ein Tag auf der Venus dauert länger als ein Jahr auf der Venus.",
+  "isTrue": true,
+  "explanation": "Die Venus dreht sich so langsam, dass eine Drehung länger dauert als ein Umlauf um die Sonne.",
+  "level": "family"
+ },
+ {
+  "id": "fact-005",
+  "statement": "Der Eiffelturm ist im Sommer etwas höher als im Winter.",
+  "isTrue": true,
+  "explanation": "Das Metall dehnt sich bei Wärme aus – der Turm wächst um einige Zentimeter.",
+  "level": "family"
+ },
+ {
+  "id": "fact-006",
+  "statement": "Haie gab es schon vor den ersten Bäumen.",
+  "isTrue": true,
+  "explanation": "Haie existieren seit über 400 Millionen Jahren, Bäume entstanden erst später.",
+  "level": "family"
+ },
+ {
+  "id": "fact-007",
+  "statement": "Flamingos sind rosa, weil sie Krebstierchen und Algen fressen.",
+  "isTrue": true,
+  "explanation": "Farbstoffe aus der Nahrung färben ihr Gefieder; ohne sie werden sie blasser.",
+  "level": "family"
+ },
+ {
+  "id": "fact-008",
+  "statement": "Ein Blitz ist heißer als die Oberfläche der Sonne.",
+  "isTrue": true,
+  "explanation": "Ein Blitzkanal wird um ein Vielfaches heißer als die etwa 5.500 °C der Sonnenoberfläche.",
+  "level": "family"
+ },
+ {
+  "id": "fact-009",
+  "statement": "Wombats machen würfelförmigen Kot.",
+  "isTrue": true,
+  "explanation": "Ihr Darm formt den Kot zu kleinen Würfeln – vermutlich, damit er nicht wegrollt.",
+  "level": "family"
+ },
+ {
+  "id": "fact-010",
+  "statement": "Seesterne haben kein Gehirn.",
+  "isTrue": true,
+  "explanation": "Sie steuern sich über ein Nervennetz ohne zentrales Gehirn.",
+  "level": "family"
+ },
+ {
+  "id": "fact-011",
+  "statement": "Ein Strauß hat größere Augen als sein Gehirn.",
+  "isTrue": true,
+  "explanation": "Jedes Auge ist größer als das Gehirn des Vogels.",
+  "level": "family"
+ },
+ {
+  "id": "fact-012",
+  "statement": "Koalas schlafen bis zu 20 Stunden am Tag.",
+  "isTrue": true,
+  "explanation": "Ihre Eukalyptus-Nahrung liefert wenig Energie – also wird viel geschlafen.",
+  "level": "family"
+ },
+ {
+  "id": "fact-013",
+  "statement": "Delfine schlafen mit nur einer Gehirnhälfte.",
+  "isTrue": true,
+  "explanation": "Eine Hälfte ruht, die andere bleibt wach, damit sie atmen und auf Gefahren achten können.",
+  "level": "family"
+ },
+ {
+  "id": "fact-014",
+  "statement": "Australien ist breiter als der Mond.",
+  "isTrue": true,
+  "explanation": "Australien misst von Ost nach West rund 4.000 km, der Monddurchmesser etwa 3.500 km.",
+  "level": "family"
+ },
+ {
+  "id": "fact-015",
+  "statement": "Ein Jahr auf dem Merkur dauert 88 Erdtage.",
+  "isTrue": true,
+  "explanation": "Merkur ist der sonnennächste Planet und umrundet sie am schnellsten.",
+  "level": "family"
+ },
+ {
+  "id": "fact-016",
+  "statement": "Die Erde ist der Sonne im Januar näher als im Juli.",
+  "isTrue": true,
+  "explanation": "Der sonnennächste Punkt der Erdbahn liegt Anfang Januar – Jahreszeiten entstehen durch die Neigung der Erdachse.",
+  "level": "family"
+ },
+ {
+  "id": "fact-017",
+  "statement": "Schokolade ist für Hunde giftig.",
+  "isTrue": true,
+  "explanation": "Der Kakao-Inhaltsstoff Theobromin kann für Hunde gefährlich werden.",
+  "level": "family"
+ },
+ {
+  "id": "fact-018",
+  "statement": "Es gibt mehr Bäume auf der Erde als Sterne in der Milchstraße.",
+  "isTrue": true,
+  "explanation": "Schätzungen: rund drei Billionen Bäume, aber nur einige hundert Milliarden Sterne in der Milchstraße.",
+  "level": "family"
+ },
+ {
+  "id": "fact-019",
+  "statement": "Honig kann bei richtiger Lagerung extrem lange haltbar bleiben.",
+  "isTrue": true,
+  "explanation": "Wenig Wasser und viel Zucker machen es Keimen schwer – Honig verdirbt kaum.",
+  "level": "family"
+ },
+ {
+  "id": "fact-020",
+  "statement": "Der Mount Everest wird jedes Jahr ein kleines Stück höher.",
+  "isTrue": true,
+  "explanation": "Die Plattenbewegung hebt das Himalaya-Gebirge um wenige Millimeter pro Jahr.",
+  "level": "family"
+ },
+ {
+  "id": "fact-021",
+  "statement": "Die Chinesische Mauer kann man mit bloßem Auge vom Mond aus sehen.",
+  "isTrue": false,
+  "explanation": "Dafür ist sie viel zu schmal – selbst aus der Erdumlaufbahn ist sie kaum zu erkennen.",
+  "level": "family"
+ },
+ {
+  "id": "fact-022",
+  "statement": "Goldfische haben ein Gedächtnis von nur drei Sekunden.",
+  "isTrue": false,
+  "explanation": "Goldfische können sich Dinge über Wochen und Monate merken.",
+  "level": "family"
+ },
+ {
+  "id": "fact-023",
+  "statement": "Fledermäuse sind blind.",
+  "isTrue": false,
+  "explanation": "Fledermäuse können sehen; viele orientieren sich zusätzlich per Echoortung.",
+  "level": "family"
+ },
+ {
+  "id": "fact-024",
+  "statement": "Ein Blitz schlägt nie zweimal an derselben Stelle ein.",
+  "isTrue": false,
+  "explanation": "Hohe Gebäude wie Türme werden oft viele Male pro Jahr getroffen.",
+  "level": "family"
+ },
+ {
+  "id": "fact-025",
+  "statement": "Wir nutzen nur zehn Prozent unseres Gehirns.",
+  "isTrue": false,
+  "explanation": "Bildgebende Verfahren zeigen, dass praktisch alle Bereiche aktiv genutzt werden.",
+  "level": "family"
+ },
+ {
+  "id": "fact-026",
+  "statement": "Strauße stecken bei Gefahr den Kopf in den Sand.",
+  "isTrue": false,
+  "explanation": "Ein Mythos – Strauße legen sich bei Gefahr eher flach hin oder rennen weg.",
+  "level": "family"
+ },
+ {
+  "id": "fact-027",
+  "statement": "Stiere werden durch die Farbe Rot wütend.",
+  "isTrue": false,
+  "explanation": "Rinder sehen Rot kaum; das Tuch provoziert durch seine Bewegung.",
+  "level": "family"
+ },
+ {
+  "id": "fact-028",
+  "statement": "Tomaten sind botanisch gesehen Gemüse.",
+  "isTrue": false,
+  "explanation": "Botanisch sind Tomaten Früchte, genauer Beeren – in der Küche zählen sie trotzdem zum Gemüse.",
+  "level": "family"
+ },
+ {
+  "id": "fact-029",
+  "statement": "Napoleon war außergewöhnlich klein.",
+  "isTrue": false,
+  "explanation": "Er war für seine Zeit etwa durchschnittlich groß; der Mythos stammt u. a. aus Umrechnungsfehlern und Karikaturen.",
+  "level": "family"
+ },
+ {
+  "id": "fact-030",
+  "statement": "Verschluckter Kaugummi bleibt sieben Jahre im Magen.",
+  "isTrue": false,
+  "explanation": "Kaugummi wird zwar nicht verdaut, verlässt den Körper aber nach wenigen Tagen.",
+  "level": "family"
+ },
+ {
+  "id": "fact-031",
+  "statement": "Wikinger trugen Hörner an ihren Helmen.",
+  "isTrue": false,
+  "explanation": "Dafür gibt es keine Belege – das Bild stammt vor allem aus Kostümen des 19. Jahrhunderts.",
+  "level": "family"
+ },
+ {
+  "id": "fact-032",
+  "statement": "Pinguine leben am Nordpol.",
+  "isTrue": false,
+  "explanation": "Pinguine leben fast nur auf der Südhalbkugel; am Nordpol gibt es keine.",
+  "level": "family"
+ },
+ {
+  "id": "fact-033",
+  "statement": "Hummeln dürften laut Physik eigentlich gar nicht fliegen können.",
+  "isTrue": false,
+  "explanation": "Ein alter Mythos – ihr Flug ist mit der Strömungslehre gut erklärbar.",
+  "level": "family"
+ },
+ {
+  "id": "fact-034",
+  "statement": "Ganz reines Wasser leitet Strom besonders gut.",
+  "isTrue": false,
+  "explanation": "Reines Wasser leitet sehr schlecht; erst gelöste Salze und Mineralien machen es leitfähig.",
+  "level": "family"
+ },
+ {
+  "id": "fact-035",
+  "statement": "Alte Fensterscheiben sind unten dicker, weil Glas langsam fließt.",
+  "isTrue": false,
+  "explanation": "Glas fließt bei Raumtemperatur nicht messbar – die Scheiben wurden früher ungleichmäßig hergestellt.",
+  "level": "family"
+ },
+ {
+  "id": "fact-036",
+  "statement": "Spinat enthält außergewöhnlich viel Eisen.",
+  "isTrue": false,
+  "explanation": "Spinat enthält nicht mehr Eisen als viele andere Gemüse – der Ruf beruht auf einem alten Irrtum.",
+  "level": "family"
+ },
+ {
+  "id": "fact-037",
+  "statement": "Kakerlaken können eine Weile ohne Kopf überleben.",
+  "isTrue": true,
+  "explanation": "Sie atmen über Öffnungen am Körper und können so noch einige Tage weiterleben.",
+  "level": "family"
+ },
+ {
+  "id": "fact-038",
+  "statement": "Chamäleons wechseln ihre Farbe vor allem zur Tarnung.",
+  "isTrue": false,
+  "explanation": "Der Farbwechsel dient vor allem der Kommunikation und der Temperaturregelung.",
+  "level": "family"
+ },
+ {
+  "id": "fact-039",
+  "statement": "Schnecken können Tausende winzige Zähne haben.",
+  "isTrue": true,
+  "explanation": "Ihre Raspelzunge (Radula) ist mit sehr vielen kleinen Zähnchen besetzt.",
+  "level": "family"
+ },
+ {
+  "id": "fact-040",
+  "statement": "Der Mensch hat genau fünf Sinne.",
+  "isTrue": false,
+  "explanation": "Neben den klassischen fünf gibt es z. B. den Gleichgewichtssinn und das Temperaturempfinden.",
+  "level": "family"
+ },
+ {
+  "id": "fact-041",
+  "statement": "Die Sonne ist ein Stern.",
+  "isTrue": true,
+  "explanation": "Die Sonne ist ein ganz normaler Stern – nur sehr nah an uns.",
+  "level": "family"
+ },
+ {
+  "id": "fact-042",
+  "statement": "Ein Kolibri kann rückwärts fliegen.",
+  "isTrue": true,
+  "explanation": "Kolibris sind die einzigen Vögel, die gezielt rückwärts fliegen können.",
+  "level": "family"
+ }
+]

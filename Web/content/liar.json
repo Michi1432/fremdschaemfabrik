@@ -1,0 +1,212 @@
+[
+ {
+  "id": "liar-001",
+  "question": "Wie viele Stunden schläfst du am Wochenende?",
+  "liarQuestion": "Wie viele Stunden würdest du am Stück wandern?",
+  "level": "family"
+ },
+ {
+  "id": "liar-002",
+  "question": "Wie viele Tassen Kaffee oder Tee trinkst du pro Tag?",
+  "liarQuestion": "Wie viele Geschwister hättest du gern?",
+  "level": "family"
+ },
+ {
+  "id": "liar-003",
+  "question": "Wie alt warst du bei deinem ersten Handy?",
+  "liarQuestion": "In welchem Alter möchtest du in Rente gehen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-004",
+  "question": "Wie viele Minuten brauchst du morgens im Bad?",
+  "liarQuestion": "Wie viele Minuten hältst du eine kalte Dusche aus?",
+  "level": "family"
+ },
+ {
+  "id": "liar-005",
+  "question": "Wie viele Paar Schuhe besitzt du?",
+  "liarQuestion": "Wie viele Pizzastücke schaffst du am Stück?",
+  "level": "family"
+ },
+ {
+  "id": "liar-006",
+  "question": "Wie viele Länder hast du schon besucht?",
+  "liarQuestion": "Wie viele Sprachen würdest du gern sprechen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-007",
+  "question": "Welches Tier wärst du am liebsten?",
+  "liarQuestion": "Welches Tier würdest du nie streicheln?",
+  "level": "family"
+ },
+ {
+  "id": "liar-008",
+  "question": "Welches Essen könntest du jeden Tag essen?",
+  "liarQuestion": "Welches Essen hast du als Kind gehasst?",
+  "level": "family"
+ },
+ {
+  "id": "liar-009",
+  "question": "In welche Stadt würdest du gern ziehen?",
+  "liarQuestion": "In welcher Stadt würdest du nie wohnen wollen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-010",
+  "question": "Welche Superkraft hättest du gern?",
+  "liarQuestion": "Welche Superkraft wäre am nutzlosesten?",
+  "level": "family"
+ },
+ {
+  "id": "liar-011",
+  "question": "Welchen Beruf wolltest du als Kind haben?",
+  "liarQuestion": "Welchen Beruf könntest du dir gar nicht vorstellen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-012",
+  "question": "Welche Farbe hat dein Lieblingspullover?",
+  "liarQuestion": "Welche Farbe würdest du nie als Auto kaufen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-013",
+  "question": "Wie viele Stunden am Tag bist du am Handy?",
+  "liarQuestion": "Wie viele Stunden könntest du ohne Essen auskommen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-014",
+  "question": "Wie viele Kilometer bist du maximal am Stück gelaufen?",
+  "liarQuestion": "Wie viele Kilometer wohnt dein nächster Supermarkt entfernt?",
+  "level": "family"
+ },
+ {
+  "id": "liar-015",
+  "question": "Welches Lied singst du unter der Dusche?",
+  "liarQuestion": "Welches Lied geht dir richtig auf die Nerven?",
+  "level": "family"
+ },
+ {
+  "id": "liar-016",
+  "question": "Welcher Wochentag ist dein Lieblingstag?",
+  "liarQuestion": "An welchem Wochentag bist du am müdesten?",
+  "level": "family"
+ },
+ {
+  "id": "liar-017",
+  "question": "Wie viele Apps hast du auf dem Handy?",
+  "liarQuestion": "Wie viele Bücher hast du dieses Jahr gelesen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-018",
+  "question": "Welche Jahreszeit magst du am liebsten?",
+  "liarQuestion": "In welcher Jahreszeit bist du am häufigsten krank?",
+  "level": "family"
+ },
+ {
+  "id": "liar-019",
+  "question": "Was würdest du mit 1000 Euro sofort kaufen?",
+  "liarQuestion": "Was hast du zuletzt verloren?",
+  "level": "family"
+ },
+ {
+  "id": "liar-020",
+  "question": "Wie viele Haustiere hättest du gern?",
+  "liarQuestion": "Wie viele Kissen liegen auf deinem Bett?",
+  "level": "family"
+ },
+ {
+  "id": "liar-021",
+  "question": "Welchen Film könntest du immer wieder schauen?",
+  "liarQuestion": "Bei welchem Film bist du eingeschlafen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-022",
+  "question": "Welches Gemüse magst du am meisten?",
+  "liarQuestion": "Welches Gemüse würdest du verbieten?",
+  "level": "family"
+ },
+ {
+  "id": "liar-023",
+  "question": "Mit welcher berühmten Person würdest du gern essen gehen?",
+  "liarQuestion": "Welche berühmte Person nervt dich am meisten?",
+  "level": "family"
+ },
+ {
+  "id": "liar-024",
+  "question": "Wie viele Wecker stellst du morgens?",
+  "liarQuestion": "Wie viele Kugeln Eis isst du auf einmal?",
+  "level": "family"
+ },
+ {
+  "id": "liar-025",
+  "question": "Welches Spiel hast du als Kind am liebsten gespielt?",
+  "liarQuestion": "Welches Spiel endet bei euch immer im Streit?",
+  "level": "family"
+ },
+ {
+  "id": "liar-026",
+  "question": "Wohin geht deine Traumreise?",
+  "liarQuestion": "Wohin würdest du für kein Geld der Welt reisen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-027",
+  "question": "Wie viele Stunden hast du in der letzten Nacht geschlafen?",
+  "liarQuestion": "Wie viele Stunden würdest du für 100 Euro Schlange stehen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-028",
+  "question": "Wie viel Uhr gehst du am Wochenende ins Bett?",
+  "liarQuestion": "Um wie viel Uhr hast du heute zu Mittag gegessen?",
+  "level": "family"
+ },
+ {
+  "id": "liar-029",
+  "question": "Welches Emoji benutzt du am häufigsten?",
+  "liarQuestion": "Welches Emoji ist das peinlichste?",
+  "level": "family"
+ },
+ {
+  "id": "liar-030",
+  "question": "Wie viele Menschen würdest du zu deinem Geburtstag einladen?",
+  "liarQuestion": "Wie viele Menschen kennst du mit Vornamen in deiner Straße?",
+  "level": "family"
+ },
+ {
+  "id": "liar-031",
+  "question": "Wie viele Dates hattest du schon?",
+  "liarQuestion": "Wie viele Ex-Partner würdest du zur Hochzeit einladen?",
+  "level": "party"
+ },
+ {
+  "id": "liar-032",
+  "question": "Wie viele ungelesene Nachrichten hast du gerade?",
+  "liarQuestion": "Wie viele Leute hast du schon mal blockiert?",
+  "level": "party"
+ },
+ {
+  "id": "liar-033",
+  "question": "Was war das Peinlichste, das du je gegoogelt hast?",
+  "liarQuestion": "Was würdest du nie jemandem erzählen?",
+  "level": "party"
+ },
+ {
+  "id": "liar-034",
+  "question": "Wie viele Minuten brauchst du, um auf eine Nachricht zu antworten?",
+  "liarQuestion": "Wie viele Minuten kommst du durchschnittlich zu spät?",
+  "level": "party"
+ },
+ {
+  "id": "liar-035",
+  "question": "Mit wem hier würdest du eine WG gründen?",
+  "liarQuestion": "Wen hier würdest du als Letztes um Hilfe bitten?",
+  "level": "party"
+ }
+]
