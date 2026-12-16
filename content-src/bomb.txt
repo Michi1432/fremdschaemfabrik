@@ -316,3 +316,34 @@ Alltag | 2 | Etwas, das man in der Apotheke kauft
 Alltag | 2 | Etwas im Kleiderschrank
 Alltag | 3 | Ein Grund für Streit in der WG
 Alltag | 2 | Etwas, das man auf dem Weg zur Arbeit sieht
+
+# --- Erweiterung v5: 18+ ---
+18+ | 3 | Ein Wort für Küssen
+18+ | 2 | Ein Ort für einen One-Night-Stand
+18+ | 2 | Eine Ausrede, um nicht nach Hause zu gehen
+18+ | 3 | Ein Kleidungsstück, das man zuerst auszieht
+18+ | 2 | Ein Grund für einen Kater
+18+ | 2 | Ein Schnaps
+18+ | 3 | Ein Anmachspruch
+18+ | 2 | Ein Körperteil, das man gern küsst
+18+ | 2 | Ein romantischer Film
+18+ | 3 | Ein Promi mit Sex-Appeal
+18+ | 2 | Etwas, das man im Sexshop kaufen kann
+18+ | 2 | Ein Wort für Sex, das man vor Oma sagen kann
+18+ | 3 | Ein Getränk mit Alkohol
+18+ | 2 | Ein Grund, Schluss zu machen
+18+ | 2 | Ein sexy Beruf
+18+ | 3 | Ein Kostüm für ein Rollenspiel
+18+ | 2 | Ein Wort, das zweideutig ist
+18+ | 2 | Ein Gemüse mit zweideutiger Form
+18+ | 3 | Etwas, das man im Schlafzimmer findet
+18+ | 2 | Eine Ausrede für einen Knutschfleck
+18+ | 2 | Ein Getränk für den Morgen danach
+18+ | 3 | Ein Wort für Unterwäsche
+18+ | 2 | Ein Ort für Flitterwochen
+18+ | 2 | Ein Liebesbeweis
+18+ | 2 | Ein Wort für einen Seitensprung
+18+ | 2 | Ein Zeichen, dass jemand flirtet
+18+ | 3 | Eine Zutat, die angeblich Lust macht
+18+ | 2 | Ein Spiel für Erwachsene
+18+ | 2 | Ein Lied für intime Momente

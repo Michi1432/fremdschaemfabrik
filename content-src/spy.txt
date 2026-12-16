@@ -125,3 +125,14 @@ Arbeit | 3 | Rettungswagen | Notärztin, Sanitäter, Patient, Fahrer, Angehörig
 Fantasie & Geschichte | 2 | Zauberwald | Elfe, Waldhüter, Hexe, Wanderer, sprechender Baum, Einhorn, Troll
 Fantasie & Geschichte | 3 | Goldrausch-Camp | Goldsucher, Händlerin, Sheriff, Koch, Glücksritter, Bankier, Esel
 18+ | 2 | Weinprobe | Winzerin, Sommelier, Genießer, Paar, Kenner, Fahrerin, Touristin
+
+# --- Erweiterung v5: 18+ ---
+18+ | 2 | Swingerclub | Gastgeberin, neues Paar, Stammgast, Barkeeper, Garderobenfrau, Schüchterner, Türsteher
+18+ | 2 | Love Hotel | Rezeptionist, frisch verliebtes Paar, Zimmermädchen, Hotelmanager, Ehebrecher, Lieferant, Gast
+18+ | 2 | Sexshop | Verkäuferin, schüchterner Kunde, Stammkundin, Ladendetektiv, Junggesellinnen-Gruppe, Paar, Lieferant
+18+ | 2 | Stripclub | Stripper, Türsteher, Junggeselle, Barkeeperin, DJ, Stammgast, Managerin
+18+ | 2 | FKK-Strand | Rentner, Rettungsschwimmerin, Eisverkäufer, Neuling, Volleyballspieler, Spanner, Spaziergängerin
+18+ | 3 | Flitterwochen-Suite | Braut, Bräutigam, Butler, Masseurin, Zimmerservice, Fotograf, Konditor
+18+ | 2 | Ballermann-Bar | DJ, Partytourist, Barkeeper, Animateurin, Sanitäter, Kegelclub, Schlagerstar
+18+ | 2 | Dating-Show-Villa | Moderatorin, Kandidat, Kandidatin, Kameramann, Producerin, Visagist, Zuschauer
+18+ | 3 | Speed-Dating-Abend | Moderatorin, Single, Kellner, Mutige, Schüchterner, Wiederholungstäter, Glockenläuterin

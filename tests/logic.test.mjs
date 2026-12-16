@@ -138,9 +138,9 @@ test('Inhalte vollständig und sauber', () => {
       if ('difficulty' in i) assert.ok([1, 2, 3].includes(i.difficulty), `${key}: Schwierigkeit`);
     });
   }
-  assert.equal(load('hundred_questions').length, 400);
+  assert.ok(load('hundred_questions').length >= 400);
   const total = Object.values(L.CONTENT_FILES).reduce((n, f) => n + load(f).length, 0);
-  assert.ok(total >= 2800, `insgesamt ${total} Karten`);
+  assert.ok(total >= 9900, `insgesamt ${total} Karten`);
 });
 
 // ---------------------------------------------------------------- Zufall & Filter
@@ -203,12 +203,12 @@ test('Filter: 18+ gesperrt, Kategorie und Schwierigkeit', () => {
   assert.ok(hard.length > 0 && hard.every((x) => x.category === 'Tiere' && x.difficulty === 3));
 });
 
-test('Umfang: Imposter 1040 (80× 18+), Wahrheit/Pflicht 740', () => {
+test('Umfang: Imposter ≥ 4.500 (≥ 200× 18+), Wahrheit/Pflicht ≥ 900', () => {
   const imp = load('imposter');
-  assert.equal(imp.length, 1040);
-  assert.equal(imp.filter((x) => x.adult).length, 80);
+  assert.ok(imp.length >= 4500, `Imposter: ${imp.length}`);
+  assert.ok(imp.filter((x) => x.adult).length >= 200);
   const tod = load('truth_or_dare');
-  assert.equal(tod.length, 740);
+  assert.ok(tod.length >= 900);
   assert.ok(tod.filter((x) => x.adult).length >= 100, '18+ bei Wahrheit/Pflicht gut gefüllt');
 });
 
@@ -221,4 +221,13 @@ test('Jede Kategorie jedes Spiels trägt mindestens 30 Minuten', () => {
       assert.ok(L.estimateMinutes(gameId, n) >= 30, `${gameId}/${cat}: nur ${n} Karten ≈ ${L.estimateMinutes(gameId, n)} Min.`);
     }
   }
+});
+
+test('Tages-Verdächtige: fest pro Tag, wechselt, alle Namen kommen vor', () => {
+  const d = new Date(2026, 11, 16, 9), d2 = new Date(2026, 11, 16, 23, 59);
+  assert.equal(L.susOfTheDay(d), L.susOfTheDay(d2));
+  const counts = {};
+  for (let i = 0; i < 365 * 4; i++) { const x = L.susOfTheDay(new Date(2026, 0, 1 + i)); counts[x] = (counts[x] ?? 0) + 1; }
+  assert.deepEqual(Object.keys(counts).sort(), [...L.SUS_NAMES].sort());
+  for (const n of Object.values(counts)) assert.ok(n > 200 && n < 400, JSON.stringify(counts));
 });

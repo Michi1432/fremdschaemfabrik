@@ -920,3 +920,36 @@ Technik | 3 | 3D-Drucker | drucken, Kunststoff, Modell, schichten, Filament
 18+ | 2 | Romantisches Dinner | Kerzen, Essen, Paar, Restaurant, Date
 18+ | 3 | Massageöl | Massage, Öl, Haut, entspannen, Duft
 Technik | 3 | Glasfaserkabel | Internet, schnell, Licht, Leitung, Anschluss
+
+# --- Erweiterung v5: 18+ ---
+18+ | 2 | Sexshop | Laden, Spielzeug, kaufen, Erotik, Dildo
+18+ | 2 | Vibrator | summen, Spielzeug, Batterie, Frau, Sexshop
+18+ | 2 | Dating-App | Tinder, wischen, Profil, Match, Handy
+18+ | 2 | Friends with Benefits | Freunde, Sex, locker, Beziehung, Vorteile
+18+ | 2 | Body Count | Zahl, Partner, Sex, zählen, Anzahl
+18+ | 2 | Bodyshot | Tequila, Bauch, trinken, Salz, Zitrone
+18+ | 2 | Lapdance | Stuhl, tanzen, Schoß, Stripclub, sitzen
+18+ | 2 | Rollenspiel | Kostüm, verkleiden, Arzt, spielen, Fantasie
+18+ | 2 | Dreier | drei, Sex, Personen, zwei, Bett
+18+ | 2 | Swingerclub | tauschen, Paare, Club, Partner, Sex
+18+ | 2 | Augenbinde | Augen, dunkel, verbinden, sehen, Stoff
+18+ | 2 | Schlafzimmerblick | Augen, verführerisch, Bett, schauen, sexy
+18+ | 2 | Morgenlatte | Morgen, Mann, aufwachen, hart, früh
+18+ | 2 | Orgasmus | Höhepunkt, kommen, Sex, Lust, Stöhnen
+18+ | 2 | Nacktbaden | nackt, See, schwimmen, Kleidung, FKK
+18+ | 2 | Pornofilm | Video, Sex, Film, Internet, Erwachsene
+18+ | 2 | Sexting | Nachrichten, Handy, sexy, schreiben, Fotos
+18+ | 3 | Fetisch | Vorliebe, Füße, Leder, besonders, Lust
+18+ | 3 | Domina | Peitsche, Leder, Stiefel, Frau, dominieren
+18+ | 3 | Liebeskugeln | Kugeln, Frau, Beckenboden, Spielzeug, rund
+18+ | 3 | Gleitgel | Tube, flutschig, Sex, schmieren, feucht
+18+ | 3 | Aphrodisiakum | Lust, Austern, Wirkung, Liebe, Mittel
+18+ | 3 | Tantra | Massage, langsam, Indien, Sex, spirituell
+18+ | 3 | Mile High Club | Flugzeug, Toilette, Sex, Höhe, fliegen
+18+ | 3 | Sugar Daddy | reich, älter, Geld, jung, Geschenke
+18+ | 3 | OnlyFans | Abo, Fotos, Internet, Geld, nackt
+18+ | 3 | Peepshow | gucken, Kabine, Münze, Fenster, nackt
+18+ | 3 | Love Hotel | Japan, Stunden, Hotel, Paare, Zimmer
+18+ | 3 | Strip-Poker | Karten, ausziehen, spielen, verlieren, Kleidung
+18+ | 3 | Situationship | unklar, Beziehung, Dating, locker, Status
+18+ | 3 | Booty Call | Anruf, nachts, Sex, Handy, spät

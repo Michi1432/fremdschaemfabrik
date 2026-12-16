@@ -146,3 +146,20 @@ body.covered .cover { display: flex; }
 .finger.lose { opacity: .18; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Tages-Banner „… ist sus“ */
+.sus { display: flex; align-items: center; gap: 8px; align-self: center; margin: 2px auto 2px; padding: 7px 14px; border-radius: 999px;
+  background: var(--strong); color: #fff; font-size: 15px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.sus b { font-weight: 800; }
+.sus-day { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
+.sus-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(232,51,110,.3); }
+
+/* Erzähler (Werwölfe) */
+.narrator { width: 100%; text-align: left; background: var(--strong); color: #fff; border-radius: 18px; padding: 12px 14px 14px; position: relative; }
+.narrator::before { content: ""; position: absolute; top: -8px; left: 28px; border: 8px solid transparent; border-top: 0; border-bottom-color: var(--strong); }
+.narrator-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; opacity: .85; }
+.narrator p { margin: 6px 0 0; font-size: 16px; line-height: 1.4; font-style: italic; }
+.narrator-mute { background: rgba(255,255,255,.14); color: #fff; border: 0; border-radius: 12px; width: 40px; height: 32px; font-size: 18px; }
+
+/* Erklärvideo */
+video.explainer { width: 100%; max-height: 72vh; aspect-ratio: 9 / 16; background: #2E2B33; border-radius: 18px; display: block; margin: 8px 0; object-fit: contain; }

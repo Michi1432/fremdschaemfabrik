@@ -258,6 +258,7 @@ export const STRINGS = {
  "werewolf.dayResult.banished": "%@ wurde verbannt.",
  "werewolf.dayResult.none": "Das Dorf konnte sich nicht einigen.",
  "werewolf.toNight": "Weiter",
+ "werewolf.dealRoles": "Rollen verteilen",
  "werewolf.wasRole": "Rolle: %@",
  "werewolf.win.village": "Das Dorf gewinnt!",
  "werewolf.win.wolves": "Die Werwölfe gewinnen!",

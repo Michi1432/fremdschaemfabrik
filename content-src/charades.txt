@@ -949,3 +949,49 @@ Sport | 2 | Fallrückzieher
 Sport | 3 | Synchronspringen
 Sport | 2 | Minigolf
 Essen | 2 | Eis am Stiel lutschen
+
+# --- Erweiterung v5: 18+ ---
+18+ | 1 | Kuss auf die Stirn
+18+ | 1 | Liebeserklärung
+18+ | 1 | Schnaps trinken
+18+ | 1 | Betrunken heimlaufen
+18+ | 1 | Tanzen im Club
+18+ | 1 | Schmusen auf dem Sofa
+18+ | 1 | Rosen überreichen
+18+ | 2 | BH öffnen
+18+ | 2 | Krawatte lockern
+18+ | 2 | Dessous anprobieren
+18+ | 2 | Massage geben
+18+ | 2 | Heimlich knutschen
+18+ | 2 | Ehering verstecken
+18+ | 2 | Selfie im Bett
+18+ | 2 | Sexy Nachricht tippen
+18+ | 2 | Barkeeper anflirten
+18+ | 2 | Kondom überziehen – an einer Banane
+18+ | 2 | Twerken
+18+ | 2 | Limbo nach drei Bier
+18+ | 2 | Body-Shot trinken
+18+ | 2 | Liebesschaukel
+18+ | 2 | Lack und Leder
+18+ | 2 | Peitsche schwingen
+18+ | 2 | Domina
+18+ | 2 | Augen verbinden
+18+ | 2 | Rollenspiel Arzt
+18+ | 2 | Rollenspiel Polizist
+18+ | 2 | Feuerwehrmann-Kalender
+18+ | 2 | Brautstrauß werfen
+18+ | 2 | Strumpfband werfen
+18+ | 3 | Morgens fremde Wohnung verlassen
+18+ | 3 | Schwiegermutter platzt beim Kuscheln rein
+18+ | 3 | Liebesbrief vor der Klasse vorlesen
+18+ | 3 | Im Sexshop Bekannte treffen
+18+ | 3 | Erotikfilm mit den Eltern schauen
+18+ | 3 | Mile High Club
+18+ | 3 | Sauna-Aufguss nackt
+18+ | 3 | Peepshow
+18+ | 3 | Romantisches Bad, Wanne zu klein
+18+ | 3 | Kamasutra-Buch lesen
+18+ | 3 | Knutschfleck mit Schal verstecken
+18+ | 3 | Ex in der Disco treffen
+18+ | 3 | Partner-Yoga
+18+ | 3 | Tantra-Kurs

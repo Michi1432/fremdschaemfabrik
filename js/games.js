@@ -1,5 +1,6 @@
 // Oberflächen aller Spiele. Jede Fabrik liefert { id, view(), dispose(), conceal() }.
 import * as L from './logic.js';
+import { narratorText, speak, stopSpeaking, canSpeak } from './narrator.js';
 import { t, h, btn, card, promptCard, ranking, ring, fmtTime, secretHandoff, haptic, COLORS, PALETTE } from './ui.js';
 
 export function createGame(ctx) {
@@ -127,12 +128,34 @@ function werewolfGame(ctx) {
   function newGame() {
     try { game = new L.WerewolfGame({ players, wolfCount: o.wolfCount, seer: o.seer, doctor: o.doctor, random }); error = null; }
     catch (e) { error = e; }
+    lastKey = null; narration = '';
   }
+  // ---- Erzähler: spricht bei jedem neuen öffentlichen Moment einen (zufälligen) sarkastischen Satz.
+  let lastKey = null; let narration = ''; let voiceOn = o.narrator !== false;
+  function narrate(p) {
+    let key = null; let event = null; const vars = {};
+    if (p.name === 'dealing' && p.index === 0 && !p.revealed) { key = 'start'; event = 'start'; }
+    else if (p.name === 'nightIntro') { key = `night${game.nightNumber}`; event = 'night'; vars.n = game.nightNumber; }
+    else if (p.name === 'morning') { key = `morning${game.nightNumber}`; const v = game.player(p.victimId); event = v ? 'victim' : 'saved'; vars.name = v?.name; }
+    else if (p.name === 'day') { key = `day${game.nightNumber}`; event = 'day'; }
+    else if (p.name === 'dayResult') { key = `result${game.nightNumber}`; const v = game.player(p.eliminatedId); event = v ? 'banished' : 'noBanish'; vars.name = v?.name; }
+    else if (p.name === 'gameOver') { key = 'over'; event = p.winner === 'village' ? 'village' : 'wolves'; }
+    if (!key || key === lastKey) return;
+    lastKey = key;
+    narration = narratorText(event, vars, random);
+    if (event === 'banished' && o.revealRoles) narration += ' ' + narratorText('banishedRole', { name: vars.name, role: roleName(game.role(p.eliminatedId)) }, random);
+    if (voiceOn) speak(narration);
+  }
+  const narratorBox = () => (narration ? h('div', { class: 'narrator' },
+    h('div', { class: 'narrator-head' }, h('span', {}, '🎙️ Der Erzähler'),
+      canSpeak() ? h('button', { class: 'narrator-mute', 'aria-label': voiceOn ? 'Erzählerstimme aus' : 'Erzählerstimme an',
+        onclick: () => { voiceOn = !voiceOn; if (voiceOn) speak(narration); else stopSpeaking(); ctx.rerender(); } }, voiceOn ? '🔊' : '🔇') : null),
+    h('p', {}, narration)) : null);
   newGame();
 
   const roleLine = (id) => (o.revealRoles && id ? h('p', { class: 'muted bold' }, t('werewolf.wasRole', roleName(game.role(id)))) : null);
   const announce = (emoji, title, text, id, label, action) => h('div', { class: 'screen center' },
-    h('div', { class: 'emoji-xl' }, emoji), h('h1', { class: 'title-xl' }, title), h('p', { class: 'title-m' }, text), roleLine(id),
+    h('div', { class: 'emoji-xl' }, emoji), h('h1', { class: 'title-xl' }, title), h('p', { class: 'title-m' }, text), roleLine(id), narratorBox(),
     h('div', { class: 'grow' }), btn(`→ ${label}`, () => { haptic(); action(); ctx.rerender(); }, { color }));
 
   function startDayTimer() {
@@ -149,6 +172,11 @@ function werewolfGame(ctx) {
   function view() {
     if (error) return h('div', { class: 'screen center' }, h('p', { class: 'title-m' }, error.code === 'invalidWolfCount' ? t('werewolf.error.count', error.max) : t('roster.tooFew', error.min, players.length)), btn(t('common.back'), ctx.exit));
     const p = game.phase;
+    narrate(p);
+    if (p.name === 'dealing' && p.index === 0 && !p.revealed && narration) {
+      return h('div', { class: 'screen center' }, h('div', { class: 'emoji-xl' }, '🐺'), h('h1', { class: 'title-xl' }, t('game.werewolf.title')), narratorBox(),
+        h('div', { class: 'grow' }), btn(`→ ${t('werewolf.dealRoles')}`, () => { haptic(); narration = ''; stopSpeaking(); ctx.rerender(); }, { color }));
+    }
     if (p.name === 'dealing') {
       const pl = players[p.index]; const role = game.role(pl.id);
       const others = game.fellowWolves(pl.id).map((x) => x.name);
@@ -160,7 +188,7 @@ function werewolfGame(ctx) {
     }
     if (p.name === 'nightIntro') return h('div', { class: 'screen center' }, h('div', { class: 'emoji-xl' }, '🌙'),
       h('h1', { class: 'title-xl' }, t('werewolf.night.title', game.nightNumber)), h('p', { class: 'muted' }, t('werewolf.night.text')),
-      h('p', { class: 'bold', style: { color } }, t('werewolf.aliveCount', game.alivePlayers.length)), h('div', { class: 'grow' }),
+      h('p', { class: 'bold', style: { color } }, t('werewolf.aliveCount', game.alivePlayers.length)), narratorBox(), h('div', { class: 'grow' }),
       btn(`🌙 ${t('werewolf.night.start')}`, () => { haptic(); game.startNight(); ctx.rerender(); }, { color: 'var(--grape)' }));
     if (p.name === 'night') {
       const actor = game.currentPlayer; const role = game.role(actor.id); const step = game.nightStep;
@@ -186,7 +214,7 @@ function werewolfGame(ctx) {
         () => { game.continueFromMorning(); if (game.phase.name === 'day') startDayTimer(); });
     }
     if (p.name === 'day') {
-      return h('div', { class: 'screen' }, h('h1', { class: 'title-l' }, t('werewolf.day.title')), h('p', { class: 'muted' }, t('werewolf.day.text')),
+      return h('div', { class: 'screen' }, h('h1', { class: 'title-l' }, t('werewolf.day.title')), narratorBox(), h('p', { class: 'muted' }, t('werewolf.day.text')),
         o.discussionMinutes ? h('div', { id: 'day-timer', class: 'title-m', style: { color } }, `⏱ ${fmtTime(remaining)}`) : null,
         h('div', { class: 'grid', style: { gridTemplateColumns: 'repeat(auto-fill, minmax(140px, 1fr))' } },
           game.alivePlayers.map((x) => btn(x.name, () => { haptic(120); game.eliminate(x.id); ctx.rerender(); }, { color }))),
@@ -197,11 +225,11 @@ function werewolfGame(ctx) {
       return announce('⚖️', t('werewolf.dayResult.title'), v ? t('werewolf.dayResult.banished', v.name) : t('werewolf.dayResult.none'), p.eliminatedId, t('werewolf.toNight'), () => game.continueFromDayResult());
     }
     return h('div', { class: 'screen center' }, h('div', { class: 'emoji-xl' }, p.winner === 'village' ? '🏠' : '🐺'),
-      h('h1', { class: 'title-xl' }, t(p.winner === 'village' ? 'werewolf.win.village' : 'werewolf.win.wolves')),
+      h('h1', { class: 'title-xl' }, t(p.winner === 'village' ? 'werewolf.win.village' : 'werewolf.win.wolves')), narratorBox(),
       h('div', { style: { width: '100%', textAlign: 'left' } }, ranking(t('werewolf.allRoles'), players.map((x) => ({ name: x.name + (game.isAlive(x.id) ? '' : ' ✝'), value: roleName(game.role(x.id)) })))),
       btn(`↻ ${t('common.playAgain')}`, () => { newGame(); ctx.rerender(); }, { color }), btn(t('common.finish'), ctx.exit, { variant: 'outline' }));
   }
-  return { view, dispose: tm.clear, conceal: () => game?.conceal() };
+  return { view, dispose: () => { tm.clear(); stopSpeaking(); }, conceal: () => { game?.conceal(); stopSpeaking(); } };
 }
 
 // ================================================================ Bombe

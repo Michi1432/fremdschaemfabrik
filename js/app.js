@@ -1,6 +1,6 @@
 // Fremdschämfabrik – Web-Version. Einstieg, Navigation, Start, Spieler, Einstellungen, Setup.
 import * as L from './logic.js';
-import { t, h, btn, card, chip, stepper, toggle, segmented, COLORS, EMOJI, PALETTE, haptic, setHaptics } from './ui.js';
+import { t, h, btn, card, chip, stepper, toggle, segmented, COLORS, EMOJI, PALETTE, haptic, setHaptics, patch } from './ui.js';
 import { createGame } from './games.js';
 
 const app = document.getElementById('app');
@@ -52,9 +52,12 @@ function render() {
   const nodes = [screen];
   if (state.modal === 'players') nodes.push(modal(playersSheet()));
   if (state.modal === 'settings') nodes.push(modal(settingsSheet()));
+  if (state.modal?.startsWith?.('video:')) nodes.push(modal(videoSheet(state.modal.slice(6))));
   if (state.dialog) nodes.push(state.dialog);
-  app.replaceChildren(...nodes);
+  patch(app, nodes.map((n, i) => { n.setAttribute?.('data-key', i === 0 ? `screen:${screenKey(r)}` : `layer:${i}`); return n; }));
 }
+// Bei Wechsel des Bildschirms (Start ↔ Setup ↔ Spiel) wird neu aufgebaut, sonst nur aktualisiert.
+function screenKey(r) { return state.game ? `play:${state.game.id}:${state.game.key?.() ?? ''}` : r.page === 'setup' ? `setup:${r.id}` : 'home'; }
 
 function modal(content) {
   return h('div', { class: 'modal-back', onclick: (e) => { if (e.target === e.currentTarget) closeModal(); } },
@@ -68,6 +71,8 @@ function homeScreen() {
   const kinds = [...new Set(playable.map((g) => g.kind))];
   const visible = playable.filter((g) => !state.filter || g.kind === state.filter);
   return h('main', { class: 'screen' },
+    h('div', { class: 'sus', role: 'status', 'aria-label': `Heute verdächtig: ${L.susOfTheDay()}` },
+      h('span', { class: 'sus-dot', 'aria-hidden': 'true' }), h('span', { class: 'sus-day' }, 'Heute'), h('b', {}, `${L.susOfTheDay()} ist sus`), h('span', { 'aria-hidden': 'true' }, '🔪')),
     h('div', { class: 'topbar' },
       h('div', { style: { flex: 1 } }, h('h1', { class: 'title-xl' }, t('app.name')), h('p', { class: 'muted small bold' }, t('home.subtitle'))),
       h('button', { class: 'icon-btn', 'aria-label': t('settings.title'), onclick: () => { state.modal = 'settings'; render(); } }, '⚙️')),
@@ -112,6 +117,15 @@ function surprise() {
   if (pick) { haptic(); go(`#/setup/${pick.id}`); } else { state.modal = 'players'; render(); }
 }
 
+// ---------------------------------------------------------------- Erklärvideo
+function videoSheet(id) {
+  return [
+    h('div', { class: 'topbar' }, h('span', { class: 't title-m' }, `🎬 ${t(`game.${id}.title`)}`), h('button', { class: 'chip', onclick: closeModal }, t('common.done'))),
+    h('video', { class: 'explainer', src: `videos/${id}.mp4`, controls: true, playsinline: true, autoplay: true, muted: true, preload: 'auto', 'aria-label': `Erklärvideo: ${t(`game.${id}.title`)}` }),
+    h('p', { class: 'muted tiny' }, 'Kurzes Erklärvideo ohne Ton – die Schritte stehen im Bild.'),
+  ];
+}
+
 // ---------------------------------------------------------------- Spieler
 function playersSheet() {
   const list = h('div', {}, state.players.map((p, i) =>
@@ -146,14 +160,14 @@ function settingsSheet() {
   return [
     h('div', { class: 'topbar' }, h('span', { class: 't title-m' }, t('settings.title')), h('button', { class: 'chip', onclick: closeModal }, t('common.done'))),
     card(toggle('18+-Inhalte freischalten', state.adult, (v) => { if (v) confirmAdult(); else { state.adult = false; render(); } }),
-      h('p', { class: 'muted small' }, 'Schaltet bei vielen Spielen die Kategorie „18+“ frei: frech, anzüglich, nicht explizit. Gilt nur bis zum Schließen der Seite.')),
+      h('p', { class: 'muted small' }, 'Schaltet bei vielen Spielen die Kategorie „18+“ frei: anzüglich bis eindeutig – nur für Erwachsene. Gilt nur bis zum Schließen der Seite.')),
     card(toggle(t('settings.haptics'), settings.haptics, (v) => { settings.haptics = v; setHaptics(v); render(); }),
       h('p', { class: 'muted tiny' }, 'Funktioniert nur auf Geräten, deren Browser Vibration unterstützt (z. B. Android).')),
     card(h('div', { class: 'headline' }, t('settings.content')),
       counts.map(([g, k]) => h('div', { class: 'list-row' }, h('span', {}, t(`game.${g}.title`)), h('span', { class: 'v' }, (lib[k] ?? []).length))),
       h('p', { class: 'muted tiny' }, state.adult ? 'inklusive 18+-Karten' : 'ohne 18+-Karten')),
     card(h('div', { class: 'headline' }, t('settings.privacy')), h('p', { class: 'muted small' }, 'Keine Anmeldung, keine Werbung, kein Tracking, keine Cookies. Es wird nichts gespeichert: Beim Schließen der Seite wird alles zurückgesetzt.')),
-    h('p', { class: 'muted tiny', style: { textAlign: 'center' } }, t('settings.about'), ' · Web-Version 1.0'),
+    h('p', { class: 'muted tiny', style: { textAlign: 'center' } }, t('settings.about'), ' · Web-Version 6'),
   ];
 }
 
@@ -172,7 +186,7 @@ function defaultOptions() {
   const n = Math.max(state.players.length, 5);
   return {
     secretCount: 1, showHint: true, categories: [], difficulty: 'all', discussionMinutes: 3, charadesSeconds: 60, bombFuse: 'medium',
-    wolfCount: L.recommendedWolves(n), seer: true, doctor: true, revealRoles: true, tabooTeams: 2, tabooSeconds: 60, tabooTarget: 20,
+    wolfCount: L.recommendedWolves(n), narrator: true, seer: true, doctor: true, revealRoles: true, tabooTeams: 2, tabooSeconds: 60, tabooTarget: 20,
   };
 }
 
@@ -229,6 +243,8 @@ function setupScreen(id) {
     options = card(h('div', { class: 'headline' }, t('setup.options')),
       stepper(t('setup.wolfCount', opts.wolfCount), opts.wolfCount, 1, maxW, (v) => upd({ wolfCount: v })),
       h('p', { class: 'muted tiny' }, t('setup.wolfMax', maxW)),
+      toggle('🎙️ Erzählerstimme', opts.narrator, (v) => upd({ narrator: v }), color),
+      h('p', { class: 'muted tiny' }, 'Ein sarkastischer, aber sympathischer Erzähler kommentiert das Spiel – laut über den Handy-Lautsprecher und als Text. Im Spiel jederzeit mit 🔊 stummschaltbar.'),
       toggle(t('setup.seer'), opts.seer, (v) => upd({ seer: v }), color),
       toggle(t('setup.doctor'), opts.doctor, (v) => upd({ doctor: v }), color),
       toggle(t('setup.revealRoles'), opts.revealRoles, (v) => upd({ revealRoles: v }), color),
@@ -247,7 +263,8 @@ function setupScreen(id) {
       h('div', { class: 'game-icon', style: { background: color, width: '72px', height: '72px', fontSize: '38px', borderRadius: '20px' }, 'aria-hidden': 'true' }, EMOJI[id]),
       h('div', {}, h('h1', { class: 'title-l' }, t(`game.${id}.title`)), h('p', { class: 'muted small' }, t(`game.${id}.tagline`)),
         h('p', { class: 'tiny bold', style: { color } }, t('game.playerRange', g.min, g.max)))),
-    card(h('div', { class: 'headline' }, t('setup.rules')), h('ol', { class: 'rules' }, t(`game.${id}.rules`).split('|').map((r) => h('li', {}, r.trim())))),
+    card(h('div', { class: 'headline' }, t('setup.rules')), h('ol', { class: 'rules' }, t(`game.${id}.rules`).split('|').map((r) => h('li', {}, r.trim()))),
+      btn('🎬 Erklärvideo ansehen', () => { state.modal = `video:${id}`; render(); }, { variant: 'outline' })),
     h('button', { class: 'card', style: { textAlign: 'left', display: 'flex', alignItems: 'center', gap: '10px' }, onclick: () => { state.modal = 'players'; render(); } },
       h('div', { style: { flex: 1 } }, h('div', { class: 'headline' }, t('setup.players', n)), h('div', { class: 'muted small' }, state.players.map((p) => p.name).join(', '))),
       h('span', { 'aria-hidden': 'true', style: { fontSize: '22px' } }, issues.length ? '⚠️' : '✅')),
@@ -285,8 +302,8 @@ function startGame(id) {
   state.game = createGame({ game: id, players, options: opts, library: library(), pool, random, rerender: render, exit: endGame, askExit });
   history.pushState(null, '', '#/play');
   keepAwake(true);
-  window.scrollTo(0, 0);
-  render();
+  render();                                   // erst den Spielbildschirm zeichnen …
+  window.scrollTo({ top: 0, behavior: 'instant' }); // … dann nach oben – kein Zwischenbild mit dem Setup
 }
 
 function endGame() {
@@ -334,6 +351,7 @@ async function loadContent() {
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 // Immer auf der Startseite beginnen.
 history.replaceState(null, '', location.pathname);
 // Aus dem Browser-Zwischenspeicher wiederhergestellt (Zurück/Tab wieder geöffnet)? → frisch laden.

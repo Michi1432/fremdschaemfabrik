@@ -52,9 +52,14 @@ Alle Karten stehen als einfache Textdateien in `content-src/` – eine Karte pro
 Schwierigkeit: 1 leicht, 2 mittel, 3 schwer. Nach dem Ändern `python tools/build_content.py` ausführen – das Skript
 prüft auf Dubletten und fehlende Felder und erzeugt `content/*.json`.
 
-**Umfang (v4):** 5.944 Karten – Imposter 1.040 Begriffe (davon 80 × 18+) · Wahrheit oder Pflicht 740 (davon 198 × 18+) ·
-Wer bin ich? 944 · Tabu 915 · 10/10 aber 403 · 100 Fragen 400 · Fakt oder Fake 375 · Bombe 309 · Wer würde eher 292 ·
-Würdest du eher 264 · Lügner 140 Fragenpaare · Spion 122 Orte.
+**Umfang (v6):** 9.990 Karten, davon 1.316 × 18+ – Imposter 4.594 Begriffe (209 × 18+) · Wer bin ich? 988 · Tabu 946 ·
+Wahrheit oder Pflicht 930 (388 × 18+) · 100 Fragen 450 · 10/10 aber 443 · Fakt oder Fake 375 · Bombe 338 · Wer würde eher 333 ·
+Würdest du eher 302 · Lügner 160 Fragenpaare · Spion 131 Orte.
+
+**Neu in v6:** Tages-Banner „… ist sus“ (Helena, Fynn, Jule, Stina oder Lisa – per Zufall aus dem Datum, für alle gleich) ·
+Werwolf-Erzähler (sarkastisch-sympathisch, Sprachausgabe des Geräts, abschaltbar) · Erklärvideo für jedes Spiel
+(`videos/*.mp4`, neu erzeugen mit `python3 tools/make_videos.py`) · kein Flackern mehr beim Spielstart und bei Timern
+(Bildschirm wird aktualisiert statt neu aufgebaut).
 
 **Spielzeit:** Jede einzelne Kategorie jedes Spiels reicht für mindestens 30 Minuten ohne Wiederholung.
 Annahmen pro Karte: Imposter 3 Min · Spion 6 Min · Wer bin ich? 0,4 Min · Bombe 1 Min · Tabu 0,33 Min ·

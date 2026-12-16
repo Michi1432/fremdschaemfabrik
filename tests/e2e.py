@@ -85,7 +85,12 @@ with sync_playwright() as p:
         page.locator(".btn", has_text="Beenden").click()
 
     # Werwölfe – eine komplette Nacht + Tag
-    start("werewolf"); deal(shot="08-werwolf-rolle.png")
+    start("werewolf")
+    ok("Werwolf: Erzähler begrüßt", page.locator(".narrator").count() == 1)
+    page.screenshot(path=str(SHOTS / "08a-werwolf-erzaehler.png"))
+    page.locator(".btn", has_text="Rollen verteilen").click()
+    deal(shot="08-werwolf-rolle.png")
+    ok("Werwolf: Erzähler in der Nacht", page.locator(".narrator").count() == 1)
     page.locator(".btn", has_text="Nacht beginnen").click()
     for i in range(6):
         page.locator(".btn", has_text="ansehen").click()
@@ -93,7 +98,8 @@ with sync_playwright() as p:
         page.locator(".secret-wrap .grid .btn").first.click()
         if i == 0: page.screenshot(path=str(SHOTS / "09-werwolf-nacht.png"))
         page.locator(".btn.secret", has_text="Verbergen").click()
-    ok("Werwolf: Morgen", page.locator("text=Guten Morgen!").count() == 1)
+    ok("Werwolf: Morgen", page.locator("text=Guten Morgen!").count() == 1 and page.locator(".narrator").count() == 1)
+    page.screenshot(path=str(SHOTS / "09a-werwolf-morgen.png"))
     page.locator(".btn", has_text="Zum Tag").click()
     page.locator(".btn", has_text="Niemand wird verbannt").click()
     ok("Werwolf: Tagesergebnis", page.locator("text=Abgestimmt").count() == 1)

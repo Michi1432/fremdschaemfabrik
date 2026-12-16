@@ -1048,3 +1048,3559 @@ Sport | 3 | Halbzeit | Pause
 18+ | 2 | Sex am Strand | Sand
 18+ | 3 | Mile High Club | Flugzeug
 18+ | 2 | Schlafzimmerspiegel | Decke
+
+# --- Erweiterung v5 (Dezember 2026) ---
+Essen | 1 | Bratkartoffeln | Pfanne
+Essen | 1 | Nudelsalat | Party
+Essen | 1 | Fischbrötchen | Hafen
+Essen | 1 | Leberwurst | Brot
+Essen | 1 | Salami | Scheiben
+Essen | 1 | Schinken | rosa
+Essen | 1 | Gouda | gelb
+Essen | 1 | Camembert | weich
+Essen | 1 | Mozzarella | Kugel
+Essen | 1 | Frischkäse | Brot
+Essen | 1 | Erdnussbutter | klebrig
+Essen | 1 | Toastbrot | Scheibe
+Essen | 1 | Vollkornbrot | Körner
+Essen | 1 | Brötchen | Bäcker
+Essen | 1 | Laugenbrezel | Salz
+Essen | 1 | Hefezopf | geflochten
+Essen | 1 | Käsekuchen | Quark
+Essen | 1 | Erdbeerkuchen | Sommer
+Essen | 1 | Zimtschnecke | Duft
+Essen | 1 | Plätzchen | Advent
+Essen | 1 | Spekulatius | Gewürz
+Essen | 1 | Christstollen | Puderzucker
+Essen | 1 | Osterei | bunt
+Essen | 1 | Schokohase | Ostern
+Essen | 1 | Adventskalender | Türchen
+Essen | 1 | Nachos | Dip
+Essen | 1 | Salzstangen | knusprig
+Essen | 1 | Erdnussflips | orange
+Essen | 1 | Softeis | Waffel
+Essen | 1 | Milchshake | Strohhalm
+Essen | 1 | Kakao | warm
+Essen | 1 | Limonade | sprudelnd
+Essen | 1 | Orangensaft | Frühstück
+Essen | 1 | Apfelschorle | Glas
+Essen | 1 | Mineralwasser | Flasche
+Essen | 1 | Eistee | kalt
+Essen | 1 | Cola | braun
+Essen | 1 | Heiße Schokolade | Winter
+Essen | 1 | Tomatensuppe | rot
+Essen | 1 | Hühnersuppe | krank
+Essen | 1 | Kartoffelsuppe | Topf
+Essen | 1 | Erbsensuppe | grün
+Essen | 1 | Pommes rot-weiß | Bude
+Essen | 1 | Chicken Nuggets | Box
+Essen | 1 | Hamburger | Brötchen
+Essen | 1 | Cheeseburger | Käse
+Essen | 1 | Pizza Margherita | Basilikum
+Essen | 1 | Spaghetti Bolognese | Soße
+Essen | 1 | Spiegelei | Dotter
+Essen | 1 | Waffeln | Eisen
+Essen | 1 | Wiener Würstchen | Glas
+Essen | 1 | Gurkensalat | Dill
+Essen | 1 | Möhre | orange
+Essen | 1 | Birne | Form
+Essen | 1 | Pflaume | lila
+Essen | 1 | Kirsche | Stiel
+Essen | 1 | Weintrauben | Rebe
+Essen | 1 | Mandarine | Advent
+Essen | 1 | Himbeere | Strauch
+Essen | 1 | Blaubeere | blau
+Essen | 1 | Melone | groß
+Essen | 1 | Kokosnuss | Palme
+Essen | 1 | Tomate | Strauch
+Essen | 1 | Paprika | Schote
+Essen | 1 | Champignon | Pilz
+Essen | 1 | Blumenkohl | weiß
+Essen | 1 | Spinat | Popeye
+Essen | 1 | Erbsen | Schote
+Essen | 1 | Mais | Kolben
+Essen | 1 | Kürbis | Halloween
+Essen | 1 | Radieschen | scharf
+Essen | 1 | Salatgurke | grün
+Essen | 1 | Kopfsalat | Blätter
+Essen | 2 | Ofenkartoffel | Folie
+Essen | 2 | Kroketten | frittiert
+Essen | 2 | Rösti | Schweiz
+Essen | 2 | Germknödel | Mohn
+Essen | 2 | Semmelknödel | Bayern
+Essen | 2 | Kartoffelknödel | Soße
+Essen | 2 | Schupfnudeln | Sauerkraut
+Essen | 2 | Käsespätzle | Zwiebeln
+Essen | 2 | Zwiebelkuchen | Herbst
+Essen | 2 | Quiche | Frankreich
+Essen | 2 | Ratatouille | Gemüse
+Essen | 2 | Chili con Carne | Bohnen
+Essen | 2 | Burrito | Tortilla
+Essen | 2 | Taco | Mexiko
+Essen | 2 | Enchilada | überbacken
+Essen | 2 | Frühlingsrolle | frittiert
+Essen | 2 | Gebratene Nudeln | Wok
+Essen | 2 | Curry | Gewürz
+Essen | 2 | Falafel | Bällchen
+Essen | 2 | Tzatziki | Joghurt
+Essen | 2 | Bruschetta | Brot
+Essen | 2 | Risotto | cremig
+Essen | 2 | Gnocchi | Kartoffel
+Essen | 2 | Ravioli | gefüllt
+Essen | 2 | Tortellini | Ring
+Essen | 2 | Carbonara | Ei
+Essen | 2 | Pesto | grün
+Essen | 2 | Antipasti | Vorspeise
+Essen | 2 | Tapas | Spanien
+Essen | 2 | Paella | Pfanne
+Essen | 2 | Croque | überbacken
+Essen | 2 | Club Sandwich | Zahnstocher
+Essen | 2 | Bagel | Loch
+Essen | 2 | Wrap | gerollt
+Essen | 2 | Bowl | Schale
+Essen | 2 | Porridge | Haferflocken
+Essen | 2 | Cornflakes | Milch
+Essen | 2 | Granola | knusprig
+Essen | 2 | Pancakes | Sirup
+Essen | 2 | French Toast | Ei
+Essen | 2 | Eggs Benedict | Brunch
+Essen | 2 | Shakshuka | Pfanne
+Essen | 2 | Omelett | gefaltet
+Essen | 2 | Toast Hawaii | Ananas
+Essen | 2 | Mettbrötchen | roh
+Essen | 2 | Strammer Max | Spiegelei
+Essen | 2 | Leberkäse | Semmel
+Essen | 2 | Weißwurst | Senf
+Essen | 2 | Schweinshaxe | Kruste
+Essen | 2 | Sauerbraten | Rosinen
+Essen | 2 | Rouladen | Gurke
+Essen | 2 | Gänsebraten | Weihnachten
+Essen | 2 | Entenbrust | rosa
+Essen | 2 | Hähnchenkeule | knusprig
+Essen | 2 | Brathähnchen | Grill
+Essen | 2 | Grillspieß | Spieß
+Essen | 2 | Steak | medium
+Essen | 2 | Tafelspitz | Wien
+Essen | 2 | Wiener Schnitzel | paniert
+Essen | 2 | Jägerschnitzel | Pilze
+Essen | 2 | Paprikasoße | Paprika
+Essen | 2 | Bratensoße | braun
+Essen | 2 | Senfei | Kartoffeln
+Essen | 2 | Hering in Sahne | Fisch
+Essen | 2 | Matjes | Norden
+Essen | 2 | Lachs | rosa
+Essen | 2 | Forelle | Bach
+Essen | 2 | Thunfisch | Dose
+Essen | 2 | Garnelen | Meer
+Essen | 2 | Muscheln | Schale
+Essen | 2 | Tintenfischringe | frittiert
+Essen | 2 | Austern | Schale
+Essen | 2 | Kaviar | teuer
+Essen | 2 | Hummer | Scheren
+Essen | 2 | Krabbenbrötchen | Nordsee
+Essen | 2 | Apfelkuchen | Streusel
+Essen | 2 | Streuselkuchen | Blech
+Essen | 2 | Donauwelle | Welle
+Essen | 2 | Frankfurter Kranz | Krokant
+Essen | 2 | Sachertorte | Wien
+Essen | 2 | Panna Cotta | Italien
+Essen | 2 | Crème brûlée | Kruste
+Essen | 2 | Mousse au Chocolat | luftig
+Essen | 2 | Vanillepudding | Haut
+Essen | 2 | Rote Grütze | Beeren
+Essen | 2 | Götterspeise | wackelig
+Essen | 2 | Obstsalat | bunt
+Essen | 2 | Bratapfel | Winter
+Essen | 2 | Kompott | Glas
+Essen | 2 | Apfelmus | Brei
+Essen | 2 | Pflaumenmus | Glas
+Essen | 2 | Ahornsirup | Kanada
+Essen | 2 | Marmelade | Glas
+Essen | 2 | Gelee | durchsichtig
+Essen | 2 | Mayonnaise | weiß
+Essen | 2 | Remoulade | Fisch
+Essen | 2 | Senf | scharf
+Essen | 2 | Meerrettich | Tränen
+Essen | 2 | Essig | sauer
+Essen | 2 | Olivenöl | grün
+Essen | 2 | Pfeffer | Mühle
+Essen | 2 | Salz | Streuer
+Essen | 2 | Paprikapulver | rot
+Essen | 2 | Oregano | Pizza
+Essen | 2 | Basilikum | grün
+Essen | 2 | Petersilie | Deko
+Essen | 2 | Schnittlauch | Röllchen
+Essen | 2 | Rosmarin | Zweig
+Essen | 2 | Zimt | Stange
+Essen | 2 | Vanille | Schote
+Essen | 2 | Muskat | reiben
+Essen | 3 | Bouillabaisse | Marseille
+Essen | 3 | Gazpacho | kalt
+Essen | 3 | Borschtsch | Rote Bete
+Essen | 3 | Pho | Vietnam
+Essen | 3 | Ramen | Japan
+Essen | 3 | Dim Sum | Körbchen
+Essen | 3 | Bibimbap | Korea
+Essen | 3 | Pad Thai | Erdnuss
+Essen | 3 | Baba Ganoush | Aubergine
+Essen | 3 | Couscous | Körner
+Essen | 3 | Tajine | Topf
+Essen | 3 | Moussaka | Aubergine
+Essen | 3 | Baklava | süß
+Essen | 3 | Churros | Zucker
+Essen | 3 | Pastel de Nata | Portugal
+Essen | 3 | Macarons | bunt
+Essen | 3 | Éclair | länglich
+Essen | 3 | Profiteroles | Windbeutel
+Essen | 3 | Windbeutel | Sahne
+Essen | 3 | Cannoli | Sizilien
+Essen | 3 | Gelato | Italien
+Essen | 3 | Affogato | Espresso
+Essen | 3 | Sorbet | fruchtig
+Essen | 3 | Parfait | gefroren
+Essen | 3 | Zabaione | schaumig
+Essen | 3 | Pharisäer | Rum
+Essen | 3 | Grünkohl mit Pinkel | Bremen
+Essen | 3 | Himmel und Erde | Rheinland
+Essen | 3 | Halve Hahn | Köln
+Essen | 3 | Handkäs mit Musik | Hessen
+Essen | 3 | Bethmännchen | Frankfurt
+Essen | 3 | Leipziger Allerlei | Gemüse
+Essen | 3 | Thüringer Klöße | rund
+Essen | 3 | Dresdner Christstollen | Sachsen
+Essen | 3 | Aachener Printen | hart
+Essen | 3 | Nürnberger Rostbratwürstchen | klein
+Essen | 3 | Bamberger Rauchbier | Rauch
+Essen | 3 | Obazda | Bayern
+Essen | 3 | Brezenknödel | Laugen
+Essen | 3 | Flädlesuppe | Schwaben
+Essen | 3 | Linsen mit Spätzle | Schwaben
+Essen | 3 | Saure Kutteln | Innereien
+Essen | 3 | Pfälzer Saumagen | Pfalz
+Essen | 3 | Rheinischer Sauerbraten | Rosinen
+Essen | 3 | Frankfurter Grüne Soße | Kräuter
+Essen | 3 | Königsberger Marzipan | Mandeln
+Essen | 3 | Lübecker Marzipan | Mandeln
+Essen | 3 | Baumkuchen | Ringe
+Essen | 3 | Prinzregententorte | Schichten
+Essen | 3 | Herrencreme | Rum
+Essen | 3 | Kalter Hund | Kekse
+Essen | 3 | Russischer Zupfkuchen | gezupft
+Essen | 3 | Friesentorte | Pflaumen
+Essen | 3 | Eierlikör | gelb
+Essen | 3 | Glühwein | Weihnachtsmarkt
+Essen | 3 | Feuerzangenbowle | brennend
+Essen | 3 | Kinderpunsch | warm
+Essen | 3 | Holunderblütensirup | Blüte
+Essen | 3 | Kombucha | fermentiert
+Essen | 3 | Matcha Latte | grün
+Essen | 3 | Chai Latte | Gewürz
+Essen | 3 | Flat White | Kaffee
+Essen | 3 | Espresso Macchiato | klein
+Essen | 3 | Cold Brew | kalt
+Essen | 3 | Smoothie Bowl | bunt
+Essen | 3 | Açaí | Beere
+Essen | 3 | Chiasamen | klein
+Essen | 3 | Quinoa | Körner
+Essen | 3 | Bulgur | Weizen
+Essen | 3 | Tempeh | Soja
+Essen | 3 | Seitan | Weizen
+Essen | 3 | Edamame | Bohnen
+Essen | 3 | Pak Choi | Kohl
+Essen | 3 | Topinambur | Knolle
+Essen | 3 | Pastinake | Wurzel
+Essen | 3 | Schwarzwurzel | Winter
+Essen | 3 | Romanesco | Spirale
+Essen | 3 | Mangold | Blätter
+Essen | 3 | Fenchel | Anis
+Essen | 3 | Okra | Schote
+Essen | 3 | Physalis | Lampion
+Essen | 3 | Litschi | weiß
+Essen | 3 | Drachenfrucht | pink
+Essen | 3 | Kaki | orange
+Essen | 3 | Papaya | Kerne
+Essen | 3 | Maracuja | sauer
+Essen | 3 | Guave | tropisch
+Essen | 3 | Kumquat | klein
+Essen | 3 | Sternfrucht | Stern
+Essen | 3 | Feige | süß
+Essen | 3 | Dattel | Wüste
+Essen | 3 | Quitte | hart
+Essen | 3 | Stachelbeere | sauer
+Essen | 3 | Johannisbeere | Rispe
+Essen | 3 | Holunder | schwarz
+Essen | 3 | Sanddorn | orange
+Essen | 3 | Hagebutte | Tee
+Tiere | 1 | Huhn | Ei
+Tiere | 1 | Hahn | krähen
+Tiere | 1 | Gans | schnattern
+Tiere | 1 | Kaninchen | Möhre
+Tiere | 1 | Meerschweinchen | quieken
+Tiere | 1 | Goldfisch | Glas
+Tiere | 1 | Wellensittich | Käfig
+Tiere | 1 | Gorilla | stark
+Tiere | 1 | Schlange | zischen
+Tiere | 1 | Reh | scheu
+Tiere | 1 | Hirsch | Geweih
+Tiere | 1 | Wildschwein | Wald
+Tiere | 1 | Adler | fliegen
+Tiere | 1 | Taube | Stadt
+Tiere | 1 | Spatz | klein
+Tiere | 1 | Möwe | Strand
+Tiere | 1 | Eisbär | weiß
+Tiere | 1 | Seestern | Strand
+Tiere | 1 | Krabbe | Scheren
+Tiere | 1 | Schmetterling | bunt
+Tiere | 1 | Wespe | Stich
+Tiere | 1 | Spinne | Netz
+Tiere | 1 | Mücke | Stich
+Tiere | 1 | Regenwurm | Erde
+Tiere | 1 | Ratte | Kanal
+Tiere | 1 | Panda | Bambus
+Tiere | 1 | Kamel | Höcker
+Tiere | 1 | Nilpferd | Fluss
+Tiere | 1 | Schwan | weiß
+Tiere | 1 | Maulwurf | Hügel
+Tiere | 1 | Dackel | Würstchen
+Tiere | 1 | Pudel | Locken
+Tiere | 1 | Schäferhund | Polizei
+Tiere | 1 | Dalmatiner | Punkte
+Tiere | 1 | Mops | Falten
+Tiere | 1 | Chihuahua | winzig
+Tiere | 1 | Perserkatze | flauschig
+Tiere | 1 | Pony | klein
+Tiere | 1 | Kälbchen | jung
+Tiere | 1 | Küken | gelb
+Tiere | 1 | Ferkel | rosa
+Tiere | 1 | Lämmchen | jung
+Tiere | 1 | Welpe | verspielt
+Tiere | 1 | Kätzchen | süß
+Tiere | 2 | Ameisenbär | Zunge
+Tiere | 2 | Tapir | Rüssel
+Tiere | 2 | Gepard | schnell
+Tiere | 2 | Leopard | Flecken
+Tiere | 2 | Jaguar | Dschungel
+Tiere | 2 | Puma | Berg
+Tiere | 2 | Luchs | Pinsel
+Tiere | 2 | Hyäne | lachen
+Tiere | 2 | Stinktier | Gestank
+Tiere | 2 | Otter | Fluss
+Tiere | 2 | Seeotter | Hände
+Tiere | 2 | Murmeltier | pfeifen
+Tiere | 2 | Siebenschläfer | schlafen
+Tiere | 2 | Wiesel | flink
+Tiere | 2 | Marder | Auto
+Tiere | 2 | Iltis | Geruch
+Tiere | 2 | Dachs | Bau
+Tiere | 2 | Elch | Schweden
+Tiere | 2 | Rentier | Weihnachten
+Tiere | 2 | Bison | Prärie
+Tiere | 2 | Yak | Tibet
+Tiere | 2 | Gnu | Herde
+Tiere | 2 | Antilope | springen
+Tiere | 2 | Gazelle | flink
+Tiere | 2 | Strauß | Federn
+Tiere | 2 | Emu | Australien
+Tiere | 2 | Kiwi | Neuseeland
+Tiere | 2 | Tukan | Schnabel
+Tiere | 2 | Kuckuck | Uhr
+Tiere | 2 | Rabe | schwarz
+Tiere | 2 | Krähe | krächzen
+Tiere | 2 | Elster | klauen
+Tiere | 2 | Amsel | singen
+Tiere | 2 | Rotkehlchen | Brust
+Tiere | 2 | Meise | Futter
+Tiere | 2 | Fink | zwitschern
+Tiere | 2 | Reiher | Teich
+Tiere | 2 | Kranich | Zug
+Tiere | 2 | Pelikan | Schnabel
+Tiere | 2 | Albatros | Meer
+Tiere | 2 | Kormoran | tauchen
+Tiere | 2 | Geier | kreisen
+Tiere | 2 | Falke | jagen
+Tiere | 2 | Habicht | Greifvogel
+Tiere | 2 | Bussard | Feld
+Tiere | 2 | Uhu | groß
+Tiere | 2 | Nachtigall | Gesang
+Tiere | 2 | Lerche | früh
+Tiere | 2 | Orca | schwarz-weiß
+Tiere | 2 | Narwal | Horn
+Tiere | 2 | Walross | Stoßzähne
+Tiere | 2 | Seekuh | träge
+Tiere | 2 | Rochen | flach
+Tiere | 2 | Muräne | Felsen
+Tiere | 2 | Kugelfisch | giftig
+Tiere | 2 | Clownfisch | Anemone
+Tiere | 2 | Piranha | Zähne
+Tiere | 2 | Hecht | Raubfisch
+Tiere | 2 | Karpfen | Teich
+Tiere | 2 | Aal | glitschig
+Tiere | 2 | Sardine | Dose
+Tiere | 2 | Schwertfisch | Nase
+Tiere | 2 | Languste | Meer
+Tiere | 2 | Garnele | klein
+Tiere | 2 | Einsiedlerkrebs | Haus
+Tiere | 2 | Nautilus | Schale
+Tiere | 2 | Seeigel | Stacheln
+Tiere | 2 | Koralle | Riff
+Tiere | 2 | Seeanemone | Tentakel
+Tiere | 2 | Leguan | Echse
+Tiere | 2 | Waran | Komodo
+Tiere | 2 | Alligator | Sumpf
+Tiere | 2 | Kobra | Haube
+Tiere | 2 | Python | würgen
+Tiere | 2 | Klapperschlange | Rassel
+Tiere | 2 | Blindschleiche | glatt
+Tiere | 2 | Salamander | feucht
+Tiere | 2 | Molch | Teich
+Tiere | 2 | Kröte | warzig
+Tiere | 2 | Laubfrosch | grün
+Tiere | 2 | Kaulquappe | Schwanz
+Tiere | 2 | Hummel | dick
+Tiere | 2 | Hornisse | groß
+Tiere | 2 | Libelle | Teich
+Tiere | 2 | Grashüpfer | Wiese
+Tiere | 2 | Grille | zirpen
+Tiere | 2 | Heuschrecke | Schwarm
+Tiere | 2 | Gottesanbeterin | Beine
+Tiere | 2 | Maikäfer | Mai
+Tiere | 2 | Hirschkäfer | Geweih
+Tiere | 2 | Mistkäfer | Kugel
+Tiere | 2 | Termite | Hügel
+Tiere | 2 | Raupe | fressen
+Tiere | 2 | Motte | Licht
+Tiere | 2 | Zecke | Wald
+Tiere | 2 | Floh | springen
+Tiere | 2 | Laus | Kopf
+Tiere | 2 | Kakerlake | Küche
+Tiere | 2 | Tausendfüßler | Beine
+Tiere | 2 | Skorpion | Stachel
+Tiere | 2 | Vogelspinne | haarig
+Tiere | 2 | Silberfischchen | Bad
+Tiere | 3 | Quokka | Lächeln
+Tiere | 3 | Beutelteufel | Tasmanien
+Tiere | 3 | Koboldmaki | Augen
+Tiere | 3 | Fingertier | Madagaskar
+Tiere | 3 | Lemur | Schwanz
+Tiere | 3 | Gibbon | schwingen
+Tiere | 3 | Orang-Utan | rot
+Tiere | 3 | Mandrill | bunt
+Tiere | 3 | Pavian | Po
+Tiere | 3 | Schimpanse | schlau
+Tiere | 3 | Bonobo | friedlich
+Tiere | 3 | Kapuzineraffe | klein
+Tiere | 3 | Brüllaffe | laut
+Tiere | 3 | Nasenaffe | Nase
+Tiere | 3 | Zwergflusspferd | klein
+Tiere | 3 | Spitzmaulnashorn | Afrika
+Tiere | 3 | Schneeleopard | Berg
+Tiere | 3 | Nebelparder | Asien
+Tiere | 3 | Serval | Ohren
+Tiere | 3 | Karakal | Pinsel
+Tiere | 3 | Ozelot | gefleckt
+Tiere | 3 | Fennek | Ohren
+Tiere | 3 | Polarfuchs | weiß
+Tiere | 3 | Marderhund | Asien
+Tiere | 3 | Dingo | Australien
+Tiere | 3 | Kojote | Prärie
+Tiere | 3 | Schakal | Afrika
+Tiere | 3 | Hyänenhund | Afrika
+Tiere | 3 | Vielfraß | Norden
+Tiere | 3 | Honigdachs | furchtlos
+Tiere | 3 | Zibetkatze | Kaffee
+Tiere | 3 | Stachelschwein | Stacheln
+Tiere | 3 | Chinchilla | weich
+Tiere | 3 | Capybara | entspannt
+Tiere | 3 | Präriehund | Bau
+Tiere | 3 | Lemming | Norden
+Tiere | 3 | Pfeifhase | Berg
+Tiere | 3 | Springmaus | Wüste
+Tiere | 3 | Maulwurfsgrille | graben
+Tiere | 3 | Gabelbock | schnell
+Tiere | 3 | Springbock | hüpfen
+Tiere | 3 | Kudu | Hörner
+Tiere | 3 | Oryx | Spieß
+Tiere | 3 | Steinbock | Berg
+Tiere | 3 | Gämse | Alpen
+Tiere | 3 | Mufflon | Schaf
+Tiere | 3 | Wasserbüffel | Reis
+Tiere | 3 | Zebu | Höcker
+Tiere | 3 | Trampeltier | zwei Höcker
+Tiere | 3 | Dromedar | ein Höcker
+Tiere | 3 | Vikunja | Anden
+Tiere | 3 | Guanako | Anden
+Tiere | 3 | Riesenseeadler | groß
+Tiere | 3 | Kondor | Anden
+Tiere | 3 | Harpyie | Greif
+Tiere | 3 | Sekretär | Beine
+Tiere | 3 | Kasuar | Helm
+Tiere | 3 | Nandu | Südamerika
+Tiere | 3 | Kakapo | flugunfähig
+Tiere | 3 | Papageitaucher | bunt
+Tiere | 3 | Basstölpel | Felsen
+Tiere | 3 | Löffler | Schnabel
+Tiere | 3 | Ibis | Ägypten
+Tiere | 3 | Marabu | kahl
+Tiere | 3 | Wiedehopf | Krone
+Tiere | 3 | Eisvogel | blau
+Tiere | 3 | Pirol | gelb
+Tiere | 3 | Zaunkönig | klein
+Tiere | 3 | Gimpel | rot
+Tiere | 3 | Stieglitz | bunt
+Tiere | 3 | Seidenschwanz | Winter
+Tiere | 3 | Paradiesvogel | Tanz
+Tiere | 3 | Leierschwanz | Imitator
+Tiere | 3 | Laubenvogel | Deko
+Tiere | 3 | Beo | sprechen
+Tiere | 3 | Ara | bunt
+Tiere | 3 | Nymphensittich | Haube
+Tiere | 3 | Mantarochen | groß
+Tiere | 3 | Walhai | riesig
+Tiere | 3 | Hammerhai | Kopf
+Tiere | 3 | Blauwal | größte
+Tiere | 3 | Belugawal | weiß
+Tiere | 3 | Seeleopard | Antarktis
+Tiere | 3 | See-Elefant | Nase
+Tiere | 3 | Pfeilschwanzkrebs | alt
+Tiere | 3 | Pistolenkrebs | knallen
+Tiere | 3 | Fangschreckenkrebs | schlagen
+Tiere | 3 | Riesenkalmar | Tiefsee
+Tiere | 3 | Anglerfisch | Licht
+Tiere | 3 | Laternenfisch | leuchten
+Tiere | 3 | Steinfisch | giftig
+Tiere | 3 | Feuerfisch | Stacheln
+Tiere | 3 | Mondfisch | groß
+Tiere | 3 | Quastenflosser | Fossil
+Tiere | 3 | Lungenfisch | atmen
+Tiere | 3 | Grottenolm | Höhle
+Tiere | 3 | Komodowaran | Insel
+Tiere | 3 | Gila-Krustenechse | giftig
+Tiere | 3 | Dornteufel | Wüste
+Tiere | 3 | Tuatara | Neuseeland
+Tiere | 3 | Pfeilgiftfrosch | bunt
+Tiere | 3 | Glasfrosch | durchsichtig
+Tiere | 3 | Ochsenfrosch | laut
+Tiere | 3 | Wasserläufer | Teich
+Tiere | 3 | Bärtierchen | robust
+Tiere | 3 | Stabheuschrecke | Ast
+Tiere | 3 | Wandelndes Blatt | Tarnung
+Tiere | 3 | Pillendreher | Kugel
+Tiere | 3 | Totengräber | Käfer
+Tiere | 3 | Schwalbenschwanz | Falter
+Tiere | 3 | Admiral | Falter
+Tiere | 3 | Zitronenfalter | gelb
+Tiere | 3 | Pfauenauge | Muster
+Orte | 1 | Metzgerei | Wurst
+Orte | 1 | Arztpraxis | Wartezimmer
+Orte | 1 | Bank | Geld
+Orte | 1 | Post | Briefe
+Orte | 1 | Bushaltestelle | warten
+Orte | 1 | Parkplatz | Auto
+Orte | 1 | Garage | Auto
+Orte | 1 | Friedhof | Grab
+Orte | 1 | Zirkus | Manege
+Orte | 1 | Theater | Bühne
+Orte | 1 | Café | Kuchen
+Orte | 1 | Kneipe | Bier
+Orte | 1 | Disco | tanzen
+Orte | 1 | Stall | Kühe
+Orte | 1 | Scheune | Heu
+Orte | 1 | Garten | Blumen
+Orte | 1 | Balkon | Aussicht
+Orte | 1 | Wohnzimmer | Sofa
+Orte | 1 | Schlafzimmer | Bett
+Orte | 1 | Kinderzimmer | Spielzeug
+Orte | 1 | Flur | Garderobe
+Orte | 1 | Treppenhaus | Stufen
+Orte | 1 | Fahrstuhl | Knopf
+Orte | 1 | Büro | Schreibtisch
+Orte | 1 | Fabrik | Maschinen
+Orte | 1 | Baustelle | Kran
+Orte | 1 | Werkstatt | Werkzeug
+Orte | 1 | Brücke | Fluss
+Orte | 1 | Tunnel | dunkel
+Orte | 1 | Autobahn | schnell
+Orte | 1 | Kreuzung | Ampel
+Orte | 1 | Marktplatz | Stände
+Orte | 1 | Fußgängerzone | Läden
+Orte | 1 | Einkaufszentrum | Läden
+Orte | 1 | Kaufhaus | Rolltreppe
+Orte | 1 | Buchhandlung | Bücher
+Orte | 1 | Blumenladen | Strauß
+Orte | 1 | Imbiss | Pommes
+Orte | 1 | Freibad | Sommer
+Orte | 1 | Sportplatz | Rasen
+Orte | 1 | Bowlingbahn | Strike
+Orte | 1 | Minigolfplatz | Schläger
+Orte | 1 | Jahrmarkt | Karussell
+Orte | 2 | Hauptbahnhof | Großstadt
+Orte | 2 | U-Bahn-Station | unterirdisch
+Orte | 2 | Raststätte | Autobahn
+Orte | 2 | Fähranleger | Schiff
+Orte | 2 | Jachthafen | Boote
+Orte | 2 | Containerhafen | Kräne
+Orte | 2 | Flugzeughangar | groß
+Orte | 2 | Kontrollturm | Flughafen
+Orte | 2 | Gepäckband | Koffer
+Orte | 2 | Duty-free-Shop | zollfrei
+Orte | 2 | Wartehalle | Gate
+Orte | 2 | Zollstation | Kontrolle
+Orte | 2 | Grenzübergang | Pass
+Orte | 2 | Botschaft | Diplomat
+Orte | 2 | Konsulat | Visum
+Orte | 2 | Parlament | Abgeordnete
+Orte | 2 | Gericht | Richter
+Orte | 2 | Gefängnis | Zelle
+Orte | 2 | Kaserne | Soldaten
+Orte | 2 | Ruine | alt
+Orte | 2 | Kloster | Mönche
+Orte | 2 | Dom | groß
+Orte | 2 | Kapelle | klein
+Orte | 2 | Moschee | Minarett
+Orte | 2 | Synagoge | Gebet
+Orte | 2 | Tempel | Statue
+Orte | 2 | Pagode | Asien
+Orte | 2 | Pyramide | Ägypten
+Orte | 2 | Amphitheater | rund
+Orte | 2 | Arena | Kampf
+Orte | 2 | Planetarium | Sterne
+Orte | 2 | Aquarium | Fische
+Orte | 2 | Botanischer Garten | Pflanzen
+Orte | 2 | Schrebergarten | Laube
+Orte | 2 | Gärtnerei | Pflanzen
+Orte | 2 | Baumschule | Bäume
+Orte | 2 | Weinkeller | Fässer
+Orte | 2 | Brauerei | Bier
+Orte | 2 | Mühle | Mehl
+Orte | 2 | Sägewerk | Holz
+Orte | 2 | Steinbruch | Felsen
+Orte | 2 | Bergwerk | unter Tage
+Orte | 2 | Kraftwerk | Strom
+Orte | 2 | Windpark | Rotoren
+Orte | 2 | Mülldeponie | Abfall
+Orte | 2 | Wertstoffhof | Container
+Orte | 2 | Waschstraße | Bürsten
+Orte | 2 | Autowerkstatt | Hebebühne
+Orte | 2 | Autohaus | Neuwagen
+Orte | 2 | Schrottplatz | alt
+Orte | 2 | Lagerhalle | Regale
+Orte | 2 | Kühlhaus | kalt
+Orte | 2 | Großmarkt | früh
+Orte | 2 | Antiquitätenladen | alt
+Orte | 2 | Pfandhaus | leihen
+Orte | 2 | Juwelier | Ringe
+Orte | 2 | Friseursalon | Schere
+Orte | 2 | Nagelstudio | Lack
+Orte | 2 | Tattoostudio | Nadel
+Orte | 2 | Kosmetiksalon | Pflege
+Orte | 2 | Solarium | braun
+Orte | 2 | Therme | warm
+Orte | 2 | Wellnesshotel | entspannen
+Orte | 2 | Kurort | Erholung
+Orte | 2 | Jugendherberge | Schlafsaal
+Orte | 2 | Pension | Frühstück
+Orte | 2 | Ferienwohnung | Urlaub
+Orte | 2 | Wohnwagen | Camping
+Orte | 2 | Hütte | Berg
+Orte | 2 | Almhütte | Kühe
+Orte | 2 | Skihütte | Après-Ski
+Orte | 2 | Skilift | Sessel
+Orte | 2 | Piste | Schnee
+Orte | 2 | Sprungschanze | weit
+Orte | 2 | Eisbahn | Schlittschuh
+Orte | 2 | Rodelbahn | Schlitten
+Orte | 2 | Golfplatz | Loch
+Orte | 2 | Tennisplatz | Netz
+Orte | 2 | Reitstall | Pferde
+Orte | 2 | Hundeschule | Training
+Orte | 2 | Tierarztpraxis | Haustiere
+Orte | 2 | Wildpark | Rehe
+Orte | 2 | Streichelzoo | Ziegen
+Orte | 2 | Abenteuerspielplatz | klettern
+Orte | 2 | Kletterhalle | Wand
+Orte | 2 | Trampolinhalle | springen
+Orte | 2 | Lasertag-Arena | dunkel
+Orte | 2 | Spielhalle | Automaten
+Orte | 2 | Casino | Roulette
+Orte | 2 | Nachtclub | spät
+Orte | 2 | Bar | Cocktail
+Orte | 2 | Biergarten | Kastanien
+Orte | 2 | Weinstube | Wein
+Orte | 2 | Imbissbude | Wurst
+Orte | 2 | Kantine | Tablett
+Orte | 2 | Mensa | Studenten
+Orte | 2 | Hörsaal | Vorlesung
+Orte | 2 | Labor | Experiment
+Orte | 2 | Lehrerzimmer | Kaffee
+Orte | 2 | Sekretariat | Schule
+Orte | 2 | Aula | Bühne
+Orte | 2 | Schulhof | Pause
+Orte | 2 | Umkleidekabine | Spind
+Orte | 2 | Operationssaal | steril
+Orte | 2 | Kreißsaal | Geburt
+Orte | 2 | Intensivstation | Monitor
+Orte | 2 | Altenheim | Senioren
+Orte | 2 | Kita | Kinder
+Orte | 2 | Rathausplatz | Brunnen
+Orte | 2 | Stadtpark | grün
+Orte | 2 | Hinterhof | Mülltonnen
+Orte | 2 | Dachterrasse | Aussicht
+Orte | 2 | Wintergarten | Glas
+Orte | 2 | Gartenlaube | Holz
+Orte | 2 | Baumhaus | Leiter
+Orte | 2 | Bunker | Beton
+Orte | 2 | Tresorraum | Bank
+Orte | 3 | Panamakanal | Schiffe
+Orte | 3 | Suezkanal | Ägypten
+Orte | 3 | Niagarafälle | Wasser
+Orte | 3 | Grand Canyon | Schlucht
+Orte | 3 | Death Valley | heiß
+Orte | 3 | Yellowstone | Geysir
+Orte | 3 | Times Square | Leuchtreklame
+Orte | 3 | Central Park | New York
+Orte | 3 | Golden Gate Bridge | rot
+Orte | 3 | Freiheitsstatue | Fackel
+Orte | 3 | Hollywood-Schild | Hügel
+Orte | 3 | Alcatraz | Insel
+Orte | 3 | Weißes Haus | Präsident
+Orte | 3 | Kreml | Moskau
+Orte | 3 | Roter Platz | Moskau
+Orte | 3 | Big Ben | Uhr
+Orte | 3 | Tower Bridge | London
+Orte | 3 | Buckingham Palace | König
+Orte | 3 | Stonehenge | Steine
+Orte | 3 | Eiffelturm | Paris
+Orte | 3 | Louvre | Pyramide
+Orte | 3 | Mont-Saint-Michel | Insel
+Orte | 3 | Versailles | Schloss
+Orte | 3 | Kolosseum | Gladiatoren
+Orte | 3 | Schiefer Turm von Pisa | schief
+Orte | 3 | Vatikan | Papst
+Orte | 3 | Markusplatz | Tauben
+Orte | 3 | Akropolis | Athen
+Orte | 3 | Sagrada Família | Gaudí
+Orte | 3 | Alhambra | Granada
+Orte | 3 | Neuschwanstein | Ludwig
+Orte | 3 | Brandenburger Tor | Berlin
+Orte | 3 | Kölner Dom | Türme
+Orte | 3 | Elbphilharmonie | Hamburg
+Orte | 3 | Reichstag | Kuppel
+Orte | 3 | Zugspitze | Gipfel
+Orte | 3 | Helgoland | Insel
+Orte | 3 | Sylt | Nordsee
+Orte | 3 | Rügen | Kreidefelsen
+Orte | 3 | Loreley | Rhein
+Orte | 3 | Allianz Arena | Fußball
+Orte | 3 | Oktoberfest-Wiese | Zelte
+Orte | 3 | Reeperbahn | Kiez
+Orte | 3 | Chinesische Mauer | lang
+Orte | 3 | Verbotene Stadt | Peking
+Orte | 3 | Taj Mahal | weiß
+Orte | 3 | Angkor Wat | Tempel
+Orte | 3 | Machu Picchu | Inka
+Orte | 3 | Christusstatue | Rio
+Orte | 3 | Copacabana | Strand
+Orte | 3 | Osterinsel | Köpfe
+Orte | 3 | Uluru | Fels
+Orte | 3 | Opernhaus Sydney | Segel
+Orte | 3 | Great Barrier Reef | Korallen
+Orte | 3 | Kilimandscharo | Afrika
+Orte | 3 | Victoriafälle | Sambia
+Orte | 3 | Sahara | Wüste
+Orte | 3 | Amazonas | Fluss
+Orte | 3 | Galapagos | Schildkröten
+Orte | 3 | Antarktis | Eis
+Orte | 3 | Nordpol | Weihnachtsmann
+Orte | 3 | Mount Everest | höchste
+Orte | 3 | Matterhorn | Spitze
+Orte | 3 | Fujiyama | Japan
+Orte | 3 | Burj Khalifa | hoch
+Orte | 3 | Petra | Felsen
+Orte | 3 | Totes Meer | Salz
+Orte | 3 | Bermudadreieck | verschwunden
+Orte | 3 | Area 51 | Aliens
+Orte | 3 | Mondbasis | Weltraum
+Orte | 3 | Raumstation | Orbit
+Orte | 3 | Ölplattform | Meer
+Orte | 3 | Geisterstadt | leer
+Orte | 3 | Kreuzfahrtschiff | Deck
+Orte | 3 | Wüstenoase | Palmen
+Orte | 3 | Regenwald | feucht
+Orte | 3 | Mangrovenwald | Wurzeln
+Orte | 3 | Gletscherspalte | Eis
+Orte | 3 | Vulkankrater | Lava
+Orte | 3 | Geysirfeld | Dampf
+Orte | 3 | Salzwüste | weiß
+Orte | 3 | Sumpfgebiet | Moor
+Orte | 3 | Hochmoor | nass
+Orte | 3 | Heidelandschaft | lila
+Orte | 3 | Hopfenfeld | Bier
+Orte | 3 | Rapsfeld | gelb
+Orte | 3 | Maisfeld | Labyrinth
+Orte | 3 | Lavendelfeld | Provence
+Orte | 3 | Teeplantage | Hang
+Orte | 3 | Reisterrassen | Asien
+Orte | 3 | Kakaoplantage | Bohnen
+Gegenstände | 1 | Tisch | Beine
+Gegenstände | 1 | Sofa | gemütlich
+Gegenstände | 1 | Schrank | Türen
+Gegenstände | 1 | Regal | Bretter
+Gegenstände | 1 | Lampe | Licht
+Gegenstände | 1 | Kissen | weich
+Gegenstände | 1 | Decke | warm
+Gegenstände | 1 | Teppich | Boden
+Gegenstände | 1 | Vorhang | Fenster
+Gegenstände | 1 | Vase | Blumen
+Gegenstände | 1 | Bilderrahmen | Wand
+Gegenstände | 1 | Tür | öffnen
+Gegenstände | 1 | Fenster | Glas
+Gegenstände | 1 | Treppe | Stufen
+Gegenstände | 1 | Leiter | Sprossen
+Gegenstände | 1 | Eimer | Wasser
+Gegenstände | 1 | Besen | fegen
+Gegenstände | 1 | Schaufel | graben
+Gegenstände | 1 | Messer | scharf
+Gegenstände | 1 | Gabel | Zinken
+Gegenstände | 1 | Glas | trinken
+Gegenstände | 1 | Flasche | Deckel
+Gegenstände | 1 | Topf | kochen
+Gegenstände | 1 | Pfanne | braten
+Gegenstände | 1 | Kochlöffel | rühren
+Gegenstände | 1 | Schneebesen | schlagen
+Gegenstände | 1 | Dose | Blech
+Gegenstände | 1 | Korb | flechten
+Gegenstände | 1 | Tüte | tragen
+Gegenstände | 1 | Koffer | Reise
+Gegenstände | 1 | Tasche | Henkel
+Gegenstände | 1 | Geldbörse | Münzen
+Gegenstände | 1 | Bürste | Borsten
+Gegenstände | 1 | Zahnpasta | Tube
+Gegenstände | 1 | Seife | schäumen
+Gegenstände | 1 | Handtuch | trocken
+Gegenstände | 1 | Waschlappen | nass
+Gegenstände | 1 | Toilettenpapier | Rolle
+Gegenstände | 1 | Rasierer | Bart
+Gegenstände | 1 | Pflaster | Wunde
+Gegenstände | 1 | Heft | Linien
+Gegenstände | 1 | Stift | schreiben
+Gegenstände | 1 | Radiergummi | weg
+Gegenstände | 1 | Lineal | messen
+Gegenstände | 1 | Spitzer | spitz
+Gegenstände | 1 | Kleber | kleben
+Gegenstände | 1 | Papier | weiß
+Gegenstände | 1 | Briefumschlag | Post
+Gegenstände | 1 | Landkarte | Weg
+Gegenstände | 1 | Globus | rund
+Gegenstände | 1 | Puppe | spielen
+Gegenstände | 1 | Teddybär | kuscheln
+Gegenstände | 1 | Würfel | Augen
+Gegenstände | 1 | Spielkarten | mischen
+Gegenstände | 1 | Drachen | Wind
+Gegenstände | 1 | Kreide | Tafel
+Gegenstände | 1 | Nagel | Wand
+Gegenstände | 1 | Schraube | drehen
+Gegenstände | 1 | Säge | Holz
+Gegenstände | 1 | Zange | greifen
+Gegenstände | 1 | Batterie | Strom
+Gegenstände | 1 | Kabel | Strom
+Gegenstände | 1 | Steckdose | Wand
+Gegenstände | 1 | Feuerzeug | Flamme
+Gegenstände | 1 | Streichholz | Schachtel
+Gegenstände | 1 | Aschenbecher | Asche
+Gegenstände | 1 | Mülleimer | Abfall
+Gegenstände | 1 | Nadel | Faden
+Gegenstände | 1 | Knopf | nähen
+Gegenstände | 1 | Sicherheitsnadel | Stecken
+Gegenstände | 2 | Liegestuhl | Sonne
+Gegenstände | 2 | Sonnenschirm | Schatten
+Gegenstände | 2 | Vogelhäuschen | Futter
+Gegenstände | 2 | Briefkasten | Post
+Gegenstände | 2 | Fußmatte | Schuhe
+Gegenstände | 2 | Türklingel | läuten
+Gegenstände | 2 | Türklinke | drücken
+Gegenstände | 2 | Schlüsselbund | klimpern
+Gegenstände | 2 | Schlüsselanhänger | Ring
+Gegenstände | 2 | Garderobe | Jacken
+Gegenstände | 2 | Schuhregal | Paare
+Gegenstände | 2 | Wäschekorb | schmutzig
+Gegenstände | 2 | Wäscheständer | trocknen
+Gegenstände | 2 | Bügelbrett | Falten
+Gegenstände | 2 | Staubwedel | Federn
+Gegenstände | 2 | Wischmopp | Boden
+Gegenstände | 2 | Kehrschaufel | Krümel
+Gegenstände | 2 | Gummihandschuhe | gelb
+Gegenstände | 2 | Spülbürste | Teller
+Gegenstände | 2 | Schwamm | nass
+Gegenstände | 2 | Geschirrtuch | abtrocknen
+Gegenstände | 2 | Topflappen | heiß
+Gegenstände | 2 | Reibe | Käse
+Gegenstände | 2 | Sieb | Nudeln
+Gegenstände | 2 | Schöpfkelle | Suppe
+Gegenstände | 2 | Pfannenwender | flach
+Gegenstände | 2 | Dosenöffner | Deckel
+Gegenstände | 2 | Flaschenöffner | Kronkorken
+Gegenstände | 2 | Brotkorb | Tisch
+Gegenstände | 2 | Butterdose | Deckel
+Gegenstände | 2 | Zuckerdose | süß
+Gegenstände | 2 | Pfeffermühle | drehen
+Gegenstände | 2 | Teekanne | Tee
+Gegenstände | 2 | Trinkflasche | unterwegs
+Gegenstände | 2 | Brotdose | Schule
+Gegenstände | 2 | Kühltasche | Picknick
+Gegenstände | 2 | Picknickdecke | Wiese
+Gegenstände | 2 | Grillzange | Würstchen
+Gegenstände | 2 | Grillkohle | Glut
+Gegenstände | 2 | Zelt | Camping
+Gegenstände | 2 | Schlafsack | warm
+Gegenstände | 2 | Isomatte | Boden
+Gegenstände | 2 | Wanderstock | Berg
+Gegenstände | 2 | Feldflasche | Wasser
+Gegenstände | 2 | Angel | Fisch
+Gegenstände | 2 | Kescher | Netz
+Gegenstände | 2 | Schubkarre | Garten
+Gegenstände | 2 | Rasenmäher | Gras
+Gegenstände | 2 | Gartenschlauch | spritzen
+Gegenstände | 2 | Harke | Laub
+Gegenstände | 2 | Spaten | graben
+Gegenstände | 2 | Blumentopf | Erde
+Gegenstände | 2 | Gartenschere | schneiden
+Gegenstände | 2 | Axt | Holz
+Gegenstände | 2 | Werkzeugkasten | Werkzeug
+Gegenstände | 2 | Zollstock | klappen
+Gegenstände | 2 | Wasserwaage | Blase
+Gegenstände | 2 | Schraubenzieher | Schlitz
+Gegenstände | 2 | Inbusschlüssel | Ikea
+Gegenstände | 2 | Bohrmaschine | Loch
+Gegenstände | 2 | Dübel | Wand
+Gegenstände | 2 | Klebeband | Rolle
+Gegenstände | 2 | Sekundenkleber | schnell
+Gegenstände | 2 | Verlängerungskabel | länger
+Gegenstände | 2 | Mehrfachsteckdose | viele
+Gegenstände | 2 | Lichtschalter | an
+Gegenstände | 2 | Feuerlöscher | rot
+Gegenstände | 2 | Verbandskasten | Auto
+Gegenstände | 2 | Warndreieck | Panne
+Gegenstände | 2 | Wagenheber | Reifen
+Gegenstände | 2 | Starthilfekabel | Batterie
+Gegenstände | 2 | Eiskratzer | Winter
+Gegenstände | 2 | Parkscheibe | Uhr
+Gegenstände | 2 | Kindersitz | Auto
+Gegenstände | 2 | Schnuller | Baby
+Gegenstände | 2 | Babyflasche | Milch
+Gegenstände | 2 | Lätzchen | Sabber
+Gegenstände | 2 | Windel | Baby
+Gegenstände | 2 | Rassel | klappern
+Gegenstände | 2 | Spieluhr | Melodie
+Gegenstände | 2 | Mobile | drehen
+Gegenstände | 2 | Bauklötze | stapeln
+Gegenstände | 2 | Murmeln | rollen
+Gegenstände | 2 | Kreisel | drehen
+Gegenstände | 2 | Jo-Jo | Schnur
+Gegenstände | 2 | Springseil | hüpfen
+Gegenstände | 2 | Kuscheltier | weich
+Gegenstände | 2 | Bilderbuch | lesen
+Gegenstände | 2 | Malbuch | ausmalen
+Gegenstände | 2 | Wachsmalstifte | bunt
+Gegenstände | 2 | Knete | formen
+Gegenstände | 2 | Schachbrett | Figuren
+Gegenstände | 2 | Domino | Steine
+Gegenstände | 2 | Mikado | Stäbchen
+Gegenstände | 2 | Sparschwein | Münzen
+Gegenstände | 2 | Notenständer | Musik
+Gegenstände | 2 | Staffelei | malen
+Gegenstände | 2 | Leinwand | Bild
+Gegenstände | 2 | Farbpalette | mischen
+Gegenstände | 2 | Fotoalbum | Erinnerungen
+Gegenstände | 2 | Tagebuch | geheim
+Gegenstände | 2 | Postkarte | Urlaub
+Gegenstände | 2 | Visitenkarte | Name
+Gegenstände | 2 | Stempel | Abdruck
+Gegenstände | 2 | Locher | Loch
+Gegenstände | 2 | Hefter | Klammer
+Gegenstände | 2 | Büroklammer | Papier
+Gegenstände | 2 | Ordner | Akten
+Gegenstände | 2 | Klemmbrett | Notizen
+Gegenstände | 2 | Notizblock | schreiben
+Gegenstände | 2 | Haftnotiz | gelb
+Gegenstände | 2 | Textmarker | leuchten
+Gegenstände | 2 | Füller | Tinte
+Gegenstände | 2 | Kugelschreiber | klicken
+Gegenstände | 2 | Tintenpatrone | blau
+Gegenstände | 2 | Pinnwand | Zettel
+Gegenstände | 2 | Reißzwecke | pinnen
+Gegenstände | 2 | Magnet | kleben
+Gegenstände | 3 | Stiefelknecht | ausziehen
+Gegenstände | 3 | Kleiderbürste | Fussel
+Gegenstände | 3 | Fusselrolle | kleben
+Gegenstände | 3 | Nähmaschine | Stich
+Gegenstände | 3 | Fingerhut | Nähen
+Gegenstände | 3 | Stecknadel | Kopf
+Gegenstände | 3 | Maßband | messen
+Gegenstände | 3 | Stopfei | Socke
+Gegenstände | 3 | Häkelnadel | Masche
+Gegenstände | 3 | Stricknadel | Wolle
+Gegenstände | 3 | Wollknäuel | Katze
+Gegenstände | 3 | Spinnrad | Märchen
+Gegenstände | 3 | Webstuhl | Faden
+Gegenstände | 3 | Butterfass | Sahne
+Gegenstände | 3 | Mörser | zerstoßen
+Gegenstände | 3 | Nussknacker | Weihnachten
+Gegenstände | 3 | Eierschneider | Drähte
+Gegenstände | 3 | Zitronenpresse | Saft
+Gegenstände | 3 | Kartoffelstampfer | Brei
+Gegenstände | 3 | Apfelentkerner | Kern
+Gegenstände | 3 | Spätzlepresse | Schwaben
+Gegenstände | 3 | Fonduegabel | Käse
+Gegenstände | 3 | Raclette-Pfännchen | Käse
+Gegenstände | 3 | Waffeleisen | Muster
+Gegenstände | 3 | Sandwichmaker | Toast
+Gegenstände | 3 | Eiswürfelform | gefrieren
+Gegenstände | 3 | Tortenheber | Stück
+Gegenstände | 3 | Backpinsel | Ei
+Gegenstände | 3 | Spritzbeutel | Sahne
+Gegenstände | 3 | Ausstechform | Plätzchen
+Gegenstände | 3 | Gugelhupfform | rund
+Gegenstände | 3 | Springform | Kuchen
+Gegenstände | 3 | Teigschaber | Schüssel
+Gegenstände | 3 | Küchenwaage | Gramm
+Gegenstände | 3 | Eieruhr | Minuten
+Gegenstände | 3 | Messbecher | Milliliter
+Gegenstände | 3 | Trichter | umfüllen
+Gegenstände | 3 | Gärkorb | Brot
+Gegenstände | 3 | Weinkaraffe | atmen
+Gegenstände | 3 | Sektkühler | Eis
+Gegenstände | 3 | Cocktailshaker | schütteln
+Gegenstände | 3 | Strohhalm | trinken
+Gegenstände | 3 | Zahnstocher | klein
+Gegenstände | 3 | Serviettenring | Tisch
+Gegenstände | 3 | Kronleuchter | Kristall
+Gegenstände | 3 | Lampenschirm | Stoff
+Gegenstände | 3 | Stehlampe | Ecke
+Gegenstände | 3 | Nachttischlampe | Bett
+Gegenstände | 3 | Lavalampe | blubbern
+Gegenstände | 3 | Lichterkette | Weihnachten
+Gegenstände | 3 | Adventskranz | vier
+Gegenstände | 3 | Christbaumkugel | glänzen
+Gegenstände | 3 | Lametta | Glitzer
+Gegenstände | 3 | Weihnachtskrippe | Stall
+Gegenstände | 3 | Räuchermännchen | Erzgebirge
+Gegenstände | 3 | Schwibbogen | Fenster
+Gegenstände | 3 | Nussknackerfigur | Holz
+Gegenstände | 3 | Osterkorb | Eier
+Gegenstände | 3 | Laterne | Martin
+Gegenstände | 3 | Kürbislaterne | Halloween
+Gegenstände | 3 | Piñata | Süßigkeiten
+Gegenstände | 3 | Tröte | laut
+Gegenstände | 3 | Diskokugel | Spiegel
+Gegenstände | 3 | Schallplatte | Rille
+Gegenstände | 3 | Kassette | Band
+Gegenstände | 3 | Diskette | Speicher
+Gegenstände | 3 | Wählscheibentelefon | drehen
+Gegenstände | 3 | Schreibmaschine | Tasten
+Gegenstände | 3 | Rechenschieber | alt
+Gegenstände | 3 | Abakus | Perlen
+Gegenstände | 3 | Sonnenuhr | Schatten
+Gegenstände | 3 | Kuckucksuhr | Vogel
+Gegenstände | 3 | Standuhr | Pendel
+Gegenstände | 3 | Taschenuhr | Kette
+Gegenstände | 3 | Barometer | Luftdruck
+Gegenstände | 3 | Hygrometer | Feuchtigkeit
+Gegenstände | 3 | Windspiel | klingen
+Gegenstände | 3 | Traumfänger | Netz
+Gegenstände | 3 | Wünschelrute | Wasser
+Gegenstände | 3 | Tarotkarten | Schicksal
+Gegenstände | 3 | Zylinderhut | Hase
+Gegenstände | 3 | Monokel | Auge
+Gegenstände | 3 | Gehstock | Knauf
+Gegenstände | 3 | Fächer | Luft
+Gegenstände | 3 | Spazierstock | Senior
+Gegenstände | 3 | Sänfte | getragen
+Gegenstände | 3 | Schaukelpferd | wippen
+Gegenstände | 3 | Wiege | Baby
+Gegenstände | 3 | Laufstall | Gitter
+Gegenstände | 3 | Hochstuhl | Baby
+Gegenstände | 3 | Wickeltisch | Windel
+Gegenstände | 3 | Schnullerkette | Clip
+Gegenstände | 3 | Zahnungsring | Baby
+Gegenstände | 3 | Nachtlicht | schwach
+Gegenstände | 3 | Babyphone | hören
+Gegenstände | 3 | Tragetuch | Baby
+Berufe | 1 | Ärztin | Kittel
+Berufe | 1 | Krankenpfleger | Pflege
+Berufe | 1 | Lehrerin | Schule
+Berufe | 1 | Feuerwehrmann | Brand
+Berufe | 1 | Verkäufer | Laden
+Berufe | 1 | Stewardess | Flugzeug
+Berufe | 1 | Briefträgerin | Tasche
+Berufe | 1 | Apotheker | Medikamente
+Berufe | 1 | Mechaniker | Auto
+Berufe | 1 | Maurer | Steine
+Berufe | 1 | Dachdecker | Ziegel
+Berufe | 1 | Kranführer | hoch
+Berufe | 1 | Matrose | Deck
+Berufe | 1 | Soldat | Uniform
+Berufe | 1 | Schauspieler | Rolle
+Berufe | 1 | Tänzerin | Ballett
+Berufe | 1 | Musiker | Instrument
+Berufe | 1 | Fußballspieler | Tor
+Berufe | 1 | Trainer | Pfeife
+Berufe | 1 | Reporter | Mikrofon
+Berufe | 1 | Nachrichtensprecher | Fernsehen
+Berufe | 1 | Moderator | Show
+Berufe | 1 | Richter | Hammer
+Berufe | 1 | Bürgermeister | Rathaus
+Berufe | 1 | Pfarrer | Kirche
+Berufe | 1 | Putzfrau | sauber
+Berufe | 1 | Müllmann | Tonne
+Berufe | 1 | Kassiererin | Kasse
+Berufe | 1 | Fischer | Netz
+Berufe | 1 | Jäger | Gewehr
+Berufe | 1 | Schäfer | Herde
+Berufe | 1 | Erzieherin | Kita
+Berufe | 1 | Babysitter | aufpassen
+Berufe | 1 | Bibliothekarin | Bücher
+Berufe | 1 | Sekretärin | Büro
+Berufe | 1 | Chef | Firma
+Berufe | 1 | Ingenieur | planen
+Berufe | 1 | Architekt | Pläne
+Berufe | 1 | Wissenschaftler | Labor
+Berufe | 1 | Erfinder | Idee
+Berufe | 1 | Schriftsteller | Buch
+Berufe | 1 | Dichter | Reime
+Berufe | 1 | Künstler | Kunst
+Berufe | 1 | Bildhauer | Stein
+Berufe | 1 | Model | Laufsteg
+Berufe | 2 | Chirurgin | Operation
+Berufe | 2 | Narkosearzt | schlafen
+Berufe | 2 | Kinderarzt | Kinder
+Berufe | 2 | Augenärztin | sehen
+Berufe | 2 | Psychotherapeut | zuhören
+Berufe | 2 | Physiotherapeutin | Massage
+Berufe | 2 | Rettungssanitäter | Notfall
+Berufe | 2 | Notärztin | Blaulicht
+Berufe | 2 | Altenpfleger | Senioren
+Berufe | 2 | Logopädin | Sprache
+Berufe | 2 | Ergotherapeut | Alltag
+Berufe | 2 | Optikerin | Brillen
+Berufe | 2 | Hörgeräteakustiker | Ohren
+Berufe | 2 | Orthopäde | Knochen
+Berufe | 2 | Heilpraktiker | Kräuter
+Berufe | 2 | Ernährungsberaterin | Diät
+Berufe | 2 | Personal Trainer | Fitness
+Berufe | 2 | Yogalehrerin | Matte
+Berufe | 2 | Bademeister | Pool
+Berufe | 2 | Rettungsschwimmer | Strand
+Berufe | 2 | Skilehrer | Piste
+Berufe | 2 | Bergführer | Gipfel
+Berufe | 2 | Reiseleiterin | Gruppe
+Berufe | 2 | Hotelfachfrau | Rezeption
+Berufe | 2 | Concierge | Hotel
+Berufe | 2 | Barkeeper | Cocktail
+Berufe | 2 | Konditor | Torte
+Berufe | 2 | Patissier | Dessert
+Berufe | 2 | Fleischer | Wurst
+Berufe | 2 | Brauer | Bier
+Berufe | 2 | Landwirt | Feld
+Berufe | 2 | Melker | Kühe
+Berufe | 2 | Gemüsehändler | Markt
+Berufe | 2 | Florist | Blumen
+Berufe | 2 | Floristin | Strauß
+Berufe | 2 | Uhrmacher | Zahnräder
+Berufe | 2 | Schneiderin | Nadel
+Berufe | 2 | Schuhmacher | Sohle
+Berufe | 2 | Sattler | Leder
+Berufe | 2 | Polsterer | Sofa
+Berufe | 2 | Tapezierer | Kleister
+Berufe | 2 | Fliesenleger | Fugen
+Berufe | 2 | Glaser | Scheibe
+Berufe | 2 | Installateur | Heizung
+Berufe | 2 | Schlosser | Metall
+Berufe | 2 | Schweißer | Funken
+Berufe | 2 | Zimmermann | Dachstuhl
+Berufe | 2 | Steinmetz | Grabstein
+Berufe | 2 | Tischlerin | Möbel
+Berufe | 2 | Kfz-Mechatroniker | Werkstatt
+Berufe | 2 | Fahrlehrer | Führerschein
+Berufe | 2 | Zugbegleiterin | Fahrkarte
+Berufe | 2 | Schaffner | Ticket
+Berufe | 2 | Busunternehmer | Reise
+Berufe | 2 | Spediteur | Lkw
+Berufe | 2 | Lkw-Fahrer | Autobahn
+Berufe | 2 | Paketbote | Lieferung
+Berufe | 2 | Kurier | schnell
+Berufe | 2 | Fahrradkurier | Stadt
+Berufe | 2 | Gabelstaplerfahrer | Lager
+Berufe | 2 | Lagerist | Regale
+Berufe | 2 | Kaufmann | Handel
+Berufe | 2 | Bankberater | Konto
+Berufe | 2 | Steuerberaterin | Finanzamt
+Berufe | 2 | Buchhalter | Zahlen
+Berufe | 2 | Versicherungsvertreter | Police
+Berufe | 2 | Immobilienmaklerin | Wohnung
+Berufe | 2 | Notarin | Vertrag
+Berufe | 2 | Staatsanwalt | Anklage
+Berufe | 2 | Gerichtsvollzieher | Kuckuck
+Berufe | 2 | Politikerin | Wahl
+Berufe | 2 | Diplomat | Botschaft
+Berufe | 2 | Bundeskanzler | Regierung
+Berufe | 2 | Kommissarin | Tatort
+Berufe | 2 | Zollbeamter | Grenze
+Berufe | 2 | Pressesprecher | Mikrofon
+Berufe | 2 | Werbetexter | Slogan
+Berufe | 2 | Grafikdesigner | Logo
+Berufe | 2 | Webdesigner | Website
+Berufe | 2 | Influencerin | Follower
+Berufe | 2 | Youtuber | Kanal
+Berufe | 2 | Streamer | live
+Berufe | 2 | Tontechniker | Mischpult
+Berufe | 2 | Kameramann | Film
+Berufe | 2 | Regisseurin | Set
+Berufe | 2 | Drehbuchautor | Skript
+Berufe | 2 | Synchronsprecherin | Stimme
+Berufe | 2 | Stuntfrau | gefährlich
+Berufe | 2 | Maskenbildner | Schminke
+Berufe | 2 | Kostümbildnerin | Kleider
+Berufe | 2 | Bühnenbildner | Kulisse
+Berufe | 2 | Pianistin | Flügel
+Berufe | 2 | Geiger | Bogen
+Berufe | 2 | Schlagzeuger | Trommeln
+Berufe | 2 | Opernsängerin | Arie
+Berufe | 2 | Komiker | Witze
+Berufe | 2 | Kabarettist | Satire
+Berufe | 2 | Zauberkünstler | Hase
+Berufe | 2 | Jongleur | Bälle
+Berufe | 2 | Akrobat | Trapez
+Berufe | 2 | Dompteur | Löwen
+Berufe | 2 | Hundetrainer | Sitz
+Berufe | 2 | Pferdewirt | Stall
+Berufe | 3 | Archäologin | Ausgrabung
+Berufe | 3 | Paläontologe | Dinosaurier
+Berufe | 3 | Geologe | Gestein
+Berufe | 3 | Vulkanologin | Lava
+Berufe | 3 | Meteorologe | Wetter
+Berufe | 3 | Astronomin | Sterne
+Berufe | 3 | Astrophysiker | Galaxie
+Berufe | 3 | Biologin | Leben
+Berufe | 3 | Meeresbiologe | Ozean
+Berufe | 3 | Zoologin | Tiere
+Berufe | 3 | Botaniker | Pflanzen
+Berufe | 3 | Chemikerin | Labor
+Berufe | 3 | Physiker | Formel
+Berufe | 3 | Mathematikerin | Beweis
+Berufe | 3 | Statistiker | Zahlen
+Berufe | 3 | Informatiker | Algorithmus
+Berufe | 3 | Hacker | Passwort
+Berufe | 3 | Datenschutzbeauftragter | Daten
+Berufe | 3 | Kryptograph | Code
+Berufe | 3 | Historikerin | Geschichte
+Berufe | 3 | Philosoph | Denken
+Berufe | 3 | Soziologin | Gesellschaft
+Berufe | 3 | Neurologin | Gehirn
+Berufe | 3 | Kardiologe | Herz
+Berufe | 3 | Dermatologin | Haut
+Berufe | 3 | Radiologe | Röntgen
+Berufe | 3 | Pathologin | Obduktion
+Berufe | 3 | Rechtsmediziner | Leiche
+Berufe | 3 | Gerichtsgutachter | Gutachten
+Berufe | 3 | Profiler | Täter
+Berufe | 3 | Kriminaltechnikerin | Spuren
+Berufe | 3 | Sprengmeister | Dynamit
+Berufe | 3 | Kampfmittelräumer | Bombe
+Berufe | 3 | Bergmann | Kohle
+Berufe | 3 | Ölbohrer | Plattform
+Berufe | 3 | Tiefseetaucher | Druck
+Berufe | 3 | Höhlenforscherin | dunkel
+Berufe | 3 | Polarforscher | Eis
+Berufe | 3 | Expeditionsleiterin | Abenteuer
+Berufe | 3 | Kartograph | Karte
+Berufe | 3 | Vermessungstechniker | Messen
+Berufe | 3 | Stadtplaner | Straßen
+Berufe | 3 | Landschaftsarchitektin | Park
+Berufe | 3 | Innenarchitekt | Einrichtung
+Berufe | 3 | Restauratorin | Gemälde
+Berufe | 3 | Kuratorin | Museum
+Berufe | 3 | Auktionator | Hammer
+Berufe | 3 | Antiquar | alt
+Berufe | 3 | Buchbinder | Einband
+Berufe | 3 | Lektorin | Korrektur
+Berufe | 3 | Übersetzer | Sprachen
+Berufe | 3 | Dolmetscherin | simultan
+Berufe | 3 | Gebärdendolmetscher | Hände
+Berufe | 3 | Inspizient | Bühne
+Berufe | 3 | Requisiteur | Gegenstände
+Berufe | 3 | Beleuchter | Scheinwerfer
+Berufe | 3 | Komponistin | Noten
+Berufe | 3 | Klavierstimmer | Ton
+Berufe | 3 | Geigenbauer | Holz
+Berufe | 3 | Glockengießer | Bronze
+Berufe | 3 | Glasbläserin | heiß
+Berufe | 3 | Töpferin | Ton
+Berufe | 3 | Korbflechter | Weide
+Berufe | 3 | Böttcher | Fass
+Berufe | 3 | Seiler | Seil
+Berufe | 3 | Köhler | Kohle
+Berufe | 3 | Kaminkehrerin | Ruß
+Berufe | 3 | Trauerredner | Abschied
+Berufe | 3 | Hochzeitsplanerin | Braut
+Berufe | 3 | Standesbeamter | Ringe
+Berufe | 3 | Partyplaner | Feier
+Berufe | 3 | Eventmanagerin | Veranstaltung
+Berufe | 3 | Fremdenführer | Stadt
+Berufe | 3 | Animateur | Hotel
+Berufe | 3 | Croupier | Casino
+Berufe | 3 | Pokerspieler | Bluff
+Berufe | 3 | Sommelière | Nase
+Berufe | 3 | Kaffeeröster | Bohnen
+Berufe | 3 | Chocolatier | Pralinen
+Berufe | 3 | Eismacher | Sorten
+Berufe | 3 | Teeverkoster | Aroma
+Berufe | 3 | Parfümeur | Duft
+Berufe | 3 | Tätowierer | Nadel
+Berufe | 3 | Piercer | Ring
+Berufe | 3 | Kosmetikerin | Pflege
+Berufe | 3 | Nageldesignerin | Lack
+Berufe | 3 | Visagist | Make-up
+Berufe | 3 | Personal Shopper | Mode
+Berufe | 3 | Stilberaterin | Outfit
+Berufe | 3 | Butler | Haushalt
+Berufe | 3 | Chauffeur | Limousine
+Berufe | 3 | Bodyguard | Schutz
+Berufe | 3 | Privatdetektivin | beschatten
+Berufe | 3 | Geheimagent | Mission
+Berufe | 3 | Spion | Geheimnis
+Berufe | 3 | Diplomatin | Verhandlung
+Berufe | 3 | Botschafter | Land
+Berufe | 3 | Fluglehrer | Cockpit
+Berufe | 3 | Fallschirmlehrer | Sprung
+Berufe | 3 | Testpilotin | neu
+Berufe | 3 | Raketeningenieur | Start
+Berufe | 3 | Windkraftmechaniker | Höhe
+Berufe | 3 | Solarteur | Dach
+Berufe | 3 | Imkerin | Honig
+Berufe | 3 | Schäferin | Hund
+Berufe | 3 | Fischwirt | Zucht
+Berufe | 3 | Jägerin | Hochsitz
+Berufe | 3 | Hufpflegerin | Pferd
+Freizeit | 1 | Singen | Lied
+Freizeit | 1 | Spazierengehen | frische Luft
+Freizeit | 1 | Camping | Zelt
+Freizeit | 1 | Puzzeln | Teile
+Freizeit | 1 | Zeichnen | Bleistift
+Freizeit | 1 | Brettspiele | würfeln
+Freizeit | 1 | Shoppen | Tüten
+Freizeit | 1 | Zoo-Besuch | Tiere
+Freizeit | 1 | Schneemann bauen | Möhre
+Freizeit | 1 | Sandburg bauen | Strand
+Freizeit | 1 | Seifenblasen | schillernd
+Freizeit | 1 | Verstecken | suchen
+Freizeit | 1 | Fangen spielen | rennen
+Freizeit | 1 | Hüpfekästchen | Kreide
+Freizeit | 1 | Gummitwist | springen
+Freizeit | 1 | Murmelspiel | rollen
+Freizeit | 1 | Sterne beobachten | Nacht
+Freizeit | 1 | Tagebuch schreiben | geheim
+Freizeit | 1 | Musik hören | Kopfhörer
+Freizeit | 1 | Podcast hören | Folge
+Freizeit | 1 | Serien schauen | Staffel
+Freizeit | 1 | Kaffeetrinken | Kuchen
+Freizeit | 1 | Brunchen | Sonntag
+Freizeit | 1 | Freunde treffen | quatschen
+Freizeit | 1 | Spieleabend | Freunde
+Freizeit | 1 | Ausflug | Tagestour
+Freizeit | 1 | Städtereise | Sightseeing
+Freizeit | 1 | Strandurlaub | Sonne
+Freizeit | 1 | Skiurlaub | Piste
+Freizeit | 1 | Kreuzfahrt | Schiff
+Freizeit | 1 | Federball | Netz
+Freizeit | 1 | Frisbee | werfen
+Freizeit | 1 | Schaukeln | Spielplatz
+Freizeit | 1 | Inlineskaten | Rollen
+Freizeit | 1 | Skateboarden | Rampe
+Freizeit | 1 | Rollerfahren | Tretroller
+Freizeit | 1 | Gassi gehen | Hund
+Freizeit | 1 | Vögel füttern | Körner
+Freizeit | 1 | Blumen pflücken | Wiese
+Freizeit | 1 | Muscheln sammeln | Strand
+Freizeit | 1 | Sticker sammeln | Heft
+Freizeit | 2 | Slacklinen | Balance
+Freizeit | 2 | Pilates | Rumpf
+Freizeit | 2 | Meditation | Ruhe
+Freizeit | 2 | Zumba | tanzen
+Freizeit | 2 | Aquafitness | Becken
+Freizeit | 2 | Krafttraining | Hanteln
+Freizeit | 2 | Crossfit | Box
+Freizeit | 2 | Spinning | Rad
+Freizeit | 2 | Nordic Walking | Stöcke
+Freizeit | 2 | Kajakfahren | Paddel
+Freizeit | 2 | Rafting | Wildwasser
+Freizeit | 2 | Schnorcheln | Maske
+Freizeit | 2 | Windsurfen | Segel
+Freizeit | 2 | Wasserski | ziehen
+Freizeit | 2 | Tretbootfahren | Teich
+Freizeit | 2 | Paragliding | Schirm
+Freizeit | 2 | Fallschirmspringen | Flugzeug
+Freizeit | 2 | Bungeespringen | Seil
+Freizeit | 2 | Heißluftballonfahrt | Korb
+Freizeit | 2 | Zipline | Seilrutsche
+Freizeit | 2 | Hochseilgarten | Klettern
+Freizeit | 2 | Paintball | Farbe
+Freizeit | 2 | Kartfahren | Bahn
+Freizeit | 2 | Quadfahren | Gelände
+Freizeit | 2 | Motocross | Sprung
+Freizeit | 2 | Mountainbiken | Trail
+Freizeit | 2 | E-Bike-Tour | Akku
+Freizeit | 2 | Radtour | Strecke
+Freizeit | 2 | Roadtrip | Auto
+Freizeit | 2 | Wohnmobilreise | unterwegs
+Freizeit | 2 | Backpacking | Rucksack
+Freizeit | 2 | Couchsurfing | fremd
+Freizeit | 2 | Interrail | Zug
+Freizeit | 2 | Pilgern | Jakobsweg
+Freizeit | 2 | Fastenwandern | hungrig
+Freizeit | 2 | Waldbaden | Bäume
+Freizeit | 2 | Wellness | Massage
+Freizeit | 2 | Thermalbad | warm
+Freizeit | 2 | Kosmetik | Maske
+Freizeit | 2 | Maniküre | Nägel
+Freizeit | 2 | Shopping-Tour | Stadt
+Freizeit | 2 | Flohmarktbummel | Trödel
+Freizeit | 2 | Antiquitäten sammeln | alt
+Freizeit | 2 | Oldtimer restaurieren | Garage
+Freizeit | 2 | Modellbahn | Gleise
+Freizeit | 2 | Lego bauen | Steine
+Freizeit | 2 | Kalligraphie | Feder
+Freizeit | 2 | Handlettering | Schrift
+Freizeit | 2 | Scrapbooking | Album
+Freizeit | 2 | Nähen | Maschine
+Freizeit | 2 | Sticken | Muster
+Freizeit | 2 | Makramee | Knoten
+Freizeit | 2 | Kerzenziehen | Wachs
+Freizeit | 2 | Seifensieden | Duft
+Freizeit | 2 | Brotbacken | Sauerteig
+Freizeit | 2 | Bier brauen | Hopfen
+Freizeit | 2 | Einkochen | Gläser
+Freizeit | 2 | Fermentieren | Gläser
+Freizeit | 2 | Gemüsebeet | ernten
+Freizeit | 2 | Hochbeet | Garten
+Freizeit | 2 | Kräutergarten | Balkon
+Freizeit | 2 | Bonsai | klein
+Freizeit | 2 | Aquaristik | Fische
+Freizeit | 2 | Terraristik | Reptilien
+Freizeit | 2 | Astronomie | Himmel
+Freizeit | 2 | Sprachen lernen | Vokabeln
+Freizeit | 2 | Instrument lernen | üben
+Freizeit | 2 | Gitarre spielen | Saiten
+Freizeit | 2 | Klavier spielen | Tasten
+Freizeit | 2 | Theatergruppe | Bühne
+Freizeit | 2 | Lesekreis | Buch
+Freizeit | 2 | Kochkurs | lernen
+Freizeit | 2 | Weinprobe | Gläser
+Freizeit | 2 | Bierverkostung | Sorten
+Freizeit | 2 | Kaffeekränzchen | Oma
+Freizeit | 2 | Pubquiz | Fragen
+Freizeit | 2 | Bingo | Zahlen
+Freizeit | 2 | Lotto | Glück
+Freizeit | 2 | Kreuzworträtsel | Kästchen
+Freizeit | 2 | Skat | Karten
+Freizeit | 2 | Doppelkopf | Karten
+Freizeit | 2 | Poker | Bluff
+Freizeit | 2 | Rommé | Karten
+Freizeit | 2 | Uno | Farben
+Freizeit | 2 | Monopoly | Straßen
+Freizeit | 2 | Activity | erklären
+Freizeit | 2 | Mensch ärgere dich nicht | rauswerfen
+Freizeit | 2 | Siedler von Catan | Rohstoffe
+Freizeit | 2 | Tabu | verboten
+Freizeit | 2 | Pictionary | zeichnen
+Freizeit | 2 | Twister | verdreht
+Freizeit | 2 | Jenga | Turm
+Freizeit | 2 | Memory | Paare
+Freizeit | 2 | Wer ist es | Gesicht
+Freizeit | 2 | Schiffe versenken | Treffer
+Freizeit | 3 | Larp | Rollenspiel
+Freizeit | 3 | Pen and Paper | Würfel
+Freizeit | 3 | Cosplay | Kostüm
+Freizeit | 3 | Mittelaltermarkt | Ritter
+Freizeit | 3 | Reenactment | Geschichte
+Freizeit | 3 | Schwertkampf | Klinge
+Freizeit | 3 | Armbrustschießen | Bolzen
+Freizeit | 3 | Falknerei | Greifvogel
+Freizeit | 3 | Sportschießen | Ziel
+Freizeit | 3 | Tontaubenschießen | Scheibe
+Freizeit | 3 | Speedcubing | Würfel
+Freizeit | 3 | Jonglieren | Bälle
+Freizeit | 3 | Einradfahren | Balance
+Freizeit | 3 | Feuerspucken | Flamme
+Freizeit | 3 | Bauchreden | Puppe
+Freizeit | 3 | Zaubern | Trick
+Freizeit | 3 | Kartentricks | Karten
+Freizeit | 3 | Beatboxen | Mund
+Freizeit | 3 | Pfeifen | Melodie
+Freizeit | 3 | Rap schreiben | Reime
+Freizeit | 3 | Songwriting | Lied
+Freizeit | 3 | Podcast aufnehmen | Mikrofon
+Freizeit | 3 | Vlog drehen | Kamera
+Freizeit | 3 | Livestreamen | Chat
+Freizeit | 3 | Drohnenfliegen | Luft
+Freizeit | 3 | Modellflug | Fernsteuerung
+Freizeit | 3 | Raketenbau | Start
+Freizeit | 3 | Robotik | basteln
+Freizeit | 3 | Programmieren | Code
+Freizeit | 3 | Löten | Platine
+Freizeit | 3 | Amateurfunk | Rufzeichen
+Freizeit | 3 | Metallsuche | Detektor
+Freizeit | 3 | Goldwaschen | Pfanne
+Freizeit | 3 | Fossiliensuche | Stein
+Freizeit | 3 | Mineraliensammeln | Kristall
+Freizeit | 3 | Höhlenwandern | Helm
+Freizeit | 3 | Canyoning | Schlucht
+Freizeit | 3 | Klettersteig | Seil
+Freizeit | 3 | Eisklettern | Pickel
+Freizeit | 3 | Skitour | Fell
+Freizeit | 3 | Schneeschuhwandern | Schnee
+Freizeit | 3 | Hundeschlitten | Huskys
+Freizeit | 3 | Eisbaden | kalt
+Freizeit | 3 | Winterschwimmen | eisig
+Freizeit | 3 | Freediving | Luft
+Freizeit | 3 | Unterwasserrugby | Pool
+Freizeit | 3 | Trampolinturnen | Salto
+Freizeit | 3 | Parkour | Mauern
+Freizeit | 3 | Freerunning | springen
+Freizeit | 3 | Breakdance | Kopf
+Freizeit | 3 | Lindy Hop | Swing
+Freizeit | 3 | Salsa | Hüfte
+Freizeit | 3 | Tango | Leidenschaft
+Freizeit | 3 | Walzer | drehen
+Freizeit | 3 | Stepptanz | Schuhe
+Freizeit | 3 | Line Dance | Reihe
+Freizeit | 3 | Flamenco | Spanien
+Freizeit | 3 | Bauchtanz | Hüfte
+Freizeit | 3 | Poledance | Stange
+Freizeit | 3 | Hula-Hoop | Reifen
+Freizeit | 3 | Aerial Silk | Tücher
+Freizeit | 3 | Akrobatik | Pyramide
+Freizeit | 3 | Cheerleading | Pompons
+Freizeit | 3 | Rhönradturnen | Rad
+Freizeit | 3 | Voltigieren | Pferd
+Freizeit | 3 | Westernreiten | Cowboy
+Freizeit | 3 | Kutschfahrt | Pferde
+Freizeit | 3 | Ponyhof | Ferien
+Freizeit | 3 | Bauernhofurlaub | Tiere
+Freizeit | 3 | Glamping | luxuriös
+Freizeit | 3 | Hausboot | Wasser
+Freizeit | 3 | Baumhaushotel | hoch
+Freizeit | 3 | Eishotel | kalt
+Freizeit | 3 | Iglu bauen | Schnee
+Freizeit | 3 | Schneeballschlacht | werfen
+Freizeit | 3 | Kissenschlacht | weich
+Freizeit | 3 | Wasserbombenschlacht | nass
+Freizeit | 3 | Kirschkernweitspucken | Kern
+Freizeit | 3 | Gummistiefelweitwurf | Stiefel
+Freizeit | 3 | Eierlaufen | Löffel
+Freizeit | 3 | Dosenwerfen | Ball
+Freizeit | 3 | Entenangeln | Jahrmarkt
+Freizeit | 3 | Reise nach Jerusalem | Stühle
+Freizeit | 3 | Stille Post | flüstern
+Freizeit | 3 | Wahrheit oder Pflicht | Mut
+Freizeit | 3 | Ich sehe was | Farbe
+Freizeit | 3 | Stadt Land Fluss | Buchstabe
+Freizeit | 3 | Galgenmännchen | raten
+Freizeit | 3 | Schnick Schnack Schnuck | Hand
+Freizeit | 3 | Teekesselchen | doppelt
+Freizeit | 3 | Kofferpacken | merken
+Freizeit | 3 | Montagsmaler | zeichnen
+Freizeit | 3 | Scharade | pantomime
+Alltag | 1 | Aufwachen | Wecker
+Alltag | 1 | Anziehen | Kleidung
+Alltag | 1 | Frühstücken | Brötchen
+Alltag | 1 | Kaffee trinken | Tasse
+Alltag | 1 | Zeitung lesen | Nachrichten
+Alltag | 1 | Zur Arbeit fahren | Weg
+Alltag | 1 | Bus fahren | Ticket
+Alltag | 1 | Abwaschen | Spüle
+Alltag | 1 | Bügeln | Falten
+Alltag | 1 | Aufräumen | Ordnung
+Alltag | 1 | Müll trennen | Tonnen
+Alltag | 1 | Blumen gießen | Wasser
+Alltag | 1 | Rasen mähen | Gras
+Alltag | 1 | Bett beziehen | Laken
+Alltag | 1 | Mittagessen | Teller
+Alltag | 1 | Abendessen | Familie
+Alltag | 1 | Fernsehabend | Sofa
+Alltag | 1 | Schlafengehen | müde
+Alltag | 1 | Telefonieren | Handy
+Alltag | 1 | Nachrichten schreiben | Chat
+Alltag | 1 | E-Mails lesen | Postfach
+Alltag | 1 | Friseurtermin | Schnitt
+Alltag | 1 | Tanken | Säule
+Alltag | 1 | Parken | Lücke
+Alltag | 1 | Ampel | rot
+Alltag | 1 | Geldautomat | Karte
+Alltag | 1 | Bezahlen | Kasse
+Alltag | 1 | Post abholen | Briefkasten
+Alltag | 1 | Paket | Lieferung
+Alltag | 1 | Nachbar | nebenan
+Alltag | 1 | Wecker stellen | früh
+Alltag | 1 | Wetterbericht | Sonne
+Alltag | 1 | Wochenende | frei
+Alltag | 1 | Feierabend | Arbeit
+Alltag | 1 | Kaffeepause | Kollegen
+Alltag | 1 | Urlaub | Koffer
+Alltag | 1 | Rechnung | bezahlen
+Alltag | 1 | Miete | Wohnung
+Alltag | 1 | Hausordnung | Regeln
+Alltag | 2 | Frühaufsteher | früh
+Alltag | 2 | Snooze-Taste | nochmal
+Alltag | 2 | Kaltdusche | wach
+Alltag | 2 | Schulweg | Ranzen
+Alltag | 2 | Zeugnis | Noten
+Alltag | 2 | Klassenfahrt | Bus
+Alltag | 2 | Wandertag | Schule
+Alltag | 2 | Hitzefrei | Sommer
+Alltag | 2 | Schneechaos | Winter
+Alltag | 2 | Glatteis | rutschig
+Alltag | 2 | Streusalz | Winter
+Alltag | 2 | Schneeschippen | Gehweg
+Alltag | 2 | Laubfegen | Herbst
+Alltag | 2 | Frühjahrsputz | gründlich
+Alltag | 2 | Kehrwoche | Schwaben
+Alltag | 2 | Sperrmüll | Straße
+Alltag | 2 | Wertstofftonne | gelb
+Alltag | 2 | Biotonne | braun
+Alltag | 2 | Altglascontainer | klirren
+Alltag | 2 | Pfandbon | Kasse
+Alltag | 2 | Wocheneinkauf | Großeinkauf
+Alltag | 2 | Sonderangebot | billig
+Alltag | 2 | Rabattmarke | Punkte
+Alltag | 2 | Kundenkarte | sammeln
+Alltag | 2 | Selbstbedienungskasse | scannen
+Alltag | 2 | Kassenbon | Zettel
+Alltag | 2 | Wechselgeld | Münzen
+Alltag | 2 | Trinkgeld | Kellner
+Alltag | 2 | Getrennte Rechnung | teilen
+Alltag | 2 | Retoure | zurück
+Alltag | 2 | Paketstation | abholen
+Alltag | 2 | Lieferfenster | warten
+Alltag | 2 | Nachbarschaftshilfe | Paket
+Alltag | 2 | Hausflur | Licht
+Alltag | 2 | Briefkastenschlüssel | klein
+Alltag | 2 | Nebenkosten | Abrechnung
+Alltag | 2 | Stromzähler | Keller
+Alltag | 2 | Heizungsablesung | Termin
+Alltag | 2 | Handwerkertermin | warten
+Alltag | 2 | Wasserrohrbruch | nass
+Alltag | 2 | Stromausfall | dunkel
+Alltag | 2 | WLAN-Störung | Router
+Alltag | 2 | Handyvertrag | Tarif
+Alltag | 2 | Datenvolumen | aufgebraucht
+Alltag | 2 | Kundenservice | Hotline
+Alltag | 2 | Beschwerde | Ärger
+Alltag | 2 | Termin verschieben | Kalender
+Alltag | 2 | Zug verpasst | rennen
+Alltag | 2 | Verspätung | Minuten
+Alltag | 2 | Schienenersatzverkehr | Bus
+Alltag | 2 | Fahrkartenkontrolle | Ticket
+Alltag | 2 | Monatskarte | Abo
+Alltag | 2 | Fahrgemeinschaft | teilen
+Alltag | 2 | Berufsverkehr | voll
+Alltag | 2 | Parkticket | Automat
+Alltag | 2 | Knöllchen | Strafe
+Alltag | 2 | Blitzer | Foto
+Alltag | 2 | Führerschein | Prüfung
+Alltag | 2 | Autowäsche | Schaum
+Alltag | 2 | TÜV | Plakette
+Alltag | 2 | Reifenwechsel | Winter
+Alltag | 2 | Werkstatttermin | Auto
+Alltag | 2 | Einkaufswagen | Münze
+Alltag | 2 | Kassenschlange | warten
+Alltag | 2 | Rezept abholen | Apotheke
+Alltag | 2 | Krankmeldung | Arbeit
+Alltag | 2 | Homeoffice | Küchentisch
+Alltag | 2 | Teammeeting | Besprechung
+Alltag | 2 | Großraumbüro | laut
+Alltag | 2 | Kantinenessen | Tablett
+Alltag | 2 | Überstunden | spät
+Alltag | 2 | Urlaubsantrag | Chef
+Alltag | 2 | Gehaltsabrechnung | Monat
+Alltag | 2 | Steuerbescheid | Finanzamt
+Alltag | 2 | Bürgeramt | Termin
+Alltag | 2 | Personalausweis | verlängern
+Alltag | 2 | Reisepass | Foto
+Alltag | 2 | Passbild | Automat
+Alltag | 2 | Anmeldung | Wohnung
+Alltag | 2 | Rundfunkbeitrag | Brief
+Alltag | 2 | Versicherung | Police
+Alltag | 2 | Bankfiliale | Schalter
+Alltag | 2 | Überweisung | IBAN
+Alltag | 2 | Dauerauftrag | Miete
+Alltag | 2 | Kontoauszug | Drucker
+Alltag | 2 | Haushaltsbuch | Ausgaben
+Alltag | 2 | Einkaufszettel | vergessen
+Alltag | 2 | Familienchat | Nachrichten
+Alltag | 2 | Sprachnachricht | lang
+Alltag | 2 | Geburtstagsgruß | Karte
+Alltag | 2 | Weihnachtskarte | Post
+Alltag | 2 | Sonntagsbraten | Familie
+Alltag | 2 | Kaffee und Kuchen | Oma
+Alltag | 2 | Gassi-Runde | Hund
+Alltag | 2 | Katzenklo | sauber
+Alltag | 2 | Tierarzttermin | Haustier
+Alltag | 3 | Prokrastination | aufschieben
+Alltag | 3 | To-do-Liste | abhaken
+Alltag | 3 | Wochenplan | Kühlschrank
+Alltag | 3 | Meal Prep | Boxen
+Alltag | 3 | Bullet Journal | Punkte
+Alltag | 3 | Minimalismus | wenig
+Alltag | 3 | Ausmisten | Kisten
+Alltag | 3 | Kleiderschrank-Chaos | Berg
+Alltag | 3 | Sockenpaare | einzeln
+Alltag | 3 | Wäscheberg | Sessel
+Alltag | 3 | Staubflusen | Ecke
+Alltag | 3 | Krümel | Sofa
+Alltag | 3 | Kalkfleck | Wasserhahn
+Alltag | 3 | Abfluss verstopft | Haare
+Alltag | 3 | Schimmel | Ecke
+Alltag | 3 | Fruchtfliegen | Obst
+Alltag | 3 | Spinne im Bad | Glas
+Alltag | 3 | Mückenstich | jucken
+Alltag | 3 | Sonnenbrand | rot
+Alltag | 3 | Muskelkater | Treppe
+Alltag | 3 | Schluckauf | hicks
+Alltag | 3 | Gähnen | müde
+Alltag | 3 | Mittagstief | Kaffee
+Alltag | 3 | Powernap | kurz
+Alltag | 3 | Feierabendbier | Sofa
+Alltag | 3 | Serienmarathon | Couch
+Alltag | 3 | Doomscrolling | Handy
+Alltag | 3 | Bildschirmzeit | Stunden
+Alltag | 3 | Benachrichtigung | Ping
+Alltag | 3 | Lesebestätigung | blaue Haken
+Alltag | 3 | Tippfehler | Autokorrektur
+Alltag | 3 | Autokorrektur | peinlich
+Alltag | 3 | Saugroboter | Ecken
+Alltag | 3 | Thermomix | Küche
+Alltag | 3 | Heißluftfritteuse | knusprig
+Alltag | 3 | Kaffeekapsel | Maschine
+Alltag | 3 | Wasserfilter | Kanne
+Alltag | 3 | Pfandflaschensammler | Tüte
+Alltag | 3 | Mehrwegbecher | Kaffee
+Alltag | 3 | Stoffbeutel | Einkauf
+Alltag | 3 | Unverpacktladen | Gläser
+Alltag | 3 | Foodsharing | retten
+Alltag | 3 | Tauschbörse | Nachbarn
+Alltag | 3 | Repair-Café | reparieren
+Alltag | 3 | Carsharing | App
+Alltag | 3 | Mitfahrgelegenheit | teilen
+Alltag | 3 | Dienstreise | Hotel
+Alltag | 3 | Jetlag | müde
+Alltag | 3 | Zeitumstellung | Stunde
+Alltag | 3 | Sommerzeit | vor
+Alltag | 3 | Wintermantel | Haken
+Alltag | 3 | Schal und Mütze | kalt
+Alltag | 3 | Thermounterwäsche | warm
+Alltag | 3 | Heizdecke | Sofa
+Alltag | 3 | Erkältungstee | Honig
+Alltag | 3 | Hustensaft | Löffel
+Alltag | 3 | Nasenspray | frei
+Alltag | 3 | Taschentuchpackung | Tasche
+Alltag | 3 | Brillenputztuch | streifenfrei
+Alltag | 3 | Kontaktlinsen | Auge
+Alltag | 3 | Zahnseide | Lücken
+Alltag | 3 | Mundspülung | frisch
+Alltag | 3 | Deo | Achsel
+Alltag | 3 | Haargel | Frisur
+Alltag | 3 | Trockenshampoo | Spray
+Alltag | 3 | Lockenwickler | Locken
+Alltag | 3 | Glätteisen | glatt
+Alltag | 3 | Nagellack | trocknen
+Alltag | 3 | Pinzette | zupfen
+Alltag | 3 | Waage | Kilo
+Alltag | 3 | Fitnessarmband | Schritte
+Alltag | 3 | Schrittzähler | zehntausend
+Alltag | 3 | Neujahrsvorsatz | Januar
+Alltag | 3 | Osterputz | Frühling
+Alltag | 3 | Sommerfest | Garten
+Alltag | 3 | Martinsgans | Braten
+Alltag | 3 | Nikolausstiefel | Süßes
+Alltag | 3 | Weihnachtsstress | Geschenke
+Alltag | 3 | Silvesterraketen | knallen
+Alltag | 3 | Dreikönigssingen | Kreide
+Alltag | 3 | Rosenmontag | Kostüm
+Alltag | 3 | Aschermittwoch | Fasten
+Alltag | 3 | Muttertag | Blumen
+Alltag | 3 | Vatertag | Bollerwagen
+Alltag | 3 | Brückentag | frei
+Alltag | 3 | Fensterputzwetter | Sonne
+Party | 1 | Geburtstagsparty | Kuchen
+Party | 1 | Silvesterparty | Mitternacht
+Party | 1 | Hochzeit | Brautpaar
+Party | 1 | Abifeier | Schule
+Party | 1 | Einweihungsparty | Wohnung
+Party | 1 | Grillparty | Würstchen
+Party | 1 | Poolparty | Wasser
+Party | 1 | Strandparty | Sand
+Party | 1 | Kostümparty | verkleiden
+Party | 1 | Halloweenparty | gruselig
+Party | 1 | Faschingsparty | Konfetti
+Party | 1 | Karneval | Helau
+Party | 1 | Oktoberfest | Maß
+Party | 1 | Weihnachtsfeier | Firma
+Party | 1 | Betriebsausflug | Kollegen
+Party | 1 | Klassentreffen | alt
+Party | 1 | Familienfeier | Verwandte
+Party | 1 | Taufe | Kirche
+Party | 1 | Kommunion | Kerze
+Party | 1 | Konfirmation | Kirche
+Party | 1 | Jugendweihe | feiern
+Party | 1 | Babyparty | Geschenke
+Party | 1 | Gender Reveal | Rosa oder Blau
+Party | 1 | Kerzen auspusten | Wunsch
+Party | 1 | Geschenkpapier | Schleife
+Party | 1 | Luftschlangen | bunt
+Party | 1 | Girlande | Deko
+Party | 1 | Partyhüte | Gummiband
+Party | 1 | Pappteller | Wegwerf
+Party | 1 | Plastikbecher | rot
+Party | 1 | Sekt | Anstoßen
+Party | 1 | Prost | Gläser
+Party | 1 | Musikbox | laut
+Party | 1 | Playlist | Lieder
+Party | 1 | Beer Pong | Becher
+Party | 1 | Gruppenfoto | lächeln
+Party | 1 | Stockbrot | Teig
+Party | 1 | Chips und Dips | Schüssel
+Party | 1 | Fingerfood | klein
+Party | 1 | Buffet | selbst
+Party | 1 | Nachtisch | süß
+Party | 2 | Bad-Taste-Party | geschmacklos
+Party | 2 | Achtzigerparty | Neon
+Party | 2 | Neunzigerparty | Eurodance
+Party | 2 | Schlagerparty | Mitsingen
+Party | 2 | Ü30-Party | älter
+Party | 2 | Ü50-Party | Klassiker
+Party | 2 | Ladies Night | Frauen
+Party | 2 | Afterwork-Party | Feierabend
+Party | 2 | Clubnacht | Techno
+Party | 2 | Rave | Lager
+Party | 2 | Open Air | Wiese
+Party | 2 | Stadtfest | Straße
+Party | 2 | Dorffest | Festzelt
+Party | 2 | Schützenfest | König
+Party | 2 | Weinfest | Rebe
+Party | 2 | Kirmes | Fahrgeschäfte
+Party | 2 | Volksfest | Bierzelt
+Party | 2 | Maifest | Maibaum
+Party | 2 | Lichterfest | Laternen
+Party | 2 | Erntedankfest | Kürbis
+Party | 2 | Brautstrauß | werfen
+Party | 2 | Strumpfband | Bein
+Party | 2 | Hochzeitstorte | Etagen
+Party | 2 | Trauzeuge | Ringe
+Party | 2 | Brautjungfer | Kleid
+Party | 2 | Junggesellinnenabschied | Krönchen
+Party | 2 | Schleier | Braut
+Party | 2 | Tischkarte | Platz
+Party | 2 | Sitzordnung | Streit
+Party | 2 | Gastgeschenk | klein
+Party | 2 | Tombola | Lose
+Party | 2 | Versteigerung | bieten
+Party | 2 | Spendenaktion | Gala
+Party | 2 | Galaabend | elegant
+Party | 2 | Empfang | Häppchen
+Party | 2 | Häppchen | Spieß
+Party | 2 | Kanapee | klein
+Party | 2 | Käseigel | Spieße
+Party | 2 | Mettigel | Zwiebel
+Party | 2 | Schnittchen | Platte
+Party | 2 | Partybrötchen | belegt
+Party | 2 | Partywürstchen | Senf
+Party | 2 | Cocktailbar | mixen
+Party | 2 | Shots | Gläschen
+Party | 2 | Schnapsrunde | kurz
+Party | 2 | Trinkspiel | Regel
+Party | 2 | Kings Cup | Karten
+Party | 2 | Ich hab noch nie | Finger
+Party | 2 | Luftgitarre | Rock
+Party | 2 | Moonwalk | rückwärts
+Party | 2 | Macarena | Hüften
+Party | 2 | Ententanz | Flügel
+Party | 2 | Fliegerlied | Arme
+Party | 2 | Atemlos | Schlager
+Party | 2 | Rausschmeißer | Lied
+Party | 2 | Afterparty | weiter
+Party | 2 | Spontanparty | plötzlich
+Party | 2 | Geburtstagskind | feiern
+Party | 2 | Runder Geburtstag | Zahl
+Party | 2 | Dreißigster | Treppe fegen
+Party | 2 | Lagerfeuerromantik | Gitarre
+Party | 2 | Partyschiff | Fluss
+Party | 2 | Barhopping | weiterziehen
+Party | 2 | Kneipentour | Runde
+Party | 2 | Tanzschule | Abschlussball
+Party | 2 | Prom | Amerika
+Party | 3 | Toastmaster | Rede
+Party | 3 | Hochzeitsspiel | Brautpaar
+Party | 3 | Baumstammsägen | Hochzeit
+Party | 3 | Brautentführung | Kneipe
+Party | 3 | Hochzeitszeitung | Geschichten
+Party | 3 | Gästebuch | Unterschrift
+Party | 3 | Candy Bar | Süßes
+Party | 3 | Photobooth-Requisiten | Schnurrbart
+Party | 3 | Konfettiregen | Bühne
+Party | 3 | Schwarzlicht | Leuchten
+Party | 3 | Stroboskop | blitzen
+Party | 3 | Laser-Show | Strahlen
+Party | 3 | Glow-Sticks | leuchten
+Party | 3 | Lichterschlauch | Deko
+Party | 3 | Lampions | Garten
+Party | 3 | Heliumballons | schweben
+Party | 3 | Ballonbogen | Eingang
+Party | 3 | Ballontiere | knoten
+Party | 3 | Seifenblasenmaschine | Blasen
+Party | 3 | Schokobrunnen | fließen
+Party | 3 | Popcornmaschine | Kino
+Party | 3 | Zuckerwattemaschine | rosa
+Party | 3 | Slush-Eis | bunt
+Party | 3 | Eiswürfelberg | kalt
+Party | 3 | Getränkekiste | schleppen
+Party | 3 | Bierfass | Zapfhahn
+Party | 3 | Bierbank | Garnitur
+Party | 3 | Partyzelt | Regen
+Party | 3 | Heizpilz | warm
+Party | 3 | Feuerschale | Glut
+Party | 3 | Pavillon | Garten
+Party | 3 | Lautsprecherbox | Bass
+Party | 3 | Mischpult | Regler
+Party | 3 | Plattenteller | scratchen
+Party | 3 | Mikrofonständer | Bühne
+Party | 3 | Live-Band | spielen
+Party | 3 | Coverband | Hits
+Party | 3 | Alleinunterhalter | Keyboard
+Party | 3 | Kinderschminken | Gesicht
+Party | 3 | Hüpfburg | springen
+Party | 3 | Schatzsuche | Hinweise
+Party | 3 | Schokokuss-Wettessen | Mund
+Party | 3 | Wettsaufen | schnell
+Party | 3 | Brezel-Wettessen | Salz
+Party | 3 | Armdrücken | Kraft
+Party | 3 | Tanzbattle | Kreis
+Party | 3 | Lip-Sync-Battle | Playback
+Party | 3 | Musikquiz | erkennen
+Party | 3 | Bierdeckel-Wurf | Kante
+Party | 3 | Flunkyball | Flasche
+Party | 3 | Beer-Pong-Turnier | Becher
+Party | 3 | Rotkäppchen-Sekt | rot
+Party | 3 | Aperol Spritz | orange
+Party | 3 | Hugo | Holunder
+Party | 3 | Caipirinha | Limette
+Party | 3 | Mojito | Minze
+Party | 3 | Piña Colada | Kokos
+Party | 3 | Tequila Sunrise | Sonnenaufgang
+Party | 3 | Sex on the Beach | Pfirsich
+Party | 3 | Long Island Iced Tea | stark
+Party | 3 | Cuba Libre | Cola
+Party | 3 | Gin Tonic | bitter
+Party | 3 | Moscow Mule | Kupfer
+Party | 3 | Espresso Martini | Kaffee
+Party | 3 | Erdbeerbowle | Früchte
+Party | 3 | Eierpunsch | gelb
+Party | 3 | Jägermeister | Kräuter
+Party | 3 | Ouzo | Anis
+Party | 3 | Sambuca | Bohnen
+Party | 3 | Limoncello | Zitrone
+Party | 3 | Wodka-Shot | klar
+Party | 3 | Kurzer | Schnaps
+Natur | 1 | Himmel | blau
+Natur | 1 | Eis | kalt
+Natur | 1 | Gras | grün
+Natur | 1 | Blatt | grün
+Natur | 1 | Ast | Baum
+Natur | 1 | Wurzel | Erde
+Natur | 1 | Rose | Dornen
+Natur | 1 | Tulpe | Holland
+Natur | 1 | Sonnenblume | gelb
+Natur | 1 | Gänseblümchen | Wiese
+Natur | 1 | Löwenzahn | Pusteblume
+Natur | 1 | Eichel | Eiche
+Natur | 1 | Tannenzapfen | Wald
+Natur | 1 | Moos | weich
+Natur | 1 | Stein | hart
+Natur | 1 | Fels | groß
+Natur | 1 | Sand | Strand
+Natur | 1 | Erde | Boden
+Natur | 1 | Matsch | schmutzig
+Natur | 1 | Pfütze | springen
+Natur | 1 | Bach | plätschern
+Natur | 1 | Welle | rauschen
+Natur | 1 | Hügel | klein
+Natur | 1 | Tal | unten
+Natur | 1 | Feld | Acker
+Natur | 1 | Sonnenaufgang | früh
+Natur | 1 | Vollmond | rund
+Natur | 1 | Frühling | Blüten
+Natur | 1 | Sommer | heiß
+Natur | 1 | Herbst | Laub
+Natur | 1 | Winter | kalt
+Natur | 1 | Schneeflocke | kristall
+Natur | 1 | Eiszapfen | tropfen
+Natur | 1 | Laub | bunt
+Natur | 1 | Apfelbaum | Früchte
+Natur | 1 | Tannenbaum | Nadeln
+Natur | 1 | Eiche | stark
+Natur | 1 | Birke | weiß
+Natur | 1 | Palme | Strand
+Natur | 1 | Kaktus | Stacheln
+Natur | 1 | Brennnessel | brennen
+Natur | 1 | Klee | Glück
+Natur | 2 | Gezeiten | Mond
+Natur | 2 | Flut | Wasser
+Natur | 2 | Brandung | Klippe
+Natur | 2 | Sandbank | flach
+Natur | 2 | Lagune | ruhig
+Natur | 2 | Bucht | Meer
+Natur | 2 | Halbinsel | drei Seiten
+Natur | 2 | Erdrutsch | Hang
+Natur | 2 | Tsunami | Welle
+Natur | 2 | Hurrikan | Auge
+Natur | 2 | Taifun | Asien
+Natur | 2 | Dürre | trocken
+Natur | 2 | Kältewelle | frieren
+Natur | 2 | Schneesturm | weiß
+Natur | 2 | Blitzeis | glatt
+Natur | 2 | Wetterleuchten | Ferne
+Natur | 2 | Donnerwetter | laut
+Natur | 2 | Nieselregen | fein
+Natur | 2 | Platzregen | plötzlich
+Natur | 2 | Graupel | Körnchen
+Natur | 2 | Schneeregen | matschig
+Natur | 2 | Milchstraße | Sterne
+Natur | 2 | Komet | Schweif
+Natur | 2 | Meteorit | Einschlag
+Natur | 2 | Krater | Loch
+Natur | 2 | Lava | glühend
+Natur | 2 | Magma | heiß
+Natur | 2 | Asche | grau
+Natur | 2 | Bimsstein | leicht
+Natur | 2 | Kristall | glitzern
+Natur | 2 | Bernstein | Ostsee
+Natur | 2 | Edelstein | Schmuck
+Natur | 2 | Feuerstein | Funken
+Natur | 2 | Kiesel | rund
+Natur | 2 | Muschel | Strand
+Natur | 2 | Schneckenhaus | spiral
+Natur | 2 | Treibholz | Strand
+Natur | 2 | Seetang | grün
+Natur | 2 | Algen | glitschig
+Natur | 2 | Korallen | Riff
+Natur | 2 | Schilf | Ufer
+Natur | 2 | Seerosenblatt | Frosch
+Natur | 2 | Trauerweide | hängen
+Natur | 2 | Buche | Wald
+Natur | 2 | Ahorn | Sirup
+Natur | 2 | Linde | Allee
+Natur | 2 | Kiefer | Nadeln
+Natur | 2 | Fichte | Weihnachten
+Natur | 2 | Lärche | gelb
+Natur | 2 | Pappel | hoch
+Natur | 2 | Erle | Wasser
+Natur | 2 | Kirschbaum | Blüte
+Natur | 2 | Magnolie | rosa
+Natur | 2 | Flieder | Duft
+Natur | 2 | Lavendel | lila
+Natur | 2 | Efeu | klettern
+Natur | 2 | Wilder Wein | rot
+Natur | 2 | Bambus | schnell
+Natur | 2 | Mammutbaum | riesig
+Natur | 2 | Affenbrotbaum | Afrika
+Natur | 2 | Olivenbaum | Mittelmeer
+Natur | 2 | Feigenbaum | Frucht
+Natur | 2 | Zitronenbaum | gelb
+Natur | 2 | Schneeglöckchen | Frühling
+Natur | 2 | Krokus | lila
+Natur | 2 | Narzisse | Ostern
+Natur | 2 | Hyazinthe | Duft
+Natur | 2 | Maiglöckchen | giftig
+Natur | 2 | Veilchen | klein
+Natur | 2 | Mohnblume | rot
+Natur | 2 | Kornblume | blau
+Natur | 2 | Margerite | weiß
+Natur | 2 | Lilie | edel
+Natur | 2 | Orchidee | exotisch
+Natur | 2 | Hortensie | Kugel
+Natur | 2 | Dahlie | Herbst
+Natur | 2 | Chrysantheme | Friedhof
+Natur | 2 | Distel | stachelig
+Natur | 2 | Farn | Wald
+Natur | 2 | Heidekraut | lila
+Natur | 2 | Wollgras | Moor
+Natur | 2 | Pusteblume | Samen
+Natur | 2 | Fliegenpilz | rot
+Natur | 2 | Steinpilz | braun
+Natur | 2 | Pfifferling | gelb
+Natur | 2 | Brombeerstrauch | Dornen
+Natur | 2 | Mistel | Kuss
+Natur | 2 | Stechpalme | rot
+Natur | 2 | Hecke | Garten
+Natur | 2 | Unkraut | zupfen
+Natur | 2 | Kompost | Erde
+Natur | 2 | Humus | fruchtbar
+Natur | 3 | Permafrost | gefroren
+Natur | 3 | Tundra | kalt
+Natur | 3 | Taiga | Nadelwald
+Natur | 3 | Savanne | Afrika
+Natur | 3 | Prärie | Bison
+Natur | 3 | Pampa | Argentinien
+Natur | 3 | Nebelwald | feucht
+Natur | 3 | Auwald | Fluss
+Natur | 3 | Karst | Höhlen
+Natur | 3 | Tropfstein | tropfen
+Natur | 3 | Stalaktit | hängen
+Natur | 3 | Stalagmit | stehen
+Natur | 3 | Doline | Senke
+Natur | 3 | Schlucht | eng
+Natur | 3 | Klamm | Wasser
+Natur | 3 | Wasserscheide | Grenze
+Natur | 3 | Mäander | Schleife
+Natur | 3 | Altarm | Fluss
+Natur | 3 | Grundwasser | unten
+Natur | 3 | Artesischer Brunnen | Druck
+Natur | 3 | Thermalquelle | warm
+Natur | 3 | Schlammvulkan | blubbern
+Natur | 3 | Fumarole | Dampf
+Natur | 3 | Caldera | Krater
+Natur | 3 | Atoll | Ring
+Natur | 3 | Riff | Korallen
+Natur | 3 | Tiefseegraben | dunkel
+Natur | 3 | Kontinentalplatte | Erde
+Natur | 3 | Faltengebirge | Alpen
+Natur | 3 | Hochplateau | flach
+Natur | 3 | Gletscherzunge | Eis
+Natur | 3 | Moräne | Geröll
+Natur | 3 | Findling | Stein
+Natur | 3 | Packeis | Schollen
+Natur | 3 | Treibeis | Meer
+Natur | 3 | Polarnacht | dunkel
+Natur | 3 | Mitternachtssonne | hell
+Natur | 3 | Halo | Ring
+Natur | 3 | Nebensonne | hell
+Natur | 3 | Abendrot | schön
+Natur | 3 | Morgenröte | früh
+Natur | 3 | Blaue Stunde | Dämmerung
+Natur | 3 | Dämmerung | Licht
+Natur | 3 | Zenit | oben
+Natur | 3 | Äquinoktium | gleich
+Natur | 3 | Sonnenwende | Juni
+Natur | 3 | Wetterfront | Wolken
+Natur | 3 | Hochdruckgebiet | Sonne
+Natur | 3 | Tiefdruckgebiet | Regen
+Natur | 3 | Mistral | Frankreich
+Natur | 3 | Passatwind | Tropen
+Natur | 3 | Jetstream | hoch
+Natur | 3 | Ozonloch | Schicht
+Natur | 3 | Treibhauseffekt | warm
+Natur | 3 | Photosynthese | Licht
+Natur | 3 | Chlorophyll | grün
+Natur | 3 | Pollen | Allergie
+Natur | 3 | Nektar | süß
+Natur | 3 | Samen | klein
+Natur | 3 | Keimling | wachsen
+Natur | 3 | Knospe | Frühling
+Natur | 3 | Jahresring | Alter
+Natur | 3 | Harz | klebrig
+Natur | 3 | Borke | rau
+Natur | 3 | Flechte | Stein
+Natur | 3 | Myzel | Pilz
+Natur | 3 | Sporen | Farn
+Natur | 3 | Seegras | Meer
+Natur | 3 | Plankton | winzig
+Natur | 3 | Krill | Wal
+Natur | 3 | Venusfliegenfalle | fangen
+Natur | 3 | Sonnentau | klebrig
+Natur | 3 | Kannenpflanze | Falle
+Natur | 3 | Mimose | empfindlich
+Natur | 3 | Rafflesia | riesig
+Natur | 3 | Titanwurz | stinkt
+Natur | 3 | Edelweiß | Alpen
+Natur | 3 | Enzian | blau
+Natur | 3 | Alpenrose | Berg
+Natur | 3 | Silberdistel | Kalk
+Natur | 3 | Seidelbast | giftig
+Natur | 3 | Tollkirsche | giftig
+Natur | 3 | Eisenhut | giftig
+Natur | 3 | Bärlauch | Knoblauch
+Natur | 3 | Waldmeister | Bowle
+Natur | 3 | Sauerampfer | sauer
+Natur | 3 | Gundermann | Wiese
+Technik | 1 | Smartphone | Apps
+Technik | 1 | Radio | Sender
+Technik | 1 | Gefrierschrank | eisig
+Technik | 1 | Herd | kochen
+Technik | 1 | Backofen | backen
+Technik | 1 | Mixer | pürieren
+Technik | 1 | Waschmaschine | Wäsche
+Technik | 1 | Trockner | warm
+Technik | 1 | Rasierapparat | Bart
+Technik | 1 | Elektrische Zahnbürste | vibrieren
+Technik | 1 | Heizung | warm
+Technik | 1 | Klimaanlage | kühl
+Technik | 1 | Aufzug | Etage
+Technik | 1 | Rolltreppe | Stufen
+Technik | 1 | Internet | online
+Technik | 1 | App | herunterladen
+Technik | 1 | E-Mail | Postfach
+Technik | 1 | Videoanruf | Gesicht
+Technik | 1 | Selfie | Kamera
+Technik | 1 | Emoji | Gesicht
+Technik | 1 | Passwort | geheim
+Technik | 1 | Roboter | Maschine
+Technik | 2 | Repeater | verstärken
+Technik | 2 | Modem | Leitung
+Technik | 2 | Festplatte | Daten
+Technik | 2 | SSD | schnell
+Technik | 2 | Arbeitsspeicher | RAM
+Technik | 2 | Prozessor | Chip
+Technik | 2 | Grafikkarte | Spiele
+Technik | 2 | Mainboard | Platine
+Technik | 2 | Netzteil | Strom
+Technik | 2 | Lüfter | kühlen
+Technik | 2 | Headset | Gaming
+Technik | 2 | Gamepad | Spiel
+Technik | 2 | Joystick | Hebel
+Technik | 2 | VR-Brille | virtuell
+Technik | 2 | Beamer | Leinwand
+Technik | 2 | Soundbar | Klang
+Technik | 2 | Subwoofer | Bass
+Technik | 2 | Kassettenrekorder | alt
+Technik | 2 | Walkman | Kassette
+Technik | 2 | Diskman | CD
+Technik | 2 | MP3-Player | Musik
+Technik | 2 | Digitalkamera | Speicherkarte
+Technik | 2 | Spiegelreflexkamera | Objektiv
+Technik | 2 | Actioncam | Helm
+Technik | 2 | Stativ | Beine
+Technik | 2 | Ringlicht | Selfie
+Technik | 2 | Ladestation | kabellos
+Technik | 2 | Solarpanel | Sonne
+Technik | 2 | Windrad | Strom
+Technik | 2 | Smart Speaker | sprechen
+Technik | 2 | Mähroboter | Rasen
+Technik | 2 | Kaffeevollautomat | Bohnen
+Technik | 2 | Eismaschine | Eis
+Technik | 2 | Brotbackautomat | Brot
+Technik | 2 | Entsafter | Saft
+Technik | 2 | Raclette-Grill | Käse
+Technik | 2 | Fondue-Set | Käse
+Technik | 2 | Sandwichtoaster | Käse
+Technik | 2 | Elektrogrill | Balkon
+Technik | 2 | Luftbefeuchter | Dampf
+Technik | 2 | Luftreiniger | Filter
+Technik | 2 | Heizlüfter | warm
+Technik | 2 | Infrarotheizung | Wand
+Technik | 2 | Alarmanlage | Einbruch
+Technik | 2 | Überwachungskamera | filmen
+Technik | 2 | Gegensprechanlage | Klingel
+Technik | 2 | Garagentoröffner | Knopf
+Technik | 2 | E-Bike | Akku
+Technik | 2 | Tempomat | Geschwindigkeit
+Technik | 2 | Einparkhilfe | piepen
+Technik | 2 | Rückfahrkamera | Bild
+Technik | 2 | Head-up-Display | Scheibe
+Technik | 2 | Autopilot | selbst
+Technik | 2 | Bordcomputer | Auto
+Technik | 2 | Dashcam | aufnehmen
+Technik | 2 | Tachometer | Geschwindigkeit
+Technik | 2 | Wissenschaftlicher Taschenrechner | Funktionen
+Technik | 2 | Barcodescanner | Kasse
+Technik | 2 | Kartenlesegerät | bezahlen
+Technik | 2 | Fahrkartenautomat | Ticket
+Technik | 2 | Getränkeautomat | Dose
+Technik | 2 | Fotoautomat | Passbild
+Technik | 2 | Kopierer | Kopien
+Technik | 2 | Scanner | digital
+Technik | 2 | Faxgerät | alt
+Technik | 2 | Laminiergerät | Folie
+Technik | 2 | Aktenvernichter | Schnipsel
+Technik | 2 | Etikettendrucker | Aufkleber
+Technik | 2 | Lasercutter | schneiden
+Technik | 2 | Lötstation | Elektronik
+Technik | 2 | Oszilloskop | Kurve
+Technik | 2 | Multimeter | messen
+Technik | 2 | Kreissäge | Holz
+Technik | 2 | Stichsäge | Kurven
+Technik | 2 | Winkelschleifer | Funken
+Technik | 2 | Schleifmaschine | glatt
+Technik | 2 | Hochdruckreiniger | Wasserstrahl
+Technik | 2 | Laubbläser | laut
+Technik | 2 | Kettensäge | Baum
+Technik | 2 | Rasentrimmer | Kante
+Technik | 3 | Künstliche Intelligenz | lernen
+Technik | 3 | Algorithmus | Regeln
+Technik | 3 | Quellcode | Programm
+Technik | 3 | Programmiersprache | Code
+Technik | 3 | Betriebssystem | Computer
+Technik | 3 | Browser | Internet
+Technik | 3 | Suchmaschine | finden
+Technik | 3 | Cookie | Website
+Technik | 3 | Firewall | Schutz
+Technik | 3 | Virenscanner | Schutz
+Technik | 3 | Trojaner | Virus
+Technik | 3 | Phishing | Betrug
+Technik | 3 | Spam | Müll
+Technik | 3 | Zwei-Faktor-Authentifizierung | Code
+Technik | 3 | Verschlüsselung | sicher
+Technik | 3 | Blockchain | Kette
+Technik | 3 | Kryptowährung | Bitcoin
+Technik | 3 | NFT | digital
+Technik | 3 | Cloud | online
+Technik | 3 | Server | Rechenzentrum
+Technik | 3 | Rechenzentrum | Server
+Technik | 3 | Datenbank | Tabellen
+Technik | 3 | Hashtag | Raute
+Technik | 3 | Influencer-Marketing | Werbung
+Technik | 3 | Streamingdienst | Abo
+Technik | 3 | Podcast | hören
+Technik | 3 | Livestream | live
+Technik | 3 | Algorithmus-Feed | Timeline
+Technik | 3 | Push-Nachricht | Handy
+Technik | 3 | NFC | kontaktlos
+Technik | 3 | RFID | Chip
+Technik | 3 | GPS | Satellit
+Technik | 3 | Satellitenschüssel | Empfang
+Technik | 3 | Funkmast | Signal
+Technik | 3 | 5G | Netz
+Technik | 3 | Glasfaserkabel | Licht
+Technik | 3 | Unterseekabel | Ozean
+Technik | 3 | Supercomputer | schnell
+Technik | 3 | Quantencomputer | Qubit
+Technik | 3 | Halbleiter | Silizium
+Technik | 3 | Transistor | Schalter
+Technik | 3 | Platine | Leiterbahnen
+Technik | 3 | Lötzinn | schmelzen
+Technik | 3 | Leuchtdiode | LED
+Technik | 3 | Laser | Strahl
+Technik | 3 | Hologramm | 3D
+Technik | 3 | Touchscreen | Finger
+Technik | 3 | Fingerabdrucksensor | entsperren
+Technik | 3 | Gesichtserkennung | Kamera
+Technik | 3 | Spracherkennung | verstehen
+Technik | 3 | Übersetzungs-App | Sprachen
+Technik | 3 | Smart Glasses | Brille
+Technik | 3 | Exoskelett | Kraft
+Technik | 3 | Prothese | Ersatz
+Technik | 3 | Herzschrittmacher | Takt
+Technik | 3 | Hörgerät | Ohr
+Technik | 3 | Insulinpumpe | Blutzucker
+Technik | 3 | Röntgengerät | Knochen
+Technik | 3 | MRT | Magnet
+Technik | 3 | Ultraschall | Bild
+Technik | 3 | Elektronenmikroskop | winzig
+Technik | 3 | Teilchenbeschleuniger | schnell
+Technik | 3 | Kernreaktor | Energie
+Technik | 3 | Brennstoffzelle | Wasserstoff
+Technik | 3 | Lithium-Akku | laden
+Technik | 3 | Supraleiter | kalt
+Technik | 3 | Hyperloop | Röhre
+Technik | 3 | Raumsonde | All
+Technik | 3 | Marsrover | rot
+Technik | 3 | Weltraumteleskop | Sterne
+Technik | 3 | Wetterballon | hoch
+Technik | 3 | Radar | Echo
+Technik | 3 | Sonar | U-Boot
+Technik | 3 | Echolot | Tiefe
+Technik | 3 | Seismograph | Erdbeben
+Technik | 3 | Geigerzähler | Strahlung
+Technik | 3 | Windkanal | testen
+Technik | 3 | Crashtest | Dummy
+Technik | 3 | Fließband | Fabrik
+Technik | 3 | Industrieroboter | Arm
+Technik | 3 | Gabelstapler-Roboter | Lager
+Technik | 3 | Selbstfahrendes Auto | allein
+Technik | 3 | Lieferdrohne | Paket
+Technik | 3 | Kassenroboter | scannen
+Technik | 3 | Smart Fridge | Kühlschrank
+Technik | 3 | Smart Meter | Strom
+Technik | 3 | Ladesäule | Kabel
+Technik | 3 | Wallbox | Garage
+Technik | 3 | Stromspeicher | Keller
+Technik | 3 | Notstromaggregat | Ausfall
+Technik | 3 | Dynamo | Fahrrad
+Technik | 3 | Kurbelradio | Notfall
+Technik | 3 | Solarlampe | Garten
+Technik | 3 | Nachtsichtgerät | grün
+Technik | 3 | Wärmebildkamera | Infrarot
+Fahrzeuge | 1 | U-Bahn | unterirdisch
+Fahrzeuge | 1 | Tretroller | Kinder
+Fahrzeuge | 1 | Inlineskates | Rollen
+Fahrzeuge | 1 | Anhänger | ziehen
+Fahrzeuge | 1 | Dreirad | drei
+Fahrzeuge | 1 | Laufrad | Kinder
+Fahrzeuge | 1 | Schlitten | Schnee
+Fahrzeuge | 1 | Ruderboot | Ruder
+Fahrzeuge | 1 | Segelboot | Wind
+Fahrzeuge | 1 | Sessellift | Ski
+Fahrzeuge | 1 | Rennauto | schnell
+Fahrzeuge | 1 | Jeep | Gelände
+Fahrzeuge | 1 | Limousine | lang
+Fahrzeuge | 1 | Lieferwagen | Pakete
+Fahrzeuge | 1 | Pick-up | Ladefläche
+Fahrzeuge | 1 | Monstertruck | große Räder
+Fahrzeuge | 1 | Go-Kart | Bahn
+Fahrzeuge | 1 | Quad | vier Räder
+Fahrzeuge | 1 | Luftmatratze | schwimmen
+Fahrzeuge | 1 | Rasentraktor | mähen
+Fahrzeuge | 2 | Doppeldecker | zwei Etagen
+Fahrzeuge | 2 | Gelenkbus | lang
+Fahrzeuge | 2 | Nachtbus | spät
+Fahrzeuge | 2 | Reisebus | Fernreise
+Fahrzeuge | 2 | Fernbus | billig
+Fahrzeuge | 2 | ICE | schnell
+Fahrzeuge | 2 | Regionalbahn | Halt
+Fahrzeuge | 2 | S-Bahn | Stadt
+Fahrzeuge | 2 | Güterzug | Waggons
+Fahrzeuge | 2 | Diesellok | laut
+Fahrzeuge | 2 | Draisine | Schiene
+Fahrzeuge | 2 | Schwebebahn | Wuppertal
+Fahrzeuge | 2 | Zahnradbahn | steil
+Fahrzeuge | 2 | Standseilbahn | Berg
+Fahrzeuge | 2 | Monorail | eine Schiene
+Fahrzeuge | 2 | Magnetbahn | schweben
+Fahrzeuge | 2 | Hochgeschwindigkeitszug | Japan
+Fahrzeuge | 2 | Nachtzug | Liegewagen
+Fahrzeuge | 2 | Autozug | verladen
+Fahrzeuge | 2 | Tanker | Öl
+Fahrzeuge | 2 | Frachter | Ladung
+Fahrzeuge | 2 | Fischkutter | Netz
+Fahrzeuge | 2 | Schlepper | ziehen
+Fahrzeuge | 2 | Eisbrecher | Eis
+Fahrzeuge | 2 | Fischerboot | Hafen
+Fahrzeuge | 2 | Motorboot | schnell
+Fahrzeuge | 2 | Speedboot | Gischt
+Fahrzeuge | 2 | Jacht | Luxus
+Fahrzeuge | 2 | Katamaran | zwei Rümpfe
+Fahrzeuge | 2 | Trimaran | drei Rümpfe
+Fahrzeuge | 2 | Segelschiff | Masten
+Fahrzeuge | 2 | Großsegler | Takelage
+Fahrzeuge | 2 | Piratenschiff | Flagge
+Fahrzeuge | 2 | Wikingerschiff | Drachenkopf
+Fahrzeuge | 2 | Galeere | Ruder
+Fahrzeuge | 2 | Schaufelraddampfer | Mississippi
+Fahrzeuge | 2 | Rettungsboot | Notfall
+Fahrzeuge | 2 | Schlauchboot | aufblasen
+Fahrzeuge | 2 | Kajak | Paddel
+Fahrzeuge | 2 | Surfbrett | Welle
+Fahrzeuge | 2 | Paddleboard | stehen
+Fahrzeuge | 2 | Wasserflugzeug | Kufen
+Fahrzeuge | 2 | Doppeldecker-Flugzeug | zwei Flügel
+Fahrzeuge | 2 | Propellerflugzeug | Propeller
+Fahrzeuge | 2 | Passagierflugzeug | Reihen
+Fahrzeuge | 2 | Jumbojet | groß
+Fahrzeuge | 2 | Privatjet | Luxus
+Fahrzeuge | 2 | Kampfjet | schnell
+Fahrzeuge | 2 | Transportflugzeug | Ladung
+Fahrzeuge | 2 | Rettungshubschrauber | Notfall
+Fahrzeuge | 2 | Polizeihubschrauber | Suche
+Fahrzeuge | 2 | Gyrocopter | Rotor
+Fahrzeuge | 2 | Drachenflieger | Gleiter
+Fahrzeuge | 2 | Gleitschirm | Schirm
+Fahrzeuge | 2 | Luftschiff | Gas
+Fahrzeuge | 2 | Raumkapsel | Landung
+Fahrzeuge | 2 | Space Shuttle | Weltraum
+Fahrzeuge | 2 | Mondlandefähre | Mond
+Fahrzeuge | 2 | Mondauto | Krater
+Fahrzeuge | 2 | Kleinwagen | Stadt
+Fahrzeuge | 2 | Kombi | Kofferraum
+Fahrzeuge | 2 | Van | Familie
+Fahrzeuge | 2 | SUV | groß
+Fahrzeuge | 2 | Geländewagen | Matsch
+Fahrzeuge | 2 | Cabriolet | Dach
+Fahrzeuge | 2 | Coupé | zwei Türen
+Fahrzeuge | 2 | Pickup | Ladefläche
+Fahrzeuge | 2 | Betonmischer | drehen
+Fahrzeuge | 2 | Kipper | schütten
+Fahrzeuge | 2 | Sattelschlepper | Auflieger
+Fahrzeuge | 2 | Tankwagen | Benzin
+Fahrzeuge | 2 | Kühlwagen | kalt
+Fahrzeuge | 2 | Viehtransporter | Tiere
+Fahrzeuge | 2 | Feldhäcksler | Mais
+Fahrzeuge | 2 | Kartoffelroder | Ernte
+Fahrzeuge | 2 | Unimog | Allrad
+Fahrzeuge | 2 | Radlader | Schaufel
+Fahrzeuge | 2 | Planierraupe | schieben
+Fahrzeuge | 2 | Straßenwalze | platt
+Fahrzeuge | 2 | Schneepflug | Schnee
+Fahrzeuge | 2 | Streufahrzeug | Salz
+Fahrzeuge | 2 | Pistenbully | Piste
+Fahrzeuge | 2 | Liegerad | liegend
+Fahrzeuge | 2 | Hochrad | groß
+Fahrzeuge | 2 | Mountainbike | Berg
+Fahrzeuge | 2 | Rennrad | dünn
+Fahrzeuge | 2 | BMX | Tricks
+Fahrzeuge | 2 | Klapprad | falten
+Fahrzeuge | 2 | E-Roller | elektrisch
+Fahrzeuge | 2 | Hoverboard | Board
+Fahrzeuge | 2 | Elektro-Skateboard | Akku
+Fahrzeuge | 2 | Mofa | langsam
+Fahrzeuge | 2 | Moped | knattern
+Fahrzeuge | 2 | Chopper | Harley
+Fahrzeuge | 2 | Trike | drei Räder
+Fahrzeuge | 2 | Beiwagen | Motorrad
+Fahrzeuge | 3 | Panzer | Kette
+Fahrzeuge | 3 | Schützenpanzer | Militär
+Fahrzeuge | 3 | Flugzeugträger | Deck
+Fahrzeuge | 3 | Fregatte | Marine
+Fahrzeuge | 3 | Zerstörer | Kriegsschiff
+Fahrzeuge | 3 | Atom-U-Boot | tauchen
+Fahrzeuge | 3 | Tarnkappenbomber | unsichtbar
+Fahrzeuge | 3 | Aufklärungsdrohne | Kamera
+Fahrzeuge | 3 | Kampfhubschrauber | Militär
+Fahrzeuge | 3 | Feuerlöschboot | Wasserfontäne
+Fahrzeuge | 3 | Drehleiter | Feuerwehr
+Fahrzeuge | 3 | Rüstwagen | Werkzeug
+Fahrzeuge | 3 | Gefangenentransporter | Gitter
+Fahrzeuge | 3 | Wasserwerfer | Demo
+Fahrzeuge | 3 | Leichenwagen | Sarg
+Fahrzeuge | 3 | Hochzeitskutsche | Brautpaar
+Fahrzeuge | 3 | Hochzeitsauto | Dosen
+Fahrzeuge | 3 | Stretchlimousine | lang
+Fahrzeuge | 3 | Partybus | Musik
+Fahrzeuge | 3 | Food-Truck | Essen
+Fahrzeuge | 3 | Eiswagen | Glocke
+Fahrzeuge | 3 | Bücherbus | ausleihen
+Fahrzeuge | 3 | Blutspendemobil | Spende
+Fahrzeuge | 3 | Wahlkampfbus | Politik
+Fahrzeuge | 3 | Kirmeswagen | Schausteller
+Fahrzeuge | 3 | Zirkuswagen | Manege
+Fahrzeuge | 3 | Bauwagen | Baustelle
+Fahrzeuge | 3 | Tiny House | klein
+Fahrzeuge | 3 | Planwagen | Wilder Westen
+Fahrzeuge | 3 | Postkutsche | Pferde
+Fahrzeuge | 3 | Streitwagen | Rom
+Fahrzeuge | 3 | Ochsenkarren | Bauer
+Fahrzeuge | 3 | Pferdekutsche | Kutscher
+Fahrzeuge | 3 | Bollerwagen | Vatertag
+Fahrzeuge | 3 | Seifenkiste | Rennen
+Fahrzeuge | 3 | Tretauto | Kinder
+Fahrzeuge | 3 | Bobbycar | rot
+Fahrzeuge | 3 | Rutschauto | Kinder
+Fahrzeuge | 3 | Rodelschlitten | Berg
+Fahrzeuge | 3 | Snowtube | Reifen
+Fahrzeuge | 3 | Wakeboard | Seil
+Fahrzeuge | 3 | Bananaboot | ziehen
+Fahrzeuge | 3 | Pedalo | treten
+Fahrzeuge | 3 | Gummiboot | aufblasen
+Fahrzeuge | 3 | Einbaum | Stamm
+Fahrzeuge | 3 | Gondoliere-Gondel | Venedig
+Fahrzeuge | 3 | Vaporetto | Venedig
+Fahrzeuge | 3 | Dhau | Segel
+Fahrzeuge | 3 | Dschunke | China
+Fahrzeuge | 3 | Kanalboot | England
+Fahrzeuge | 3 | Narrowboat | schmal
+Fahrzeuge | 3 | Hydrofoil | Tragflügel
+Fahrzeuge | 3 | Luftkissenboot | schweben
+Fahrzeuge | 3 | Amphibienfahrzeug | Land und Wasser
+Fahrzeuge | 3 | Schwimmwagen | Wasser
+Fahrzeuge | 3 | Mondbuggy | Apollo
+Fahrzeuge | 3 | Trägerrakete | Stufe
+Fahrzeuge | 3 | Wiederverwendbare Rakete | landen
+Fahrzeuge | 3 | Fallschirm | öffnen
+Fahrzeuge | 3 | Rettungskapsel | Notfall
+Fahrzeuge | 3 | Tauchboot | Tiefsee
+Fahrzeuge | 3 | Bathyscaph | Marianengraben
+Fahrzeuge | 3 | Bohrinsel | Öl
+Fahrzeuge | 3 | Schwimmkran | Hafen
+Fahrzeuge | 3 | Lotsenboot | Hafen
+Fahrzeuge | 3 | Seenotkreuzer | Rettung
+Fahrzeuge | 3 | Küstenwache | Patrouille
+Fahrzeuge | 3 | Polizeiboot | Fluss
+Fahrzeuge | 3 | Wasserbus | Linie
+Fahrzeuge | 3 | Ausflugsdampfer | Rundfahrt
+Fahrzeuge | 3 | Raddampfer | Rad
+Fahrzeuge | 3 | Autofähre | Fahrzeuge
+Fahrzeuge | 3 | Hurtigruten-Schiff | Norwegen
+Fahrzeuge | 3 | Expeditionsschiff | Arktis
+Fahrzeuge | 3 | Forschungsschiff | Labor
+Fahrzeuge | 3 | Walfangschiff | Harpune
+Fahrzeuge | 3 | Krabbenkutter | Nordsee
+Fahrzeuge | 3 | Trawler | Schleppnetz
+Fahrzeuge | 3 | Feuerschiff | Licht
+Fahrzeuge | 3 | Museumsschiff | Hafen
+Fahrzeuge | 3 | Geisterschiff | verlassen
+Fahrzeuge | 3 | Flaschenschiff | Glas
+Kleidung | 1 | Hose | Beine
+Kleidung | 1 | Shorts | kurz
+Kleidung | 1 | Bluse | Knöpfe
+Kleidung | 1 | Jacke | Reißverschluss
+Kleidung | 1 | Mantel | lang
+Kleidung | 1 | Winterjacke | dick
+Kleidung | 1 | Unterhose | drunter
+Kleidung | 1 | Unterhemd | drunter
+Kleidung | 1 | BH | Träger
+Kleidung | 1 | Nachthemd | lang
+Kleidung | 1 | Badeanzug | schwimmen
+Kleidung | 1 | Stiefel | hoch
+Kleidung | 1 | Flip-Flops | Strand
+Kleidung | 1 | High Heels | Absatz
+Kleidung | 1 | Kapuzenpulli | Kapuze
+Kleidung | 1 | Jogginghose | bequem
+Kleidung | 1 | Trainingsanzug | Sport
+Kleidung | 1 | Sportschuhe | laufen
+Kleidung | 1 | Cap | Schirm
+Kleidung | 1 | Sonnenhut | Sommer
+Kleidung | 1 | Haarreif | Kopf
+Kleidung | 1 | Haargummi | Zopf
+Kleidung | 1 | Armbanduhr | Handgelenk
+Kleidung | 1 | Ring | Finger
+Kleidung | 1 | Kette | Hals
+Kleidung | 1 | Ohrringe | Ohr
+Kleidung | 1 | Armband | Handgelenk
+Kleidung | 1 | Handtasche | tragen
+Kleidung | 2 | Frack | Schwanz
+Kleidung | 2 | Abendkleid | Gala
+Kleidung | 2 | Cocktailkleid | kurz
+Kleidung | 2 | Trachtenjacke | Hirsch
+Kleidung | 2 | Kilt | Schottland
+Kleidung | 2 | Sari | Indien
+Kleidung | 2 | Kaftan | weit
+Kleidung | 2 | Tunika | lang
+Kleidung | 2 | Latzhose | Träger
+Kleidung | 2 | Blaumann | Arbeit
+Kleidung | 2 | Arbeitshose | Knie
+Kleidung | 2 | Warnweste | gelb
+Kleidung | 2 | Schutzhelm | Baustelle
+Kleidung | 2 | Sicherheitsschuhe | Stahlkappe
+Kleidung | 2 | Robe | Richter
+Kleidung | 2 | Talar | Pfarrer
+Kleidung | 2 | Kochjacke | weiß
+Kleidung | 2 | Kochmütze | hoch
+Kleidung | 2 | Matrosenanzug | Kragen
+Kleidung | 2 | Kettenhemd | Ringe
+Kleidung | 2 | Umhang | Held
+Kleidung | 2 | Cape | Schultern
+Kleidung | 2 | Pelzmantel | Pelz
+Kleidung | 2 | Fleecejacke | weich
+Kleidung | 2 | Softshelljacke | Wind
+Kleidung | 2 | Windbreaker | dünn
+Kleidung | 2 | Lederjacke | Rocker
+Kleidung | 2 | Jeansjacke | blau
+Kleidung | 2 | Blazer | schick
+Kleidung | 2 | Pullunder | Strick
+Kleidung | 2 | Rollkragenpullover | Hals
+Kleidung | 2 | Strickpullover | Muster
+Kleidung | 2 | Weihnachtspullover | Rentier
+Kleidung | 2 | Hoodie | Kapuze
+Kleidung | 2 | Sweatshirt | Bündchen
+Kleidung | 2 | Poloshirt | Kragen
+Kleidung | 2 | Tanktop | Träger
+Kleidung | 2 | Crop Top | Bauch
+Kleidung | 2 | Body | Druckknöpfe
+Kleidung | 2 | Bodysuit | eng
+Kleidung | 2 | Radlerhose | kurz
+Kleidung | 2 | Chino | Stoff
+Kleidung | 2 | Cargohose | Taschen
+Kleidung | 2 | Schlaghose | Siebziger
+Kleidung | 2 | Karottenhose | Achtziger
+Kleidung | 2 | Bermudashorts | Knie
+Kleidung | 2 | Hotpants | sehr kurz
+Kleidung | 2 | Minirock | kurz
+Kleidung | 2 | Maxirock | lang
+Kleidung | 2 | Faltenrock | Falten
+Kleidung | 2 | Bleistiftrock | eng
+Kleidung | 2 | Tüllrock | Ballett
+Kleidung | 2 | Tutu | Ballerina
+Kleidung | 2 | Strumpfhalter | Strümpfe
+Kleidung | 2 | Kniestrümpfe | Knie
+Kleidung | 2 | Sneakersocken | kurz
+Kleidung | 2 | Espadrilles | Sommer
+Kleidung | 2 | Ballerinas | flach
+Kleidung | 2 | Pumps | Absatz
+Kleidung | 2 | Plateauschuhe | hoch
+Kleidung | 2 | Stilettos | spitz
+Kleidung | 2 | Chelsea Boots | Gummizug
+Kleidung | 2 | Moonboots | Schnee
+Kleidung | 2 | Wanderschuhe | Berg
+Kleidung | 2 | Fußballschuhe | Stollen
+Kleidung | 2 | Ballettschuhe | Spitze
+Kleidung | 2 | Tanzschuhe | Parkett
+Kleidung | 2 | Schlittschuhe | Kufe
+Kleidung | 2 | Skischuhe | klobig
+Kleidung | 2 | Schwimmflügel | Kinder
+Kleidung | 2 | Badekappe | Haare
+Kleidung | 2 | Fäustlinge | Daumen
+Kleidung | 2 | Pulswärmer | Handgelenk
+Kleidung | 2 | Beanie | Mütze
+Kleidung | 2 | Baskenmütze | Frankreich
+Kleidung | 2 | Strohhut | Sommer
+Kleidung | 2 | Cowboyhut | Krempe
+Kleidung | 2 | Fischerhut | Eimer
+Kleidung | 2 | Schirmmütze | Schirm
+Kleidung | 2 | Kopftuch | Knoten
+Kleidung | 2 | Bandana | Muster
+Kleidung | 2 | Loop-Schal | rund
+Kleidung | 2 | Krawattennadel | Krawatte
+Kleidung | 2 | Manschettenknöpfe | Hemd
+Kleidung | 2 | Brosche | Nadel
+Kleidung | 2 | Haarspange | Haare
+Kleidung | 2 | Diadem | Prinzessin
+Kleidung | 2 | Fußkettchen | Knöchel
+Kleidung | 2 | Piercing | Loch
+Kleidung | 2 | Tattoo | Haut
+Kleidung | 3 | Korsett | eng
+Kleidung | 3 | Mieder | schnüren
+Kleidung | 3 | Petticoat | Fünfziger
+Kleidung | 3 | Krinoline | Reifrock
+Kleidung | 3 | Reifrock | weit
+Kleidung | 3 | Halskrause | Mittelalter
+Kleidung | 3 | Wams | Mittelalter
+Kleidung | 3 | Pluderhose | weit
+Kleidung | 3 | Schnürschuhe | Bänder
+Kleidung | 3 | Gamaschen | Knöchel
+Kleidung | 3 | Knickerbocker | Knie
+Kleidung | 3 | Pumphose | weit
+Kleidung | 3 | Haremshose | tief
+Kleidung | 3 | Culotte | weit
+Kleidung | 3 | Paperbag-Hose | Bund
+Kleidung | 3 | Jumpsuit | einteilig
+Kleidung | 3 | Playsuit | kurz
+Kleidung | 3 | Etuikleid | schlicht
+Kleidung | 3 | Wickelkleid | binden
+Kleidung | 3 | Hemdblusenkleid | Knöpfe
+Kleidung | 3 | Neckholder | Nacken
+Kleidung | 3 | Carmen-Bluse | Schultern
+Kleidung | 3 | Bolero | kurz
+Kleidung | 3 | Twinset | Set
+Kleidung | 3 | Cardigan | offen
+Kleidung | 3 | Norwegerpullover | Muster
+Kleidung | 3 | Fischerpullover | dick
+Kleidung | 3 | Troyer | Reißverschluss
+Kleidung | 3 | Dufflecoat | Knebel
+Kleidung | 3 | Parka | Kapuze
+Kleidung | 3 | Anorak | Wind
+Kleidung | 3 | Ostfriesennerz | gelb
+Kleidung | 3 | Friesennerz | Regen
+Kleidung | 3 | Lodenmantel | grün
+Kleidung | 3 | Kutte | Mönch
+Kleidung | 3 | Kasack | Pflege
+Kleidung | 3 | OP-Haube | Krankenhaus
+Kleidung | 3 | Mundschutz | Gesicht
+Kleidung | 3 | Laborkittel | Labor
+Kleidung | 3 | Schweißerschürze | Leder
+Kleidung | 3 | Imkeranzug | Schleier
+Kleidung | 3 | Astronautenanzug | Helm
+Kleidung | 3 | Rennanzug | Formel 1
+Kleidung | 3 | Jockey-Dress | Pferd
+Kleidung | 3 | Fechtanzug | weiß
+Kleidung | 3 | Judoanzug | Gürtel
+Kleidung | 3 | Ringertrikot | eng
+Kleidung | 3 | Trikot | Nummer
+Kleidung | 3 | Torwarthandschuhe | fangen
+Kleidung | 3 | Schienbeinschoner | Fußball
+Kleidung | 3 | Knieschoner | Skaten
+Kleidung | 3 | Ellbogenschoner | Schutz
+Kleidung | 3 | Reithelm | Pferd
+Kleidung | 3 | Reitstiefel | hoch
+Kleidung | 3 | Reithose | Besatz
+Kleidung | 3 | Fahrradhelm | Kopf
+Kleidung | 3 | Motorradkombi | Leder
+Kleidung | 3 | Skibrille | Schnee
+Kleidung | 3 | Skihandschuhe | dick
+Kleidung | 3 | Sturmhaube | Gesicht
+Kleidung | 3 | Schneeanzug | Kinder
+Kleidung | 3 | Matschhose | Kita
+Kleidung | 3 | Strampler | Baby
+Kleidung | 3 | Babymütze | klein
+Kleidung | 3 | Krabbelschuhe | Leder
+Kleidung | 3 | Taufkleid | weiß
+Kleidung | 3 | Kommunionkleid | weiß
+Kleidung | 3 | Konfirmationsanzug | schwarz
+Kleidung | 3 | Trauerkleidung | schwarz
+Kleidung | 3 | Prinzessinnenkleid | Krone
+Kleidung | 3 | Piratenkostüm | Augenklappe
+Kleidung | 3 | Superheldenumhang | fliegen
+Kleidung | 3 | Hexenhut | spitz
+Kleidung | 3 | Teufelshörner | rot
+Kleidung | 3 | Engelsflügel | weiß
+Kleidung | 3 | Hasenohren | Ostern
+Kleidung | 3 | Elfenohren | spitz
+Kleidung | 3 | Vampirumhang | Kragen
+Kleidung | 3 | Mumienkostüm | Binden
+Kleidung | 3 | Gespensterlaken | Löcher
+Kleidung | 3 | Clownsnase | rot
+Kleidung | 3 | Perücke | Haare
+Kleidung | 3 | Augenklappe | Pirat
+Kleidung | 3 | Federboa | Federn
+Kleidung | 3 | Paillettenkleid | glitzern
+Kleidung | 3 | Glitzerjacke | Bühne
+Kleidung | 3 | Lackstiefel | glänzend
+Kleidung | 3 | Netzstrümpfe | Muster
+Kleidung | 3 | Overknees | Oberschenkel
+Kleidung | 3 | Kniestrumpfhose | Schule
+Kleidung | 3 | Schuluniform | Krawatte
+Kleidung | 3 | Pfadfinderhalstuch | Knoten
+Film & Musik | 1 | Film | schauen
+Film & Musik | 1 | Serie | Folge
+Film & Musik | 1 | Lied | singen
+Film & Musik | 1 | Flöte | blasen
+Film & Musik | 1 | Xylophon | Schlägel
+Film & Musik | 1 | Triangel | Klang
+Film & Musik | 1 | Tamburin | schütteln
+Film & Musik | 1 | CD | Scheibe
+Film & Musik | 1 | Tanz | Bewegung
+Film & Musik | 1 | Ballett | Spitzenschuhe
+Film & Musik | 1 | Comic | Sprechblasen
+Film & Musik | 1 | Superheld | retten
+Film & Musik | 1 | Bösewicht | fies
+Film & Musik | 1 | Eintrittskarte | Ticket
+Film & Musik | 1 | Hauptrolle | Star
+Film & Musik | 1 | Filmstar | berühmt
+Film & Musik | 1 | Autogramm | unterschreiben
+Film & Musik | 1 | Fan | kreischen
+Film & Musik | 1 | Bühne | Licht
+Film & Musik | 1 | Applaus | klatschen
+Film & Musik | 1 | Weihnachtslied | Advent
+Film & Musik | 1 | Geburtstagslied | Torte
+Film & Musik | 1 | Hymne | Stadion
+Film & Musik | 1 | Schlaflied | Bett
+Film & Musik | 1 | Lagerfeuerlied | Gitarre
+Film & Musik | 1 | Orchester | Dirigent
+Film & Musik | 2 | Kinohit | Erfolg
+Film & Musik | 2 | Kurzfilm | kurz
+Film & Musik | 2 | Schwarz-Weiß-Film | alt
+Film & Musik | 2 | Naturdoku | Tiere
+Film & Musik | 2 | Thriller | Spannung
+Film & Musik | 2 | Krimi | Mörder
+Film & Musik | 2 | Tatort | Sonntag
+Film & Musik | 2 | Komödie | lachen
+Film & Musik | 2 | Liebeskomödie | Paar
+Film & Musik | 2 | Drama | Tränen
+Film & Musik | 2 | Fantasyfilm | Magie
+Film & Musik | 2 | Kriegsfilm | Soldaten
+Film & Musik | 2 | Märchenfilm | Weihnachten
+Film & Musik | 2 | Weihnachtsfilm | Schnee
+Film & Musik | 2 | Musikfilm | Tanz
+Film & Musik | 2 | Biopic | Leben
+Film & Musik | 2 | Remake | neu
+Film & Musik | 2 | Trilogie | drei
+Film & Musik | 2 | Prequel | davor
+Film & Musik | 2 | Spin-off | Ableger
+Film & Musik | 2 | Staffelfinale | Cliffhanger
+Film & Musik | 2 | Cliffhanger | spannend
+Film & Musik | 2 | Trailer | Vorschau
+Film & Musik | 2 | Filmplakat | Wand
+Film & Musik | 2 | Filmmusik | Soundtrack
+Film & Musik | 2 | Titelsong | Anfang
+Film & Musik | 2 | Roter Teppich | Stars
+Film & Musik | 2 | Oscarverleihung | Statue
+Film & Musik | 2 | Filmfestival | Preis
+Film & Musik | 2 | Berlinale | Bär
+Film & Musik | 2 | Cannes | Palme
+Film & Musik | 2 | Freiluftkino | Sommer
+Film & Musik | 2 | IMAX | riesig
+Film & Musik | 2 | 3D-Brille | Effekt
+Film & Musik | 2 | Kinosaal | dunkel
+Film & Musik | 2 | Kinokasse | Ticket
+Film & Musik | 2 | Netflix | Serien
+Film & Musik | 2 | Binge-Watching | Marathon
+Film & Musik | 2 | Fernsehserie | Staffel
+Film & Musik | 2 | Seifenoper | täglich
+Film & Musik | 2 | Telenovela | Liebe
+Film & Musik | 2 | Sitcom | Lacher
+Film & Musik | 2 | Talkshow | Gäste
+Film & Musik | 2 | Quizshow | Fragen
+Film & Musik | 2 | Reality-Show | echt
+Film & Musik | 2 | Dschungelcamp | Promis
+Film & Musik | 2 | Nachrichten | Tagesschau
+Film & Musik | 2 | Werbung | Pause
+Film & Musik | 2 | Popmusik | Charts
+Film & Musik | 2 | Heavy Metal | laut
+Film & Musik | 2 | Punk | Iro
+Film & Musik | 2 | Hip-Hop | Rap
+Film & Musik | 2 | Techno | Beat
+Film & Musik | 2 | House | Club
+Film & Musik | 2 | Volksmusik | Tracht
+Film & Musik | 2 | Jazz | Saxophon
+Film & Musik | 2 | Blues | traurig
+Film & Musik | 2 | Soul | Stimme
+Film & Musik | 2 | Reggae | Jamaika
+Film & Musik | 2 | Country | Cowboy
+Film & Musik | 2 | Klassik | Mozart
+Film & Musik | 2 | Operette | leicht
+Film & Musik | 2 | Charts | Platz eins
+Film & Musik | 2 | Single | Lied
+Film & Musik | 2 | Album | Lieder
+Film & Musik | 2 | Tournee | Städte
+Film & Musik | 2 | Open-Air-Konzert | draußen
+Film & Musik | 2 | Unplugged | akustisch
+Film & Musik | 2 | Duett | zu zweit
+Film & Musik | 2 | Cover-Version | nachsingen
+Film & Musik | 2 | Refrain | Wiederholung
+Film & Musik | 2 | Strophe | Vers
+Film & Musik | 2 | Melodie | summen
+Film & Musik | 2 | Rhythmus | Takt
+Film & Musik | 2 | Beat | Bass
+Film & Musik | 2 | Bassgitarre | tief
+Film & Musik | 2 | E-Gitarre | Verstärker
+Film & Musik | 2 | Keyboard | Tasten
+Film & Musik | 2 | Synthesizer | elektronisch
+Film & Musik | 2 | Klarinette | Holz
+Film & Musik | 2 | Posaune | Zug
+Film & Musik | 2 | Tuba | groß
+Film & Musik | 2 | Waldhorn | rund
+Film & Musik | 2 | Kontrabass | groß
+Film & Musik | 2 | Cello | sitzen
+Film & Musik | 2 | Ukulele | Hawaii
+Film & Musik | 2 | Banjo | Country
+Film & Musik | 2 | Bongos | Hände
+Film & Musik | 2 | Panflöte | Anden
+Film & Musik | 2 | Mundharfe | zupfen
+Film & Musik | 2 | Glockenspiel | hell
+Film & Musik | 2 | Pauke | laut
+Film & Musik | 2 | Kastagnetten | Spanien
+Film & Musik | 3 | Regieassistent | Set
+Film & Musik | 3 | Storyboard | Zeichnungen
+Film & Musik | 3 | Greenscreen | grün
+Film & Musik | 3 | Spezialeffekt | Trick
+Film & Musik | 3 | Stunt | gefährlich
+Film & Musik | 3 | Stuntdouble | ähnlich
+Film & Musik | 3 | Komparse | Hintergrund
+Film & Musik | 3 | Casting | Vorsprechen
+Film & Musik | 3 | Synchronisation | Stimme
+Film & Musik | 3 | Untertitel | lesen
+Film & Musik | 3 | Filmschnitt | kürzen
+Film & Musik | 3 | Director's Cut | länger
+Film & Musik | 3 | Making-of | hinter den Kulissen
+Film & Musik | 3 | Outtakes | Pannen
+Film & Musik | 3 | Easter Egg | versteckt
+Film & Musik | 3 | Product Placement | Werbung
+Film & Musik | 3 | Kassenschlager | Millionen
+Film & Musik | 3 | Flop | Misserfolg
+Film & Musik | 3 | Kultfilm | Fans
+Film & Musik | 3 | Arthouse | anspruchsvoll
+Film & Musik | 3 | Film noir | dunkel
+Film & Musik | 3 | Nouvelle Vague | Frankreich
+Film & Musik | 3 | Bollywood | Indien
+Film & Musik | 3 | Hollywood | Kalifornien
+Film & Musik | 3 | Studio Babelsberg | Potsdam
+Film & Musik | 3 | Filmhochschule | lernen
+Film & Musik | 3 | Kameraschwenk | drehen
+Film & Musik | 3 | Zeitlupe | langsam
+Film & Musik | 3 | Zeitraffer | schnell
+Film & Musik | 3 | Rückblende | früher
+Film & Musik | 3 | Montage | Schnitt
+Film & Musik | 3 | Plot-Twist | Wendung
+Film & Musik | 3 | Happy End | glücklich
+Film & Musik | 3 | Showdown | Finale
+Film & Musik | 3 | Bösewicht-Lache | hahaha
+Film & Musik | 3 | Monolog | allein
+Film & Musik | 3 | Voice-over | Erzähler
+Film & Musik | 3 | Abspannszene | danach
+Film & Musik | 3 | Fernsehgarten | Sonntag
+Film & Musik | 3 | Sendung mit der Maus | Sachgeschichten
+Film & Musik | 3 | Tagesthemen | Abend
+Film & Musik | 3 | Wetten dass | Wette
+Film & Musik | 3 | Traumschiff | Kreuzfahrt
+Film & Musik | 3 | Lindenstraße | Sonntag
+Film & Musik | 3 | Gute Zeiten schlechte Zeiten | Soap
+Film & Musik | 3 | Raumschiff Enterprise | Spock
+Film & Musik | 3 | Krieg der Sterne | Lichtschwert
+Film & Musik | 3 | Herr der Ringe | Ring
+Film & Musik | 3 | Harry Potter | Zauberer
+Film & Musik | 3 | James Bond | Agent
+Film & Musik | 3 | Indiana Jones | Peitsche
+Film & Musik | 3 | Zurück in die Zukunft | Zeitreise
+Film & Musik | 3 | Der weiße Hai | Strand
+Film & Musik | 3 | Titanic | Eisberg
+Film & Musik | 3 | Jurassic Park | Dinos
+Film & Musik | 3 | König der Löwen | Simba
+Film & Musik | 3 | Eiskönigin | Elsa
+Film & Musik | 3 | Findet Nemo | Fisch
+Film & Musik | 3 | Toy Story | Spielzeug
+Film & Musik | 3 | Shrek | Oger
+Film & Musik | 3 | Minions | gelb
+Film & Musik | 3 | Pinocchio | Nase
+Film & Musik | 3 | Bambi | Reh
+Film & Musik | 3 | Dschungelbuch | Balu
+Film & Musik | 3 | Sissi | Kaiserin
+Film & Musik | 3 | Drei Nüsse für Aschenbrödel | Winter
+Film & Musik | 3 | Der kleine Lord | Weihnachten
+Film & Musik | 3 | Dinner for One | Silvester
+Film & Musik | 3 | Der Pate | Mafia
+Film & Musik | 3 | Rocky | Boxer
+Film & Musik | 3 | Forrest Gump | Pralinen
+Film & Musik | 3 | Pulp Fiction | Tanz
+Film & Musik | 3 | Matrix | Pille
+Film & Musik | 3 | Inception | Traum
+Film & Musik | 3 | Avatar | blau
+Film & Musik | 3 | Barbie | rosa
+Film & Musik | 3 | Oppenheimer | Bombe
+Film & Musik | 3 | Wednesday | Addams
+Film & Musik | 3 | Squid Game | Spiele
+Film & Musik | 3 | Stranger Things | Achtziger
+Film & Musik | 3 | Game of Thrones | Drachen
+Film & Musik | 3 | Breaking Bad | Chemie
+Film & Musik | 3 | Friends | Sofa
+Film & Musik | 3 | Die Simpsons | gelb
+Film & Musik | 3 | SpongeBob | Ananas
+Film & Musik | 3 | Biene Maja | Willi
+Film & Musik | 3 | Heidi | Berge
+Film & Musik | 3 | Pumuckl | Kobold
+Film & Musik | 3 | Benjamin Blümchen | Elefant
+Film & Musik | 3 | Bibi Blocksberg | Hexe
+Film & Musik | 3 | Die drei Fragezeichen | Detektive
+Film & Musik | 3 | TKKG | Bande
+Film & Musik | 3 | Fünf Freunde | Abenteuer
+Film & Musik | 3 | Hanni und Nanni | Zwillinge
+Film & Musik | 3 | Pippi Langstrumpf | Zöpfe
+Film & Musik | 3 | Michel aus Lönneberga | Schuppen
+Film & Musik | 3 | Ronja Räubertochter | Wald
+Film & Musik | 3 | Das Sams | Punkte
+Film & Musik | 3 | Momo | Zeit
+Film & Musik | 3 | Die unendliche Geschichte | Fuchur
+Film & Musik | 3 | Jim Knopf | Lokomotive
+Film & Musik | 3 | Urmel | Insel
+Film & Musik | 3 | Augsburger Puppenkiste | Marionetten
+Film & Musik | 3 | Grammy | Musik
+Film & Musik | 3 | Echo | Preis
+Film & Musik | 3 | Eurovision Song Contest | Punkte
+Film & Musik | 3 | MTV | Musikvideos
+Film & Musik | 3 | Viva | Musik
+Film & Musik | 3 | Unplugged-Konzert | akustisch
+Film & Musik | 3 | Stadionkonzert | riesig
+Film & Musik | 3 | Moshpit | Schubsen
+Film & Musik | 3 | Crowdsurfing | Hände
+Film & Musik | 3 | Stagediving | springen
+Film & Musik | 3 | Wall of Death | rennen
+Film & Musik | 3 | Groupie | Fan
+Film & Musik | 3 | Backstage | hinten
+Film & Musik | 3 | Soundcheck | testen
+Film & Musik | 3 | Roadie | Aufbau
+Film & Musik | 3 | Tonstudio | Aufnahme
+Film & Musik | 3 | Notenschlüssel | Linien
+Film & Musik | 3 | Partitur | Noten
+Film & Musik | 3 | Taktstock | Dirigent
+Film & Musik | 3 | Kammerorchester | klein
+Film & Musik | 3 | Philharmonie | Konzertsaal
+Film & Musik | 3 | Konzertflügel | schwarz
+Film & Musik | 3 | Orgel | Kirche
+Märchen & Fantasie | 1 | Prinz | Schloss
+Märchen & Fantasie | 1 | König | Krone
+Märchen & Fantasie | 1 | Königin | Thron
+Märchen & Fantasie | 1 | Geist | Gespenst
+Märchen & Fantasie | 1 | Monster | gruselig
+Märchen & Fantasie | 1 | Zombie | langsam
+Märchen & Fantasie | 1 | Mumie | Binden
+Märchen & Fantasie | 1 | Skelett | Knochen
+Märchen & Fantasie | 1 | Pirat | Schatz
+Märchen & Fantasie | 1 | Schatztruhe | Gold
+Märchen & Fantasie | 1 | Zauberbuch | Sprüche
+Märchen & Fantasie | 1 | Hexenhaus | Lebkuchen
+Märchen & Fantasie | 1 | Turm | hoch
+Märchen & Fantasie | 1 | Kerker | dunkel
+Märchen & Fantasie | 1 | Krone | Gold
+Märchen & Fantasie | 1 | Thron | sitzen
+Märchen & Fantasie | 1 | Schwert | kämpfen
+Märchen & Fantasie | 1 | Schild | schützen
+Märchen & Fantasie | 1 | Sieben Zwerge | klein
+Märchen & Fantasie | 1 | Bremer Stadtmusikanten | Tiere
+Märchen & Fantasie | 1 | Weihnachtsmann | Geschenke
+Märchen & Fantasie | 1 | Osterhase | Eier
+Märchen & Fantasie | 1 | Christkind | Engel
+Märchen & Fantasie | 1 | Sandmann | Sand
+Märchen & Fantasie | 1 | Nikolaus | Stiefel
+Märchen & Fantasie | 2 | Fabelwesen | erfunden
+Märchen & Fantasie | 2 | Minotaurus | Labyrinth
+Märchen & Fantasie | 2 | Medusa | Schlangen
+Märchen & Fantasie | 2 | Zyklop | Auge
+Märchen & Fantasie | 2 | Sirene | Gesang
+Märchen & Fantasie | 2 | Nixe | Wasser
+Märchen & Fantasie | 2 | Wassermann | See
+Märchen & Fantasie | 2 | Chimäre | gemischt
+Märchen & Fantasie | 2 | Hydra | Köpfe
+Märchen & Fantasie | 2 | Kraken | Tiefe
+Märchen & Fantasie | 2 | Seeschlange | Meer
+Märchen & Fantasie | 2 | Yeti | Schnee
+Märchen & Fantasie | 2 | Bigfoot | Wald
+Märchen & Fantasie | 2 | Nessie | See
+Märchen & Fantasie | 2 | Gargoyle | Stein
+Märchen & Fantasie | 2 | Dschinn | Lampe
+Märchen & Fantasie | 2 | Wunschlampe | reiben
+Märchen & Fantasie | 2 | Tarnumhang | unsichtbar
+Märchen & Fantasie | 2 | Zauberring | Macht
+Märchen & Fantasie | 2 | Amulett | Schutz
+Märchen & Fantasie | 2 | Talisman | Glück
+Märchen & Fantasie | 2 | Glücksbringer | Klee
+Märchen & Fantasie | 2 | Bann | gefangen
+Märchen & Fantasie | 2 | Verwünschung | Strafe
+Märchen & Fantasie | 2 | Zauberspruch | Worte
+Märchen & Fantasie | 2 | Abrakadabra | Zauber
+Märchen & Fantasie | 2 | Hokuspokus | Zauberer
+Märchen & Fantasie | 2 | Hexenkessel | brodeln
+Märchen & Fantasie | 2 | Knusperhäuschen | knabbern
+Märchen & Fantasie | 2 | Wunderbaum | wachsen
+Märchen & Fantasie | 2 | Bohnenranke | Riese
+Märchen & Fantasie | 2 | Gläserner Sarg | Schneewittchen
+Märchen & Fantasie | 2 | Rosenhecke | Dornen
+Märchen & Fantasie | 2 | Froschprinz | Kuss
+Märchen & Fantasie | 2 | Erbsenprinzessin | Matratzen
+Märchen & Fantasie | 2 | Kaiser ohne Kleider | nackt
+Märchen & Fantasie | 2 | Hässliches Entlein | Schwan
+Märchen & Fantasie | 2 | Kleine Meerjungfrau | Stimme
+Märchen & Fantasie | 2 | Däumelinchen | klein
+Märchen & Fantasie | 2 | Zinnsoldat | Bein
+Märchen & Fantasie | 2 | Rattenfänger | Flöte
+Märchen & Fantasie | 2 | Das kalte Herz | Stein
+Märchen & Fantasie | 2 | Hans im Glück | tauschen
+Märchen & Fantasie | 2 | Tapferes Schneiderlein | Fliegen
+Märchen & Fantasie | 2 | Sterntaler-Mädchen | Hemd
+Märchen & Fantasie | 2 | Märchenwald | Bäume
+Märchen & Fantasie | 2 | Zauberwald | verwunschen
+Märchen & Fantasie | 2 | Feenreich | Licht
+Märchen & Fantasie | 2 | Unterwelt | dunkel
+Märchen & Fantasie | 2 | Wolkenschloss | Himmel
+Märchen & Fantasie | 2 | Elfenreich | Wald
+Märchen & Fantasie | 2 | Zwergenmine | Gold
+Märchen & Fantasie | 2 | Drachenhöhle | Schatz
+Märchen & Fantasie | 2 | Besenflug | Luft
+Märchen & Fantasie | 2 | Eulenpost | Brief
+Märchen & Fantasie | 2 | Zauberhut | Kaninchen
+Märchen & Fantasie | 2 | Feenstaub | fliegen
+Märchen & Fantasie | 2 | Regenbogenende | Gold
+Märchen & Fantasie | 2 | Kobold-Gold | Topf
+Märchen & Fantasie | 2 | Kleeblatt | vier
+Märchen & Fantasie | 2 | Glücksschwein | Silvester
+Märchen & Fantasie | 2 | Weihnachtself | Werkstatt
+Märchen & Fantasie | 2 | Schneemann | Möhre
+Märchen & Fantasie | 2 | Lebkuchenmann | rennen
+Märchen & Fantasie | 2 | Mäusekönig | Krone
+Märchen & Fantasie | 2 | Struwwelpeter | Haare
+Märchen & Fantasie | 2 | Max und Moritz | Streiche
+Märchen & Fantasie | 2 | Peter Pan | Nimmerland
+Märchen & Fantasie | 2 | Tinkerbell | Fee
+Märchen & Fantasie | 2 | Käpt'n Hook | Haken
+Märchen & Fantasie | 2 | Alice im Wunderland | Kaninchen
+Märchen & Fantasie | 2 | Grinsekatze | grinsen
+Märchen & Fantasie | 2 | Hutmacher | Tee
+Märchen & Fantasie | 2 | Herzkönigin | Kopf ab
+Märchen & Fantasie | 2 | Zauberer von Oz | gelb
+Märchen & Fantasie | 2 | Blechmann | Herz
+Märchen & Fantasie | 2 | Vogelscheuche | Stroh
+Märchen & Fantasie | 2 | Ängstlicher Löwe | Mut
+Märchen & Fantasie | 2 | Rübezahl | Berg
+Märchen & Fantasie | 2 | Wilde Jagd | Nacht
+Märchen & Fantasie | 2 | Gestiefelter Kater | schlau
+Märchen & Fantasie | 2 | Baba Jaga | Hühnerbein
+Märchen & Fantasie | 3 | König Artus | Tafelrunde
+Märchen & Fantasie | 3 | Tafelrunde | Ritter
+Märchen & Fantasie | 3 | Merlin | Magier
+Märchen & Fantasie | 3 | Morgana | Fee
+Märchen & Fantasie | 3 | Lancelot | Ritter
+Märchen & Fantasie | 3 | Avalon | Insel
+Märchen & Fantasie | 3 | Camelot | Burg
+Märchen & Fantasie | 3 | Nibelungen | Schatz
+Märchen & Fantasie | 3 | Siegfried | Drache
+Märchen & Fantasie | 3 | Lindwurm | Drache
+Märchen & Fantasie | 3 | Kriemhild | Rache
+Märchen & Fantasie | 3 | Rheingold | Schatz
+Märchen & Fantasie | 3 | Walhalla | Halle
+Märchen & Fantasie | 3 | Walküre | Krieger
+Märchen & Fantasie | 3 | Odin | Auge
+Märchen & Fantasie | 3 | Thor | Hammer
+Märchen & Fantasie | 3 | Loki | Trickser
+Märchen & Fantasie | 3 | Yggdrasil | Weltenbaum
+Märchen & Fantasie | 3 | Midgard | Welt
+Märchen & Fantasie | 3 | Fenriswolf | Kette
+Märchen & Fantasie | 3 | Ragnarök | Ende
+Märchen & Fantasie | 3 | Zeus | Blitz
+Märchen & Fantasie | 3 | Poseidon | Dreizack
+Märchen & Fantasie | 3 | Hades | Unterwelt
+Märchen & Fantasie | 3 | Athene | Eule
+Märchen & Fantasie | 3 | Herkules | stark
+Märchen & Fantasie | 3 | Achilles | Ferse
+Märchen & Fantasie | 3 | Odysseus | Irrfahrt
+Märchen & Fantasie | 3 | Trojanisches Pferd | Holz
+Märchen & Fantasie | 3 | Pandora | Büchse
+Märchen & Fantasie | 3 | Ikarus | Wachs
+Märchen & Fantasie | 3 | Prometheus | Feuer
+Märchen & Fantasie | 3 | Orpheus | Leier
+Märchen & Fantasie | 3 | Narziss | Spiegelbild
+Märchen & Fantasie | 3 | Sphinx | Rätsel
+Märchen & Fantasie | 3 | Anubis | Schakal
+Märchen & Fantasie | 3 | Osiris | Unterwelt
+Märchen & Fantasie | 3 | Ra | Sonne
+Märchen & Fantasie | 3 | Skarabäus | Käfer
+Märchen & Fantasie | 3 | Banshee | Schrei
+Märchen & Fantasie | 3 | Leprechaun | Gold
+Märchen & Fantasie | 3 | Kelpie | Pferd
+Märchen & Fantasie | 3 | Selkie | Robbe
+Märchen & Fantasie | 3 | Wendigo | Hunger
+Märchen & Fantasie | 3 | Chupacabra | Ziegen
+Märchen & Fantasie | 3 | Kitsune | Fuchs
+Märchen & Fantasie | 3 | Tengu | Krähe
+Märchen & Fantasie | 3 | Oni | Dämon
+Märchen & Fantasie | 3 | Djinn | Wunsch
+Märchen & Fantasie | 3 | Roc | Vogel
+Märchen & Fantasie | 3 | Simurgh | Vogel
+Märchen & Fantasie | 3 | Ifrit | Feuer
+Märchen & Fantasie | 3 | Ghul | Friedhof
+Märchen & Fantasie | 3 | Doppelgänger | gleich
+Märchen & Fantasie | 3 | Poltergeist | Lärm
+Märchen & Fantasie | 3 | Irrlicht | Moor
+Märchen & Fantasie | 3 | Klabautermann | Schiff
+Märchen & Fantasie | 3 | Fliegender Holländer | Geisterschiff
+Märchen & Fantasie | 3 | El Dorado | Gold
+Märchen & Fantasie | 3 | Shangri-La | Paradies
+Märchen & Fantasie | 3 | Avalonnebel | Insel
+Märchen & Fantasie | 3 | Wunderland | Kaninchenbau
+Märchen & Fantasie | 3 | Narnia | Schrank
+Märchen & Fantasie | 3 | Mittelerde | Hobbits
+Märchen & Fantasie | 3 | Hobbit | Füße
+Märchen & Fantasie | 3 | Ork | hässlich
+Märchen & Fantasie | 3 | Ent | Baum
+Märchen & Fantasie | 3 | Balrog | Feuer
+Märchen & Fantasie | 3 | Gandalf | Stab
+Märchen & Fantasie | 3 | Sauron | Auge
+Märchen & Fantasie | 3 | Der Eine Ring | Macht
+Märchen & Fantasie | 3 | Hogwarts | Schule
+Märchen & Fantasie | 3 | Quidditch | Besen
+Märchen & Fantasie | 3 | Schnatz | golden
+Märchen & Fantasie | 3 | Dementor | kalt
+Märchen & Fantasie | 3 | Patronus | Licht
+Märchen & Fantasie | 3 | Horkrux | Seele
+Märchen & Fantasie | 3 | Sprechender Hut | Häuser
+Märchen & Fantasie | 3 | Zeitumkehrer | Stunde
+Märchen & Fantasie | 3 | Lichtschwert | Jedi
+Märchen & Fantasie | 3 | Jedi | Macht
+Märchen & Fantasie | 3 | Die Macht | Force
+Märchen & Fantasie | 3 | Todesstern | Laser
+Märchen & Fantasie | 3 | Teleporter | beamen
+Märchen & Fantasie | 3 | Paralleluniversum | anders
+Märchen & Fantasie | 3 | Zeitschleife | wiederholen
+Märchen & Fantasie | 3 | Unsichtbarkeitstrank | weg
+Märchen & Fantasie | 3 | Gestaltwandler | verwandeln
+Märchen & Fantasie | 3 | Superkraft | besonders
+Märchen & Fantasie | 3 | Röntgenblick | durchsehen
+Märchen & Fantasie | 3 | Telekinese | bewegen
+Märchen & Fantasie | 3 | Gedankenlesen | Kopf
+Märchen & Fantasie | 3 | Unsterblichkeit | ewig
+Märchen & Fantasie | 3 | Jungbrunnen | jung
+Märchen & Fantasie | 3 | Stein der Weisen | Gold
+Märchen & Fantasie | 3 | Alchemie | Gold
+Märchen & Fantasie | 3 | Elixier | Trank
+Märchen & Fantasie | 3 | Drachenblut | Schutz
+Märchen & Fantasie | 3 | Feuerkelch | Turnier
+Märchen & Fantasie | 3 | Elbenschwert | leuchten
+Märchen & Fantasie | 3 | Zwergenaxt | Bart
+Märchen & Fantasie | 3 | Zauberlehrling | Besen
+Märchen & Fantasie | 3 | Kristallpalast | Glas
+Märchen & Fantasie | 3 | Eisdrache | kalt
+Märchen & Fantasie | 3 | Seelenspiegel | Wahrheit
+Sport | 1 | Laufen | Ziel
+Sport | 1 | Snowboarden | Brett
+Sport | 1 | Sprint | schnell
+Sport | 1 | Staffellauf | Stab
+Sport | 1 | Seilspringen | Seil
+Sport | 1 | Liegestütze | Arme
+Sport | 1 | Kniebeugen | Beine
+Sport | 1 | Hantel | schwer
+Sport | 1 | Pokal | Sieger
+Sport | 1 | Medaille | Gold
+Sport | 1 | Elfmeter | Punkt
+Sport | 1 | Torwart | fangen
+Sport | 1 | Eckball | Ecke
+Sport | 1 | Rote Karte | raus
+Sport | 1 | Gelbe Karte | Warnung
+Sport | 1 | Weltmeisterschaft | Pokal
+Sport | 1 | Olympische Spiele | Ringe
+Sport | 1 | Bundesliga | Tabelle
+Sport | 1 | Stoppuhr | Zeit
+Sport | 1 | Startschuss | los
+Sport | 1 | Ziellinie | Band
+Sport | 2 | Beachvolleyball | Sand
+Sport | 2 | Kunstspringen | Brett
+Sport | 2 | Rückenschwimmen | Rücken
+Sport | 2 | Brustschwimmen | Frosch
+Sport | 2 | Kraulen | schnell
+Sport | 2 | Abfahrt | schnell
+Sport | 2 | Slalom | Tore
+Sport | 2 | Riesenslalom | Tore
+Sport | 2 | Bobfahren | Eiskanal
+Sport | 2 | Eisschnelllauf | Bahn
+Sport | 2 | Shorttrack | Kurven
+Sport | 2 | Diskuswurf | Scheibe
+Sport | 2 | Hammerwurf | Kette
+Sport | 2 | Dreisprung | drei
+Sport | 2 | Hindernislauf | Wassergraben
+Sport | 2 | Siebenkampf | sieben
+Sport | 2 | Ironman | hart
+Sport | 2 | Halbmarathon | Hälfte
+Sport | 2 | Ultramarathon | lang
+Sport | 2 | Crosslauf | Gelände
+Sport | 2 | Orientierungslauf | Karte
+Sport | 2 | Trailrunning | Wald
+Sport | 2 | Sportklettern | Seil
+Sport | 2 | Drachenboot | Trommel
+Sport | 2 | Wakeboarden | Seil
+Sport | 2 | Freitauchen | Luft
+Sport | 2 | Taekwondo | Tritt
+Sport | 2 | Kickboxen | Ring
+Sport | 2 | Muay Thai | Thailand
+Sport | 2 | Kung-Fu | Shaolin
+Sport | 2 | Aikido | Kreis
+Sport | 2 | Capoeira | Brasilien
+Sport | 2 | Bankdrücken | Brust
+Sport | 2 | Kreuzheben | Rücken
+Sport | 2 | Bodybuilding | Muskeln
+Sport | 2 | Calisthenics | Körpergewicht
+Sport | 2 | Turnen am Barren | Holme
+Sport | 2 | Ringe | Kraft
+Sport | 2 | Pferdsprung | Bock
+Sport | 2 | Bodenturnen | Matte
+Sport | 2 | Schwebebalken | balancieren
+Sport | 2 | Hockey | Schläger
+Sport | 2 | Feldhockey | Rasen
+Sport | 2 | Lacrosse | Netz
+Sport | 2 | Wasserpolo | Becken
+Sport | 2 | Padel | Glas
+Sport | 2 | Racketball | Wand
+Sport | 2 | Faustball | Faust
+Sport | 2 | Prellball | Boden
+Sport | 2 | Völkerball | Schule
+Sport | 2 | Boule | Kugeln
+Sport | 2 | Boccia | Italien
+Sport | 2 | Shuffleboard | Scheibe
+Sport | 2 | Formel 1 | Boxenstopp
+Sport | 2 | Rallye | Schotter
+Sport | 2 | Kartsport | Bahn
+Sport | 2 | Bahnradsport | Velodrom
+Sport | 2 | Skateboarding | Halfpipe
+Sport | 2 | Inline-Speedskating | Rollen
+Sport | 2 | E-Sport | Zocken
+Sport | 2 | Tischfußball | Kicker
+Sport | 2 | Airhockey | Puck
+Sport | 3 | Nordische Kombination | springen und laufen
+Sport | 3 | Telemark | Knie
+Sport | 3 | Freestyle-Skiing | Tricks
+Sport | 3 | Buckelpiste | Hubbel
+Sport | 3 | Halfpipe | Rampe
+Sport | 3 | Big Air | Sprung
+Sport | 3 | Skicross | Rennen
+Sport | 3 | Snowboardcross | Rennen
+Sport | 3 | Skibergsteigen | Felle
+Sport | 3 | Speedskiing | schnell
+Sport | 3 | Gleitschirmfliegen | Thermik
+Sport | 3 | Drachenfliegen | Gleiter
+Sport | 3 | Segelfliegen | lautlos
+Sport | 3 | Kunstflug | Looping
+Sport | 3 | Wingsuit | Anzug
+Sport | 3 | Base-Jumping | Klippe
+Sport | 3 | Höhlentauchen | eng
+Sport | 3 | Apnoetauchen | Luft anhalten
+Sport | 3 | Unterwasserhockey | Puck
+Sport | 3 | Kanupolo | Boot
+Sport | 3 | Wildwasserkajak | Stromschnelle
+Sport | 3 | Bodyboard | Welle
+Sport | 3 | Big Wave Surfing | Riesenwelle
+Sport | 3 | Speed-Klettern | schnell
+Sport | 3 | Slackline | balancieren
+Sport | 3 | Highline | Höhe
+Sport | 3 | Seilspringen-Wettkampf | Tricks
+Sport | 3 | Rope Skipping | Seil
+Sport | 3 | Sportakrobatik | Pyramide
+Sport | 3 | Springreiten | Hindernis
+Sport | 3 | Vielseitigkeitsreiten | Gelände
+Sport | 3 | Trabrennen | Sulky
+Sport | 3 | Galopprennen | Jockey
+Sport | 3 | Hundeschlittenrennen | Huskys
+Sport | 3 | Kamelrennen | Wüste
+Sport | 3 | Ochsenrennen | Bayern
+Sport | 3 | Baumstammwerfen | Schottland
+Sport | 3 | Steinstoßen | Stein
+Sport | 3 | Fingerhakeln | Finger
+Sport | 3 | Schwingen | Schweiz
+Sport | 3 | Hornussen | Schweiz
+Sport | 3 | Gaelic Football | Irland
+Sport | 3 | Hurling | Irland
+Sport | 3 | Aussie Rules | Australien
+Sport | 3 | Sepak Takraw | Füße
+Sport | 3 | Kabaddi | Indien
+Sport | 3 | Jai Alai | Baskenland
+Sport | 3 | Pelota | Wand
+Sport | 3 | Bandy | Eis
+Sport | 3 | Floorball | Halle
+Sport | 3 | Ultimate Frisbee | Scheibe
+Sport | 3 | Discgolf | Korb
+Sport | 3 | Footgolf | Fuß
+Sport | 3 | Crossgolf | Stadt
+Sport | 3 | Spikeball | Netz
+Sport | 3 | Pickleball | Paddel
+Sport | 3 | Teqball | Tisch
+Sport | 3 | Headis | Kopf
+Sport | 3 | Bossaball | Trampolin
+Sport | 3 | Chessboxing | Schach
+Sport | 3 | Bierkastenrennen | Kiste
+Sport | 3 | Wok-Rennen | Pfanne
+Sport | 3 | Seifenkistenrennen | bergab
+Sport | 3 | Entenrennen | Fluss
+Sport | 3 | Zorbing | Kugel
+Sport | 3 | Bubble Soccer | Ball
+Sport | 3 | Fechtsäbel | Hieb
+Sport | 3 | Florett | Stich
+Sport | 3 | Degenfechten | ganzer Körper
+Sport | 3 | Kendo | Bambus
+Sport | 3 | Iaido | Schwert
+Sport | 3 | Kyudo | Bogen
+Sport | 3 | Sambo | Russland
+Sport | 3 | Jiu-Jitsu | Boden
+Sport | 3 | Krav Maga | Selbstverteidigung
+Sport | 3 | Savate | Frankreich
+Sport | 3 | Wushu | China
+Sport | 3 | Tai-Chi | langsam
+Sport | 3 | Qigong | Atem
+Sport | 3 | Zirkeltraining | Stationen
+Sport | 3 | Intervalltraining | Pause
+Sport | 3 | Ausdauertraining | lang
+Sport | 3 | Höhentraining | Luft
+Sport | 3 | Fotofinish | knapp
+Sport | 3 | Photo-Finish-Kamera | Ziel
+Sport | 3 | Videobeweis | VAR
+Sport | 3 | Nachspielzeit | Minuten
+Sport | 3 | Verlängerung | Extra
+Sport | 3 | Golden Goal | Entscheidung
+Sport | 3 | Hattrick | drei
+Sport | 3 | Fallrückzieher | Seitfallzieher
+Sport | 3 | Schwalbe | Fallen
+Sport | 3 | Kopfball | Stirn
+Sport | 3 | Ecke | Flanke
+Sport | 3 | Doppelpass | zurück
+Sport | 3 | Konter | schnell
+Sport | 3 | Pressing | Druck
+Sport | 3 | Viererkette | Abwehr
+Sport | 3 | Libero | frei
+18+ | 1 | Rotwein | Glas
+18+ | 1 | Bier | Kneipe
+18+ | 1 | Schnaps | Kurzer
+18+ | 1 | Cocktail | Schirmchen
+18+ | 1 | Tequila | Salz
+18+ | 1 | Wodka | klar
+18+ | 1 | Kuss | Lippen
+18+ | 1 | Date | Treffen
+18+ | 1 | Flirt | Blicke
+18+ | 1 | Verliebt | Schmetterlinge
+18+ | 1 | Knutschen | lang
+18+ | 1 | Kuscheln | eng
+18+ | 1 | Händchenhalten | Hände
+18+ | 1 | Valentinstag | Rosen
+18+ | 1 | Hochzeitsnacht | Bett
+18+ | 1 | Flitterwochen | Reise
+18+ | 1 | Heiratsantrag | Knie
+18+ | 1 | Ehering | Finger
+18+ | 1 | Exfreund | vorbei
+18+ | 1 | Schwarm | heimlich
+18+ | 1 | Match | Herz
+18+ | 1 | Swipe | links
+18+ | 1 | Push-up | BH
+18+ | 1 | Tanga | knapp
+18+ | 1 | Boxershorts | Männer
+18+ | 1 | Morgenmantel | Seide
+18+ | 1 | Seidenbettwäsche | glatt
+18+ | 1 | Kerzenschein | romantisch
+18+ | 1 | Rosenblätter | Bett
+18+ | 1 | Champagner | Luxus
+18+ | 1 | Erdbeeren | Sahne
+18+ | 1 | Whirlpool | Blubbern
+18+ | 1 | Striptease | ausziehen
+18+ | 1 | One-Night-Stand | einmal
+18+ | 1 | Fremdgehen | heimlich
+18+ | 1 | Eifersucht | Partner
+18+ | 1 | Kondom | Verhütung
+18+ | 1 | Pille | Verhütung
+18+ | 1 | Sexy | heiß
+18+ | 1 | Verführung | Blick
+18+ | 1 | Nacktfoto | Handy
+18+ | 1 | Tinder | App
+18+ | 1 | Rotlichtviertel | Lampe
+18+ | 1 | Ballermann | Mallorca
+18+ | 1 | Sangria | Eimer
+18+ | 1 | Bierpong | Becher
+18+ | 1 | Shot | Glas
+18+ | 1 | Absacker | letzter
+18+ | 1 | Nachtschwärmer | spät
+18+ | 1 | Katerfrühstück | Hering
+18+ | 1 | Filmriss | vergessen
+18+ | 1 | Betrunken | lallen
+18+ | 1 | Beschwipst | leicht
+18+ | 1 | Promille | Alkohol
+18+ | 1 | Partymeile | Kneipen
+18+ | 2 | Latex | glänzend
+18+ | 2 | Lack und Leder | schwarz
+18+ | 2 | Korsage | schnüren
+18+ | 2 | Netzstrumpfhose | Löcher
+18+ | 2 | Overknee-Stiefel | hoch
+18+ | 2 | Babydoll | kurz
+18+ | 2 | Negligé | durchsichtig
+18+ | 2 | Bodystocking | Netz
+18+ | 2 | Erotikmesse | Messe
+18+ | 2 | Pornofilm | Bildschirm
+18+ | 2 | Webcam-Chat | Kamera
+18+ | 2 | Sugar Baby | jung
+18+ | 2 | Toyboy | jünger
+18+ | 2 | Cougar | älter
+18+ | 2 | Callboy | bezahlt
+18+ | 2 | Escort | Begleitung
+18+ | 2 | Bordell | Haus
+18+ | 2 | Peepshow | gucken
+18+ | 2 | Burlesque | Federn
+18+ | 2 | Lap-Dance-Stuhl | sitzen
+18+ | 2 | Siebenminuten im Himmel | Schrank
+18+ | 2 | Kussmund | Lippen
+18+ | 2 | Lippenstiftabdruck | Kragen
+18+ | 2 | Spiegel an der Decke | oben
+18+ | 2 | Wasserbett | wackeln
+18+ | 2 | Herzförmiges Bett | rot
+18+ | 2 | Love Hotel | Japan
+18+ | 2 | Stundenhotel | kurz
+18+ | 2 | Autokino-Knutschen | Rückbank
+18+ | 2 | Rückbank | Auto
+18+ | 2 | Fummeln | Hände
+18+ | 2 | Petting | Hände
+18+ | 2 | Löffelchen | kuscheln
+18+ | 2 | Missionarsstellung | klassisch
+18+ | 2 | Doggy-Style | hinten
+18+ | 2 | Neunundsechzig | Zahl
+18+ | 2 | Morgensex | früh
+18+ | 2 | Versöhnungssex | Streit
+18+ | 2 | Abschiedskuss | Tür
+18+ | 2 | Hickey | Hals
+18+ | 2 | Liebesbiss | Zähne
+18+ | 2 | Schmusesong | langsam
+18+ | 2 | Barry White | Stimme
+18+ | 2 | Schokoladenfondue | tunken
+18+ | 2 | Sahnehäubchen | weiß
+18+ | 2 | Körperbemalung | Pinsel
+18+ | 2 | Bodyshot | Bauch
+18+ | 2 | Tequila-Bodyshot | Salz
+18+ | 2 | Arschgeweih | Tattoo
+18+ | 2 | Brustbehaarung | Haare
+18+ | 2 | Sixpack | Bauch
+18+ | 2 | Waschbrettbauch | Muskeln
+18+ | 2 | Bierbauch | rund
+18+ | 2 | Hüftgold | Speck
+18+ | 2 | Tangalinie | Bräune
+18+ | 2 | Bräunungsstreifen | weiß
+18+ | 2 | FKK-Strand | nackt
+18+ | 2 | Saunaaufguss | heiß
+18+ | 2 | Massagesalon | Hände
+18+ | 2 | Tantra | langsam
+18+ | 2 | Kopfkino | Fantasie
+18+ | 2 | Feuchter Traum | Nacht
+18+ | 2 | Schäferstündchen | heimlich
+18+ | 2 | Techtelmechtel | heimlich
+18+ | 2 | Liebschaft | Affäre
+18+ | 2 | Bettgeflüster | leise
+18+ | 2 | Pillow Talk | Kissen
+18+ | 2 | Bettkante | sitzen
+18+ | 2 | Schlüpfer | Unterwäsche
+18+ | 2 | Liebestöter | Unterhose
+18+ | 2 | Spitzen-BH | Spitze
+18+ | 2 | Hochzeitsstrumpfband | werfen
+18+ | 2 | Penis-Strohhalm | trinken
+18+ | 2 | Stripper | Polizist

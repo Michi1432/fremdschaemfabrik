@@ -747,3 +747,195 @@ Mutprobe | W | Würdest du lieber eine Spinne halten oder eine Schlange?
 18+ | P | Erzähle die schmutzigste Geschichte, die du erlebt hast – in 30 Sekunden.
 18+ | P | Zeig der Runde dein heißestes Foto auf dem Handy (du entscheidest, welches).
 18+ | P | Mach eine Minute lang Dirty Talk mit einem Kissen.
+
+# --- Erweiterung v5: 18+ ---
+18+ | W | Was war das Romantischste, das je jemand für dich getan hat?
+18+ | W | Hast du schon mal jemanden geküsst, nur um jemand anderen eifersüchtig zu machen?
+18+ | W | Welche Person in dieser Runde würdest du am ehesten daten?
+18+ | W | Was war dein peinlichstes Erlebnis beim Knutschen?
+18+ | W | Hast du schon mal in der Öffentlichkeit rumgemacht?
+18+ | W | Hast du schon mal jemanden auf einer Party geküsst, dessen Namen du nicht kanntest?
+18+ | W | Was ist das Gewagteste, das du je auf einer Party gemacht hast?
+18+ | W | Hattest du schon mal einen Crush auf eine Lehrkraft?
+18+ | W | Hattest du schon mal einen Crush auf den Partner oder die Partnerin von jemandem hier?
+18+ | W | Was ist dein größter Turn-on?
+18+ | W | Was ist dein größter Turn-off?
+18+ | W | Was war das Seltsamste, das dich je angemacht hat?
+18+ | W | Hast du schon mal einen Liebesbrief bekommen, der dir peinlich war?
+18+ | W | Wie viele Dating-Apps hast du gerade auf dem Handy?
+18+ | W | Wie lange war dein längstes Date?
+18+ | W | Wie kurz war dein kürzestes Date?
+18+ | W | Hast du schon mal ein Date wegen des Aussehens abgebrochen?
+18+ | W | Was war die dreisteste Lüge, die du bei einem Date erzählt hast?
+18+ | W | Hast du schon mal ein Date mit jemandem gehabt, der viel älter war?
+18+ | W | Wie alt war die älteste Person, mit der du geflirtet hast?
+18+ | W | Hast du schon mal deinen Ex nach der Trennung noch einmal geküsst?
+18+ | W | Bist du schon mal mit jemandem zurückgekommen, mit dem du Schluss gemacht hattest?
+18+ | W | Wer hat in deiner letzten Beziehung Schluss gemacht – und warum?
+18+ | W | Hast du schon mal per Nachricht Schluss gemacht?
+18+ | W | Wurdest du schon mal per Nachricht abserviert?
+18+ | W | Was ist die schlimmste Ausrede, mit der jemand mit dir Schluss gemacht hat?
+18+ | W | Hast du schon mal einen Knutschfleck mit Make-up versteckt?
+18+ | W | Hast du schon mal betrunken deinen Ex angerufen?
+18+ | W | Was war deine schlimmste Nachricht nach drei Uhr nachts?
+18+ | W | Was ist das Verrückteste, das du im Urlaub gemacht hast?
+18+ | W | Hattest du schon mal eine Urlaubsromanze?
+18+ | W | Hast du schon mal nackt gebadet?
+18+ | W | Warst du schon mal an einem FKK-Strand?
+18+ | W | Hast du schon mal einen Strip hingelegt – für wen?
+18+ | W | Hast du schon mal Strip-Poker gespielt?
+18+ | W | Warst du schon mal in einem Stripclub?
+18+ | W | Was ist dein Lieblingskörperteil an dir?
+18+ | W | Was ist dein Lieblingskörperteil bei anderen?
+18+ | W | Welche Unterwäsche trägst du gerade – Farbe reicht?
+18+ | W | Hast du schon mal Unterwäsche von jemand anderem getragen?
+18+ | W | Was war das peinlichste Geschenk zum Valentinstag?
+18+ | W | Hast du schon mal ein Sexspielzeug verschenkt?
+18+ | W | Hast du schon mal einen Liebesfilm nur wegen einer Szene geschaut?
+18+ | W | Welche Filmszene findest du am heißesten?
+18+ | W | Welcher Promi taucht in deinen Träumen auf?
+18+ | W | Hattest du schon mal einen erotischen Traum über jemanden aus diesem Raum?
+18+ | W | Hast du schon mal einen Sexting-Verlauf gelöscht, damit ihn niemand findet?
+18+ | W | Wurde dir schon mal ein Nacktfoto geschickt, das du nicht wolltest?
+18+ | W | Hast du schon mal jemanden beim Flirten komplett falsch eingeschätzt?
+18+ | W | Hattest du schon mal eine Affäre?
+18+ | W | Würdest du deinem Partner verzeihen, wenn er fremdgeht?
+18+ | W | Was zählt für dich schon als Fremdgehen?
+18+ | W | Hast du schon mal heimlich in das Handy deines Partners geschaut?
+18+ | W | Wie eifersüchtig bist du auf einer Skala von 1 bis 10?
+18+ | W | Was war der eifersüchtigste Moment deines Lebens?
+18+ | W | Hast du schon mal jemanden absichtlich eifersüchtig gemacht?
+18+ | W | Mit wem hier würdest du am ehesten eine Nacht im Fahrstuhl feststecken wollen?
+18+ | W | Hast du schon mal ein Date mit zwei Personen am selben Tag gehabt?
+18+ | W | Hast du schon mal zwei Leute gleichzeitig gedatet?
+18+ | W | Was ist dein bester Anmachspruch – vorführen!
+18+ | W | Welcher Anmachspruch hat bei dir schon mal funktioniert?
+18+ | W | Hast du schon mal den ersten Schritt gemacht und wurdest abgewiesen?
+18+ | W | Was ist dir beim ersten Mal Peinliches passiert?
+18+ | W | Wo war der unbequemste Ort für Zweisamkeit?
+18+ | W | Hattest du schon mal Sex im Auto?
+18+ | W | Hattest du schon mal Sex an einem öffentlichen Ort?
+18+ | W | Was ist deine liebste Tageszeit für Zweisamkeit?
+18+ | W | Wie lange war deine längste Nacht ohne Schlaf – und warum?
+18+ | W | Hast du schon mal einen Pornofilm gesehen, der dir peinlich war?
+18+ | W | Hast du schon mal etwas im Sexshop gekauft?
+18+ | W | Warst du schon mal auf einer Erotikmesse?
+18+ | W | Hast du schon mal Dessous gekauft, um jemanden zu überraschen?
+18+ | W | Hast du schon mal ein Rollenspiel ausprobiert?
+18+ | W | Welches Kostüm würdest du für ein Rollenspiel wählen?
+18+ | W | Hast du schon mal Handschellen benutzt – egal wofür?
+18+ | W | Was ist eine Fantasie, die du dich noch nie getraut hast?
+18+ | W | Würdest du einen Dreier ausprobieren?
+18+ | W | Hast du schon mal mit zwei Personen aus derselben Clique etwas gehabt?
+18+ | W | Hast du schon mal mit jemandem geschlafen, den du am selben Abend kennengelernt hast?
+18+ | W | Wie viele One-Night-Stands hattest du – ungefähr?
+18+ | W | Hast du schon mal einen One-Night-Stand bereut?
+18+ | W | Was ist das Erste, was du nach einem One-Night-Stand machst?
+18+ | W | Wurdest du schon mal von Mitbewohnern gehört?
+18+ | W | Hast du schon mal Nachbarn gehört – und es kommentiert?
+18+ | W | Wie laut bist du – ehrlich?
+18+ | W | Hast du schon mal einen Orgasmus vorgetäuscht, um schneller schlafen zu können?
+18+ | W | Was ist dein absolutes Lieblingslied für intime Momente?
+18+ | W | Welches Lied ruiniert sofort jede romantische Stimmung?
+18+ | W | Was ist die unromantischste Sache, die je in einem romantischen Moment passiert ist?
+18+ | W | Hast du schon mal beim Kuscheln eingeschlafen – mittendrin?
+18+ | W | Was macht für dich einen guten Kuss aus – in drei Worten?
+18+ | W | Wer in dieser Runde küsst deiner Meinung nach am besten?
+18+ | W | Wer in dieser Runde hat den meisten Body Count?
+18+ | W | Wer hier hätte die wildeste Fantasie?
+18+ | W | Mit wem hier würdest du nie auf ein Date gehen – und warum?
+18+ | W | Hast du schon mal jemanden geküsst, der vergeben war?
+18+ | W | Hast du schon mal jemanden geküsst, während du vergeben warst?
+18+ | W | Hast du je bei der Anzahl deiner Ex-Partner gelogen?
+18+ | W | Was war dein schlimmster Moment beim Ausziehen?
+18+ | W | Hast du schon mal deine Unterwäsche irgendwo vergessen?
+18+ | W | Hast du schon mal ein Nacktbild aus Versehen jemand Falschem gezeigt?
+18+ | W | Hast du schon mal ein Liebesgeständnis gemacht, das schiefging?
+18+ | W | Was ist das Kitschigste, das du je im Bett gesagt hast?
+18+ | W | Welcher Kosename geht für dich gar nicht?
+18+ | W | Wie nennst du deinen Partner heimlich?
+18+ | W | Was ist dein geheimer Typ, den du nie zugeben würdest?
+18+ | W | Was war das Mutigste, das du je für Sex getan hast?
+18+ | W | Was ist das Lustigste, das dir im Bett passiert ist?
+18+ | W | Wie war dein bisher verrücktester Morgen danach?
+18+ | W | Hast du schon mal in Unterwäsche jemandem die Tür geöffnet?
+18+ | W | Hattest du schon mal ein Date auf einer Hochzeit?
+18+ | W | Hast du schon mal auf einer Hochzeit rumgeknutscht?
+18+ | W | Was war der wildeste Junggesellenabschied, auf dem du warst?
+18+ | W | Was ist auf einem Junggesellenabschied passiert, das niemand erfahren darf – Kurzfassung?
+18+ | W | Würdest du für eine Million Euro eine Woche keusch in einer WG mit deinem Schwarm leben?
+18+ | W | Würdest du deinen Partner mit einem Promi teilen – mit welchem?
+18+ | W | Was ist die längste Zeit, die du je geknutscht hast?
+18+ | W | Hast du schon mal einen Kuss bewertet – laut?
+18+ | W | Was ist das Erste, was dir an einem nackten Menschen auffällt?
+18+ | W | Hast du schon mal einen Stripper gebucht?
+18+ | W | Wurdest du schon mal von einem Stripper auf die Bühne geholt?
+18+ | P | Flüstere der Person rechts deinen besten Anmachspruch ins Ohr.
+18+ | P | Gib der Person links ein Kompliment über ihren Körper (nett und ehrlich).
+18+ | P | Zieh einen Socken aus und wirf ihn der Person deiner Wahl zu.
+18+ | P | Ahme 15 Sekunden nach, wie du flirtest, wenn du betrunken bist.
+18+ | P | Schreib deinem letzten Chatkontakt „Ich hab gerade an dich gedacht 😏“ (du darfst ablehnen und trinken).
+18+ | P | Lies die letzte Nachricht vor, die du mit einem Herz-Emoji verschickt hast.
+18+ | P | Zeig der Runde deinen letzten Dating-App-Chat (oder trink zwei Schlucke).
+18+ | P | Tanze 20 Sekunden lang so sexy wie möglich – ohne Musik.
+18+ | P | Tanze einen langsamen Tanz mit der Person deiner Wahl (wenn sie zustimmt).
+18+ | P | Setz dich für eine Runde neben die Person, die du am attraktivsten findest.
+18+ | P | Lass dir von der Person links eine Liebeserklärung ins Ohr flüstern (wenn sie mitmacht).
+18+ | P | Gib einer Person deiner Wahl einen Kuss auf die Hand.
+18+ | P | Gib einer Person deiner Wahl einen Kuss auf die Schulter (wenn sie zustimmt).
+18+ | P | Mach 10 Sekunden lang Augenkontakt mit jeder Person in der Runde.
+18+ | P | Lies einen ausgedachten Satz aus einem Erotikroman mit Sportreporter-Stimme vor.
+18+ | P | Beschreibe deinen Traummann oder deine Traumfrau in fünf Wörtern.
+18+ | P | Mach deinen besten Kussmund und halte ihn 20 Sekunden.
+18+ | P | Imitiere einen Pornofilm-Dialog – jugendfrei, nur der Ton.
+18+ | P | Verführe 30 Sekunden lang eine Flasche – mit Worten.
+18+ | P | Mach einen Lapdance für einen Stuhl.
+18+ | P | Leg der Person rechts die Hand aufs Knie und sag „Na, du?“ (wenn sie zustimmt).
+18+ | P | Sag jeder Person hier, was du an ihr sexy findest.
+18+ | P | Ruf jemanden an und sag „Ich vermiss dich“ – dann leg auf (du darfst ablehnen).
+18+ | P | Trink einen Schluck aus dem Glas der Person deiner Wahl (wenn sie zustimmt).
+18+ | P | Lass dir von der Gruppe einen Kosenamen geben, den alle für dich benutzen müssen.
+18+ | P | Zieh dir ein Kleidungsstück der Person links an.
+18+ | P | Lass die Person deiner Wahl dir drei Fragen stellen, die du ehrlich beantworten musst.
+18+ | P | Spiel vor, wie du jemandem einen BH öffnest – an einem Kissen.
+18+ | P | Spiel vor, wie du jemandem die Krawatte lockerst – an dir selbst.
+18+ | P | Erzähle von deinem letzten Kuss so detailliert wie möglich.
+18+ | P | Mach die Geräusche eines leidenschaftlichen Kusses – mit deiner Hand.
+18+ | P | Mach 10 Sekunden einen Hüftschwung wie eine Bauchtänzerin.
+18+ | P | Massiere die Hände der Person rechts 30 Sekunden (wenn sie zustimmt).
+18+ | P | Lass die Person links dir einen Knutschfleck mit Lippenstift malen.
+18+ | P | Gib der Person deiner Wahl einen Eskimo-Kuss (Nase an Nase), wenn sie zustimmt.
+18+ | P | Schreib deinem Schwarm „Bin gleich da 😉“ (du darfst ablehnen und trinken).
+18+ | P | Beschreibe dein perfektes Schäferstündchen – in drei Sätzen.
+18+ | P | Spiel eine Datingshow-Kandidatin und mach der Person gegenüber eine Liebeserklärung.
+18+ | P | Verteile an jede Person einen Luftkuss mit Spezialeffekt.
+18+ | P | Halte eine Minute lang die Hand der Person deiner Wahl (wenn sie zustimmt).
+18+ | P | Lass dich von der Gruppe für 30 Sekunden kitzeln (wenn du zustimmst – sonst trinken).
+18+ | P | Mach die sexieste Pose, die dir einfällt, und lass ein Foto machen (nur fürs Handy der Runde – danach löschen).
+18+ | P | Lies laut die letzte Suchanfrage in deinem privaten Browser-Tab vor – oder trink.
+18+ | P | Mach einen Striptease mit Socken, Uhr und Haargummi – mehr nicht.
+18+ | P | Imitiere, wie du beim Sex schaust – 3 Sekunden.
+18+ | P | Setz dich auf den Schoß der Person deiner Wahl und erzähl ihr einen Witz (wenn sie zustimmt).
+18+ | P | Erkläre mit Händen und Füßen, was Kamasutra ist.
+18+ | P | Lass die Runde abstimmen, wer hier am besten küsst – und begründe das Ergebnis.
+18+ | P | Gib der Person rechts ein Rating von 1 bis 10 für ihren Flirt-Blick.
+18+ | P | Flirte 30 Sekunden mit der Person gegenüber nur mit Gemüse-Wortspielen.
+18+ | P | Lass dir von der Person links eine Dating-Bio schreiben und stell sie vor.
+18+ | P | Mach eine Sprachnachricht mit Barry-White-Stimme: „Ich hab Kuchen.“ – und schick sie an dich selbst.
+18+ | P | Erzähl deine peinlichste Bettgeschichte in 20 Sekunden.
+18+ | P | Küsse die Person deiner Wahl auf die Wange (wenn sie zustimmt).
+18+ | P | Lass die Person rechts ein Herz auf deinen Bauch malen (wenn du zustimmst).
+18+ | P | Spiel 20 Sekunden lang einen Bodyshot nach – mit Wasser und deiner Hand.
+18+ | P | Tausche für drei Runden die Sitzplätze mit der Person, die dich am meisten angrinst.
+18+ | P | Gib der Gruppe eine Kussbewertung für deinen letzten Kuss: Schulnote und Begründung.
+18+ | P | Rede eine Runde lang nur in zweideutigen Sätzen.
+18+ | P | Sag fünf zweideutige Sätze übers Kochen.
+18+ | P | Lass die Runde dir eine Pose vorgeben, die du 20 Sekunden hältst.
+18+ | P | Leg dich 15 Sekunden auf den Boden und spiel „verführerisches Kaminfeuer-Model“.
+18+ | P | Halte eine 30-Sekunden-Rede über die Vorzüge von Unterwäsche.
+18+ | P | Wähle zwei Personen, die sich ein Kompliment ins Ohr flüstern müssen.
+18+ | P | Gib der Person deiner Wahl eine Rose – oder was Ähnliches aus dem Raum – mit Liebesschwur.
+18+ | P | Spiel 30 Sekunden einen eifersüchtigen Partner, der die Person rechts zur Rede stellt.
+18+ | P | Imitiere einen Schlagersänger, der ein Liebeslied an die Person links singt.
+18+ | P | Zeig den letzten Screenshot auf deinem Handy (du darfst einen überspringen).
+18+ | P | Lass die Gruppe entscheiden, welches Kleidungsstück du bis zum Spielende umgedreht trägst.

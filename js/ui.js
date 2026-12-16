@@ -13,7 +13,7 @@ export function h(tag, props = {}, ...children) {
   const el = document.createElement(tag);
   for (const [k, v] of Object.entries(props ?? {})) {
     if (v === undefined || v === null || v === false) continue;
-    if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2), v);
+    if (k.startsWith('on') && typeof v === 'function') listen(el, k.slice(2), v);
     else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
     else if (k === 'class') el.className = v;
     else if (k === 'html') el.innerHTML = v;
@@ -25,6 +25,42 @@ export function h(tag, props = {}, ...children) {
     el.append(c instanceof Node ? c : document.createTextNode(String(c)));
   }
   return el;
+}
+
+/** Ereignis-Handler über eine feste Weiche, damit patch() sie beim Aktualisieren austauschen kann. */
+function listen(el, type, fn) {
+  if (!el.__on) el.__on = {};
+  if (!el.__on[type]) el.addEventListener(type, (e) => el.__on[type]?.(e));
+  el.__on[type] = fn;
+}
+
+/**
+ * Bildschirm aktualisieren, ohne alles neu aufzubauen: Vorhandene Elemente bleiben erhalten und werden nur
+ * angepasst. Verhindert Flackern (v. a. auf dem iPhone bei Timern und beim Spielstart) und behält Scroll/Fokus.
+ */
+export function patch(parent, next) {
+  const old = [...parent.childNodes];
+  next.forEach((n, i) => {
+    const o = old[i];
+    if (!o) parent.append(n);
+    else if (!same(o, n)) parent.replaceChild(n, o);
+    else update(o, n);
+  });
+  for (let i = next.length; i < old.length; i++) old[i].remove();
+}
+function same(a, b) {
+  return a.nodeType === b.nodeType && a.nodeName === b.nodeName && (a.nodeType !== 1 || (a.getAttribute('data-key') === b.getAttribute('data-key')));
+}
+function update(o, n) {
+  if (o.nodeType === 3) { if (o.data !== n.data) o.data = n.data; return; }
+  if (o.nodeType !== 1) return;
+  for (const a of [...o.attributes]) if (!n.hasAttribute(a.name)) o.removeAttribute(a.name);
+  for (const a of [...n.attributes]) if (o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value);
+  if ('disabled' in o) o.disabled = n.disabled;
+  if (o.tagName === 'INPUT' && o.value !== n.value && document.activeElement !== o) o.value = n.value;
+  if (n.__on) for (const [type, fn] of Object.entries(n.__on)) listen(o, type, fn);
+  if (o.__on) for (const type of Object.keys(o.__on)) if (!n.__on?.[type]) o.__on[type] = null;
+  patch(o, [...n.childNodes]);
 }
 
 // Schlichtes Farbschema: alle Spiele nutzen dieselbe Akzentfarbe.

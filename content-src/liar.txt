@@ -143,3 +143,25 @@ Alltag | Was ist das Erste, was du nach dem Aufstehen machst? | Was ist das Letz
 Alltag | Welche Farbe hat deine Zahnbürste? | Welche Farbe hat dein Handtuch?
 Peinlich | Was hast du als Kind gesammelt? | Was sammelst du heute?
 Peinlich | Was war das Albernste, wofür du Geld ausgegeben hast? | Was war dein letzter Spontankauf?
+
+# --- Erweiterung v5: 18+ ---
+18+ | Wie viele Personen hast du schon geküsst? | Wie viele Personen hast du heute schon umarmt?
+18+ | Wie lange war dein längstes Date (in Stunden)? | Wie lange warst du zuletzt auf einer Party (in Stunden)?
+18+ | Wie viele Dating-Apps hattest du schon? | Wie viele Messenger-Apps hast du auf dem Handy?
+18+ | An welchem Ort hattest du deinen ersten Kuss? | An welchem Ort warst du zuletzt im Urlaub?
+18+ | Wie alt warst du bei deinem ersten Date? | Wie alt warst du bei deinem ersten Konzert?
+18+ | Wie viele Exe hast du? | Wie viele Geschwister und Cousins hast du?
+18+ | Wie viele Knutschflecken hattest du schon? | Wie viele Sonnenbrände hattest du schon?
+18+ | Wie viele Schnäpse verträgst du? | Wie viele Tassen Kaffee trinkst du am Tag?
+18+ | Was ist dein Lieblingscocktail? | Was ist dein Lieblingssaft?
+18+ | Wie viele Stunden hast du nach deiner wildesten Partynacht geschlafen? | Wie viele Stunden schläfst du normalerweise?
+18+ | Welcher Promi ist dein heimlicher Schwarm? | Welcher Promi wäre dein Traum-Nachbar?
+18+ | Welche Farbe hat deine Lieblingsunterwäsche? | Welche Farbe hat deine Lieblingstasse?
+18+ | Wie viele Dates hattest du letztes Jahr? | Wie viele Kinobesuche hattest du letztes Jahr?
+18+ | Was war das Teuerste, das du für ein Date ausgegeben hast (in Euro)? | Was war das Teuerste, das du für ein Geschenk ausgegeben hast (in Euro)?
+18+ | Wie viele Sekunden dauert dein längster Kuss? | Wie viele Sekunden kannst du die Luft anhalten?
+18+ | Welches Körperteil findest du an anderen am attraktivsten? | Welches Körperteil hast du dir schon mal verletzt?
+18+ | Wie viele Leute aus dieser Runde würdest du daten? | Wie viele Leute aus dieser Runde würdest du auf eine Reise mitnehmen?
+18+ | In welchem Monat warst du zuletzt verliebt? | In welchem Monat warst du zuletzt beim Friseur?
+18+ | Wie viele One-Night-Stands sind okay? | Wie viele Kugeln Eis sind okay?
+18+ | Wie oft pro Woche ist ideal? | Wie oft pro Woche gehst du einkaufen?

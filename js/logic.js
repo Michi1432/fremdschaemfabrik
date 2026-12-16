@@ -537,6 +537,17 @@ export const CONTENT_FILES = {
   hundredQuestions: 'hundred_questions', tenOutOfTen: 'ten_out_of_ten', facts: 'facts',
 };
 
+/** Tages-Verdächtige: für alle gleich, wechselt um Mitternacht (Ortszeit), per Zufall aus dem Datum. */
+export const SUS_NAMES = ['Helena', 'Fynn', 'Jule', 'Stina', 'Lisa'];
+export function susOfTheDay(date = new Date()) {
+  const key = `${date.getFullYear()}-${date.getMonth() + 1}-${date.getDate()}`;
+  let h = 2166136261; // FNV-1a über das Datum → Startwert für einen kleinen Zufallsgenerator
+  for (const ch of key) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+  const rnd = RandomSource.seeded(h);
+  rnd.double(); rnd.double(); // aufwärmen
+  return SUS_NAMES[rnd.int(SUS_NAMES.length)];
+}
+
 /** Geschätzte Spielminuten pro Karte (inkl. Übergabe/Diskussion) – gleiche Werte wie in tools/check_playtime.py. */
 export const MINUTES_PER_CARD = {
   imposter: 3, spy: 6, charades: 0.4, bomb: 1, taboo: 1 / 3, hundredQuestions: 1, tenOutOfTen: 0.5,

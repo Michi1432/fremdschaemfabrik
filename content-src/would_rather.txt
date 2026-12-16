@@ -269,3 +269,43 @@ Schwierig | für immer 18 | für immer 50 mit Lebenserfahrung
 18+ | einen Kater am Hochzeitsmorgen | einen Kater beim Vorstellungsgespräch
 18+ | deinen Schwarm um 3 Uhr anrufen | deinem Schwarm eine Sprachnachricht singen
 18+ | Candle-Light-Dinner zu Hause | Sternenhimmel auf der Wiese
+
+# --- Erweiterung v5: 18+ ---
+18+ | dein Ex wird dein Chef | dein Chef wird dein Ex
+18+ | ein Date mit deinem Schwarm vor allen Freunden | ein heimliches Date mit deinem Schwarm
+18+ | einen Abend Strip-Poker mit Kollegen | einen Abend Flaschendrehen mit der Familie
+18+ | dein Partner liest deine Chats | dein Partner sieht deinen Browserverlauf
+18+ | im Fahrstuhl steckenbleiben mit dem Ex | im Fahrstuhl steckenbleiben mit dem Schwarm
+18+ | für immer nur Kuscheln | für immer nur Quickies
+18+ | eine Nacht mit einem Promi | eine Woche Urlaub mit deinem Schwarm
+18+ | deine Eltern hören dich | du hörst deine Eltern
+18+ | beim Flirten immer stottern | beim Flirten immer kichern
+18+ | Sex im Auto | Sex im Zelt
+18+ | ein Date nur mit Anmachsprüchen | ein Date ganz ohne Worte
+18+ | alle sehen deine Dating-App | alle hören deine Sprachnachrichten an den Ex
+18+ | dein Schwarm sieht dich im Schlafanzug | dein Schwarm sieht dich betrunken
+18+ | ein Jahr Single | ein Jahr in einer langweiligen Beziehung
+18+ | einen Stripper zum Geburtstag | eine Stripperin zum Junggesellenabschied
+18+ | ein Tattoo mit dem Namen deines Ex | ein Tattoo mit dem Namen deiner Mutter
+18+ | nackt durch den Park rennen | nackt im Supermarkt einkaufen
+18+ | die Hochzeitsnacht im Zelt | die Hochzeitsnacht bei den Schwiegereltern
+18+ | eine Affäre auffliegen lassen | eine Affäre ewig verschweigen
+18+ | deinen Partner mit Dessous überraschen | von deinem Partner überrascht werden
+18+ | dein erster Kuss wird gefilmt | dein erster Kuss wird live kommentiert
+18+ | ein Date im Swingerclub | ein Date im Kirchenchor
+18+ | Liebesbriefe nur per Post | Liebesbriefe nur per Fax
+18+ | eine Nacht in einem Love Hotel | eine Nacht in einem Iglu
+18+ | der Barkeeper flirtet mit dir | der DJ widmet dir ein Lied
+18+ | dein Schwarm wird dein Mitbewohner | dein Schwarm wird dein Nachbar
+18+ | für immer die Unterwäsche des Partners tragen | für immer keine Unterwäsche tragen
+18+ | einen Kuss von der Person links | einen Kuss von der Person rechts
+18+ | alle Ex-Partner bei deiner Hochzeit | alle Ex-Partner auf deinem Geburtstag
+18+ | ein Dreier | ein Pärchenabend mit den Eltern
+18+ | Sexting mit Autokorrektur | Sexting nur in Emojis
+18+ | der beste Sex deines Lebens, aber niemand glaubt dir | durchschnittlicher Sex, aber alle beneiden dich
+18+ | du bist laut | dein Partner ist laut
+18+ | beim Sex lachen müssen | beim Sex niesen müssen
+18+ | ein Wochenende auf einer FKK-Insel | ein Wochenende im Kloster
+18+ | dein Partner ist zehn Jahre älter | dein Partner ist zehn Jahre jünger
+18+ | dein Partner kann nicht küssen | dein Partner kann nicht kochen
+18+ | dein Date schläft beim Kuscheln ein | du schläfst beim Kuscheln ein

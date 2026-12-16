@@ -403,3 +403,55 @@ Freundschaft | Wer hier ist am zuverlässigsten?
 Freundschaft | Welches Abenteuer sollten wir als Nächstes erleben?
 Freundschaft | Wer hier gibt die besten Ratschläge?
 Freundschaft | Wer hier würde dich am ehesten aus Schwierigkeiten holen?
+
+# --- Erweiterung v5: 18+ ---
+18+ | Was ist deine liebste Art, geweckt zu werden?
+18+ | Welches Date würdest du gern noch einmal erleben?
+18+ | Was war der beste Kuss deines Lebens – und warum?
+18+ | Wie sieht für dich ein perfekter Samstagabend zu zweit aus?
+18+ | Was ist das Erste, was du bei jemandem anschaust?
+18+ | Welche Eigenschaft macht jemanden sofort unattraktiv?
+18+ | Was ist deine geheimste Schwäche beim Flirten?
+18+ | Welcher Kosename gefällt dir am besten?
+18+ | Welche romantische Geste findest du kitschig, aber heimlich toll?
+18+ | Was war dein peinlichstes Erlebnis in einer Beziehung?
+18+ | Wie lange dauert es bei dir bis zum ersten Kuss?
+18+ | Was war deine längste Beziehung?
+18+ | Was hast du aus deiner letzten Beziehung gelernt?
+18+ | Was ist dein No-Go in einer Beziehung?
+18+ | Würdest du eine Fernbeziehung führen?
+18+ | Was hältst du von offenen Beziehungen?
+18+ | Was war dein schlimmstes Date?
+18+ | Welche Dating-App-Geschichte bringt dich heute noch zum Lachen?
+18+ | Was ist dein Lieblingsplatz zum Knutschen?
+18+ | Was trägst du am liebsten, um dich sexy zu fühlen?
+18+ | Was ist für dich die romantischste Jahreszeit?
+18+ | Wie wichtig ist dir Humor im Bett?
+18+ | Was ist die verrückteste Sache, die du für jemanden getan hast, in den du verliebt warst?
+18+ | Welche Filmszene findest du am romantischsten?
+18+ | Welcher Song bringt dich sofort in Stimmung?
+18+ | Was war deine wildeste Partynacht?
+18+ | Was ist dein bester Trick gegen einen Kater?
+18+ | Was ist das Verrückteste, das du betrunken gemacht hast?
+18+ | Welches Getränk macht dich am schnellsten mutig?
+18+ | Was war dein peinlichster Moment auf einer Hochzeit?
+18+ | Hattest du schon mal eine Romanze im Urlaub?
+18+ | Welche Fantasie würdest du gern mal ausprobieren?
+18+ | Wie viel Eifersucht ist für dich noch süß?
+18+ | Würdest du deinem Partner dein Handy-Passwort geben?
+18+ | Was zählt für dich als Fremdgehen?
+18+ | Was hast du in einer Beziehung schon mal verheimlicht?
+18+ | Was ist das Romantischste, das du je geschrieben hast?
+18+ | Wie würdest du einen Heiratsantrag machen?
+18+ | Wie stellst du dir deine Hochzeitsnacht vor – jugendfreie Fassung?
+18+ | Was findest du an dir selbst am anziehendsten?
+18+ | Welcher Promi ist dein heimlicher Schwarm?
+18+ | Was war dein erster Gedanke nach deinem ersten Kuss?
+18+ | Was ist dein Liebesleben in drei Emojis?
+18+ | Welche Frage würdest du beim ersten Date nie stellen?
+18+ | Was hältst du von Sex beim ersten Date?
+18+ | Was ist dein Lieblingsort für ein romantisches Wochenende?
+18+ | Welche Musik läuft bei dir im Schlafzimmer?
+18+ | Was ist dein Lieblingskörperteil an anderen?
+18+ | Was war der beste Flirt, den du je beobachtet hast?
+18+ | Was würdest du gern über das andere Geschlecht wissen?
